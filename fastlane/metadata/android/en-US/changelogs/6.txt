@@ -1,0 +1,1 @@
+OpenCode is no longer bundled, which makes the APK much smaller. Install it with: curl -fsSL https://opencode.ai/v2/install | bash

@@ -35,9 +35,14 @@ The Ubuntu system that ships inside the APK already includes:
 | Git | `git` |
 | curl | `curl` |
 | Cloudflare Tunnel | `cloudflared` |
-| OpenCode (64-bit ARM only) | `opencode` |
 
-So a fresh install can run a Flask app, clone a repository, open a Cloudflare tunnel or start an AI coding agent without installing anything first.
+OpenCode is not bundled (its binary is about 265 MB). Install it yourself with:
+
+```bash
+curl -fsSL https://opencode.ai/v2/install | bash
+```
+
+So a fresh install can run a Flask app, clone a repository or open a Cloudflare tunnel without installing anything first.
 
 ## How is it different from other Linux apps?
 
@@ -61,7 +66,7 @@ sudo apt update                 # refresh the package list
 python3 -m flask --version      # Flask is already installed
 git clone https://github.com/Syuhadak27/ubuntu-LTS
 cloudflared --version
-opencode                        # on 64-bit ARM
+curl -fsSL https://opencode.ai/v2/install | bash   # OpenCode, optional
 cd /sdcard/Download             # your phone's Download folder
 ```
 

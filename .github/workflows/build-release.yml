@@ -234,8 +234,8 @@ jobs:
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --allow-remove-essential purge rust-coreutils
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends upgrade
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends install sudo
-            # Tools that are ready as soon as the app is installed: Python, Flask, Git,
-            # cloudflared and OpenCode (OpenCode only has a 64-bit ARM build).
+            # Tools that are ready as soon as the app is installed: Python, Flask, Git
+            # and cloudflared. OpenCode is installed by the user (its binary is ~265 MB).
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends install \
               python3 python3-pip python3-venv python3-flask git curl ca-certificates
             docker exec "$cid" sh -c '
@@ -243,24 +243,11 @@ jobs:
               arch=$(uname -m)
               case "$arch" in
                 aarch64) cf_arch=arm64 ;;
-                armv7l|armv8l) cf_arch=armhf ;;
                 *) echo "Unsupported architecture for cloudflared: $arch" >&2; exit 1 ;;
               esac
               curl -fsSL --retry 3 -o /tmp/cloudflared.deb "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-${cf_arch}.deb"
               dpkg -i /tmp/cloudflared.deb
               rm -f /tmp/cloudflared.deb
-              if [ "$arch" = "aarch64" ]; then
-                export HOME=/root
-                export SHELL=/bin/bash
-                curl -fsSL https://opencode.ai/v2/install | bash -s -- --no-modify-path
-                # /root is 0700, so the terminal user cannot follow a symlink into it.
-                # Move it (one copy: the binary is ~265 MB) instead of leaving it in /root.
-                install -m 0755 /root/.opencode/bin/opencode /usr/local/bin/opencode
-                rm -rf /root/.opencode
-              else
-                printf "#!/bin/sh\necho \"OpenCode requires a 64-bit ARM device.\" >&2\nexit 1\n" > /usr/local/bin/opencode
-                chmod 0755 /usr/local/bin/opencode
-              fi
             '
             docker exec "$cid" sh -c 'id --version | grep -q "GNU coreutils" && [ ! -e /usr/bin/coreutils ]'
             docker exec "$cid" sh -c '
@@ -586,7 +573,7 @@ jobs:
           fi
           GRADLE_VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -n 1)
           if [ -z "$GRADLE_VER" ]; then
-            GRADLE_VER="1.0.4"
+            GRADLE_VER="1.0.5"
           fi
           VERSION="v${GRADLE_VER#v}"
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then
@@ -630,7 +617,9 @@ jobs:
             else
               echo "Ubuntu LTS runs Ubuntu 26.04 LTS (glibc 2.43) on Android through an \`LD_PRELOAD\` library: no root, no PRoot, no virtual machine."
               echo
-              echo "Included after installing: Python 3, Flask, Git, curl, cloudflared and OpenCode."
+              echo "Included after installing: Python 3, Flask, Git, curl and cloudflared."
+              echo
+              echo "OpenCode is not bundled (its binary is about 265 MB). Install it with: curl -fsSL https://opencode.ai/v2/install | bash"
             fi
             echo
             echo "#### Downloads"
