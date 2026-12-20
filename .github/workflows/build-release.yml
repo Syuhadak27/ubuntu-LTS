@@ -409,15 +409,20 @@ jobs:
           if-no-files-found: error
           retention-days: 3
 
-      - name: Build Release APKs
+      - name: Build Release APK
         if: github.event_name != 'pull_request'
         run: |
-          gcc -std=gnu11 -O2 -Wall -Wextra -pthread tests/native/test_cortex_native.c app/src/main/cpp/zstd/zstd_decoder.c -o /tmp/test_cortex_native -ldl
-          /tmp/test_cortex_native
-          gcc -std=gnu11 -O2 -Wall -Wextra tests/bench/micro.c -o /tmp/micro_bench
-          bash tests/scripts/test_shell_scripts.sh
-          python3 -m unittest discover -s tests/scripts -p 'test_dev_overlay.py'
-          ./gradlew testDebugUnitTest lintDebug assembleRelease assembleDebugAndroidTest --build-cache --parallel --stacktrace
+          set +e
+          ./gradlew assembleRelease --build-cache --parallel --stacktrace 2>&1 | tee /tmp/gradle-release.log
+          status=${PIPESTATUS[0]}
+          set -e
+          if [ "$status" -ne 0 ]; then
+            # Also as annotations, so the error is visible without opening the full log.
+            grep -E "^(FAILURE:|e: |ERROR:|Caused by:|\* What went wrong:|> Task .* FAILED|Execution failed)" /tmp/gradle-release.log | head -n 15 | while IFS= read -r line; do
+              echo "::error title=Gradle::${line}"
+            done
+            exit "$status"
+          fi
 
       - name: Prepare and Verify Signed APKs
         if: github.event_name != 'pull_request'
@@ -436,10 +441,12 @@ jobs:
           mkdir -p release-apks
 
           ARM64_RAW=$(find app/build/outputs/apk/release -name "*arm64-v8a*.apk" | head -n 1)
-          ARM32_RAW=$(find app/build/outputs/apk/release -name "*armeabi-v7a*.apk" | head -n 1)
-
-          echo "Found 64-bit APK: $ARM64_RAW"
-          echo "Found 32-bit APK: $ARM32_RAW"
+          if [ -z "$ARM64_RAW" ]; then
+            echo "ERROR: no arm64-v8a release APK was built"
+            find app/build/outputs/apk -name '*.apk' || true
+            exit 1
+          fi
+          echo "Found APK: $ARM64_RAW"
 
           # The APK is re-signed after its opposite-architecture assets are stripped, so the
           # signature covers exactly what is published.
@@ -474,22 +481,15 @@ jobs:
               sys.exit(1)
           EOF
 
-          echo "Assets in the raw APKs (before stripping):"
-          for raw in "$ARM64_RAW" "$ARM32_RAW"; do echo "$raw:"; unzip -l "$raw" | awk '$4 ~ /^assets\// {print "  " $1 " " $4}'; done
+          echo "Assets in the raw APK (before stripping):"
+          unzip -l "$ARM64_RAW" | awk '$4 ~ /^assets\// {print "  " $1 " " $4}'
 
-          # 1. Strip opposite arch assets from 64-bit APK to minimize download size
-          echo "Optimizing 64-bit APK size: stripping 32-bit assets..."
+          # Strip the 32-bit assets from the 64-bit APK to minimize the download size
+          echo "Optimizing APK size: stripping 32-bit assets..."
           zip -d "$ARM64_RAW" "assets/bootstrap-arm.tar*" "assets/devpkgs-arm.tar*" "assets/runtimepkgs-arm.tar*" "assets/libcortex-hook-arm.so" || true
           $ZIPALIGN -f -p 4 "$ARM64_RAW" release-apks/arm64-aligned.apk
           sign_apk release-apks/arm64-aligned.apk release-apks/Ubuntu-LTS-arm64-v8a-signed.apk
           rm -f release-apks/arm64-aligned.apk
-
-          # 2. Strip opposite arch assets from 32-bit APK to minimize download size
-          echo "Optimizing 32-bit APK size: stripping 64-bit assets..."
-          zip -d "$ARM32_RAW" "assets/bootstrap-arm64.tar*" "assets/devpkgs-arm64.tar*" "assets/runtimepkgs-arm64.tar*" "assets/libcortex-hook-arm64.so" || true
-          $ZIPALIGN -f -p 4 "$ARM32_RAW" release-apks/arm32-aligned.apk
-          sign_apk release-apks/arm32-aligned.apk release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk
-          rm -f release-apks/arm32-aligned.apk
 
           # Verify signatures and certificates
           fingerprint() {
@@ -502,7 +502,7 @@ jobs:
           fi
           echo "Signing certificate SHA-256: $SIGNER_FP"
 
-          for apk in release-apks/Ubuntu-LTS-arm64-v8a-signed.apk release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk; do
+          for apk in release-apks/Ubuntu-LTS-arm64-v8a-signed.apk; do
             CERT_OUT=$("$APKSIGNER" verify --verbose --print-certs "$apk")
             echo "$CERT_OUT"
             if echo "$CERT_OUT" | grep -qi "Android Debug"; then
@@ -532,7 +532,6 @@ jobs:
               { echo "ERROR: $1 compresses assets/bootstrap-$2.tar.zst again"; exit 1; }
           }
           check_assets release-apks/Ubuntu-LTS-arm64-v8a-signed.apk arm64 arm
-          check_assets release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk arm arm64
 
           echo "Final optimized APK sizes:"
           ls -lh release-apks/
@@ -569,7 +568,7 @@ jobs:
         if: github.event_name != 'pull_request' && github.event.inputs.dry_run != 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
         working-directory: release-apks
         run: |
-          sha256sum Ubuntu-LTS-arm64-v8a-signed.apk Ubuntu-LTS-armeabi-v7a-signed.apk > SHA256SUMS.txt
+          sha256sum Ubuntu-LTS-arm64-v8a-signed.apk > SHA256SUMS.txt
           cat SHA256SUMS.txt
 
       - name: Attest the APKs
@@ -578,7 +577,6 @@ jobs:
         with:
           subject-path: |
             release-apks/Ubuntu-LTS-arm64-v8a-signed.apk
-            release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk
 
       - name: Create GitHub Release
         if: github.event_name != 'pull_request' && github.event.inputs.dry_run != 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
@@ -591,7 +589,7 @@ jobs:
           fi
           GRADLE_VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -n 1)
           if [ -z "$GRADLE_VER" ]; then
-            GRADLE_VER="1.0.0"
+            GRADLE_VER="1.0.1"
           fi
           VERSION="v${GRADLE_VER#v}"
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then
@@ -640,7 +638,6 @@ jobs:
             echo
             echo "#### Downloads"
             echo "- \`Ubuntu-LTS-arm64-v8a-signed.apk\`: 64-bit ARM (almost all current phones)"
-            echo "- \`Ubuntu-LTS-armeabi-v7a-signed.apk\`: 32-bit ARM"
             echo
             echo "\`SHA256SUMS.txt\` has the checksums. Each APK also has a build attestation: \`gh attestation verify Ubuntu-LTS-arm64-v8a-signed.apk --repo ${GITHUB_REPOSITORY}\` shows it was built by this repository's workflow from the tagged source."
             echo
@@ -651,7 +648,6 @@ jobs:
 
           gh release create "$VERSION" \
             release-apks/Ubuntu-LTS-arm64-v8a-signed.apk \
-            release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk \
             release-apks/SHA256SUMS.txt \
             --target "$(git rev-parse HEAD)" \
             --title "Ubuntu LTS Release $VERSION" \

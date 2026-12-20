@@ -16,10 +16,10 @@ android {
         // privacy warnings. Writable rootfs binaries (app_data_file) execute via libcortex-exec.so
         // in nativeLibraryDir (apk_data_file), which holds execute_no_trans under targetSdk >= 29.
         targetSdk = 35
-        // Ubuntu LTS is a new app identity (com.ubuntu.lts), so its version starts at 1.0.0.
+        // Ubuntu LTS is a new app identity (com.ubuntu.lts), so its version starts at 1.0.x.
         // Increase versionCode for every release: Android only installs a newer code.
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
         // UbuntuOnDeviceTest (app/src/androidTest), on Firebase Test Lab
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -40,7 +40,8 @@ android {
         abi {
             isEnable = true
             reset()
-            include("arm64-v8a", "armeabi-v7a")
+            // One release APK, for 64-bit ARM (which is also the only architecture OpenCode has).
+            include("arm64-v8a")
             isUniversalApk = false
         }
     }

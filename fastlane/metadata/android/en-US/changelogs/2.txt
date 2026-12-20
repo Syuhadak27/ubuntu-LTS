@@ -1,0 +1,1 @@
+One release APK for 64-bit ARM. The release build no longer runs the test and lint variants.

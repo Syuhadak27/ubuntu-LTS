@@ -49,7 +49,6 @@ Most apps that put Linux on a phone use a tool called **PRoot**. PRoot stands be
 
 1. Download **`Ubuntu-LTS-arm64-v8a-signed.apk`** from the
    [latest release](https://github.com/Syuhadak27/ubuntu-LTS/releases/latest).
-   (Very old 32-bit phones: take `Ubuntu-LTS-armeabi-v7a-signed.apk` instead.)
 2. Open the file on your phone and allow the install.
 3. Open Ubuntu LTS. The first start takes a minute while Ubuntu is set up.
 

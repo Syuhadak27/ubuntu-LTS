@@ -1,4 +1,4 @@
-<p>Ubuntu LTS is a terminal app that runs Ubuntu 26.04 LTS on your phone. The programs are Ubuntu's own arm64 (or armhf) builds, installed with <b>apt</b> from Ubuntu's archive, and they run as ordinary processes of the app, directly on the phone's CPU and kernel.</p>
+<p>Ubuntu LTS is a terminal app that runs Ubuntu 26.04 LTS on your phone. The programs are Ubuntu's own arm64 builds, installed with <b>apt</b> from Ubuntu's archive, and they run as ordinary processes of the app, directly on the phone's CPU and kernel.</p>
 
 <p><b>Ready to use after installing:</b> Python 3, Flask, Git, curl, cloudflared and OpenCode come with the app, so you can start a Python project, open a Cloudflare tunnel or run an AI coding agent in the terminal right away.</p>
 
