@@ -24,6 +24,7 @@ import androidx.drawerlayout.widget.DrawerLayout
 import androidx.preference.PreferenceManager
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import java.io.File
 import org.cortex.terminal.databinding.ActivityMainBinding
 import org.cortex.terminal.runtime.BootstrapManager
 import org.cortex.terminal.runtime.Environment
@@ -65,6 +66,9 @@ class MainActivity : AppCompatActivity() {
         @Volatile
         private var startupCleanupDone = false
         private val maintenanceStarted = java.util.concurrent.atomic.AtomicBoolean(false)
+
+        // Asked once, on the first terminal after the system is ready.
+        private const val PREF_OPENCODE_OFFERED = "opencode_install_offered"
     }
 
     private lateinit var binding: ActivityMainBinding
@@ -344,6 +348,7 @@ class MainActivity : AppCompatActivity() {
                 terminalView.session = current
                 sessionAdapter.notifyDataSetChanged()
                 refreshTabs()
+                maybeOfferOpencodeInstall(current)
                 terminalView.invalidate()
             }
             terminalView.post {
@@ -677,7 +682,40 @@ class MainActivity : AppCompatActivity() {
         terminalView.session = session
         sessionAdapter.notifyDataSetChanged()
         refreshTabs()
+        maybeOfferOpencodeInstall(session)
         return session
+    }
+
+    /**
+     * Offers to install OpenCode once. It is not bundled because its binary is about 265 MB;
+     * the command is the official installer and installs it into the user's home.
+     */
+    private fun maybeOfferOpencodeInstall(session: TerminalSession) {
+        val prefs = PreferenceManager.getDefaultSharedPreferences(this)
+        if (prefs.getBoolean(PREF_OPENCODE_OFFERED, false)) return
+        val home = Environment.getHomeDir(this)
+        val root = Environment.getCortexRoot(this)
+        val installed = listOf(
+            File(home, ".local/bin/opencode"),
+            File(home, ".opencode/bin/opencode"),
+            File(root, "usr/local/bin/opencode")
+        ).any { it.isFile }
+        if (installed) return
+
+        prefs.edit().putBoolean(PREF_OPENCODE_OFFERED, true).apply()
+        AlertDialog.Builder(this)
+            .setTitle(R.string.opencode_install_title)
+            .setMessage(R.string.opencode_install_message)
+            .setPositiveButton(R.string.opencode_install_now) { _, _ ->
+                // After the dialog closes, the command goes to the terminal as if typed.
+                terminalView.postDelayed({
+                    if (session.isRunning) {
+                        session.write("curl -fsSL https://opencode.ai/v2/install | bash\n".toByteArray())
+                    }
+                }, 500)
+            }
+            .setNegativeButton(R.string.later, null)
+            .showInChrome()
     }
 
     private var isSearchAnimating = false

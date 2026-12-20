@@ -2,6 +2,9 @@
 <resources>
     <string name="app_name" translatable="false">Ubuntu LTS</string>
     <string name="settings_title">Ubuntu LTS Settings</string>
+    <string name="opencode_install_title" translatable="false">Install OpenCode?</string>
+    <string name="opencode_install_message" translatable="false">OpenCode is not included in the app (its download is about 265 MB). Install it now in this terminal?</string>
+    <string name="opencode_install_now" translatable="false">Install</string>
 
     <!-- Generic buttons -->
     <string name="yes">Yes</string>

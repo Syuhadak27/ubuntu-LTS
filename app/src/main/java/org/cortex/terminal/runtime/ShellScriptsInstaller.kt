@@ -86,6 +86,14 @@ object ShellScriptsInstaller {
             val script = loadAssetScript(context, "cortex-shell.sh", fallback)
 
             FileInstaller.install(File(root, "etc/profile.d/02-cortex-shell.sh"), script, 420) // 0644
+
+            // The everyday aliases (srv, cls, zz) and the git helpers (gp, gz), in Ubuntu's own
+            // profile.d instead of in the user's dotfiles.
+            val aliasesFallback = "alias srv='python3 server.py'\n" +
+                "alias cls='clear'\n" +
+                "alias zz='exit'\n"
+            val aliases = loadAssetScript(context, "ubuntu-lts-aliases.sh", aliasesFallback)
+            FileInstaller.install(File(root, "etc/profile.d/03-ubuntu-lts-aliases.sh"), aliases, 420) // 0644
         } catch (e: Exception) {
             Log.e(TAG, "Failed to install shell helpers", e)
         }

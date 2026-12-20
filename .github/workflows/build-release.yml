@@ -573,7 +573,7 @@ jobs:
           fi
           GRADLE_VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -n 1)
           if [ -z "$GRADLE_VER" ]; then
-            GRADLE_VER="1.0.5"
+            GRADLE_VER="1.0.6"
           fi
           VERSION="v${GRADLE_VER#v}"
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then
