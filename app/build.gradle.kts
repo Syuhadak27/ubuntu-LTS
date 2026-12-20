@@ -18,8 +18,8 @@ android {
         targetSdk = 35
         // Ubuntu LTS is a new app identity (com.ubuntu.lts), so its version starts at 1.0.x.
         // Increase versionCode for every release: Android only installs a newer code.
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
         // UbuntuOnDeviceTest (app/src/androidTest), on Firebase Test Lab
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
