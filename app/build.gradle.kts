@@ -56,14 +56,15 @@ android {
     // Release signing: this app is self-distributed, so the keystore and its passwords live in
     // signing/ (they are committed on purpose). The environment can still override them in CI.
     val keystorePropertiesFile = rootProject.file("signing/keystore.properties")
-    val keystoreProperties = java.util.Properties().apply {
-        if (keystorePropertiesFile.exists()) {
-            keystorePropertiesFile.inputStream().use { load(it) }
-        }
+    fun keystoreValue(name: String): String? {
+        if (!keystorePropertiesFile.exists()) return null
+        return keystorePropertiesFile.readLines()
+            .firstOrNull { it.startsWith("$name=") }
+            ?.substringAfter('=')
+            ?.takeIf { it.isNotBlank() }
     }
     fun signingValue(envName: String, propertyName: String): String? =
-        System.getenv(envName)?.takeIf { it.isNotBlank() }
-            ?: keystoreProperties.getProperty(propertyName)?.takeIf { it.isNotBlank() }
+        System.getenv(envName)?.takeIf { it.isNotBlank() } ?: keystoreValue(propertyName)
 
     val releaseStorePath = signingValue("RELEASE_STORE_FILE", "storeFile")
     val releaseStorePassword = signingValue("RELEASE_STORE_PASSWORD", "storePassword")
