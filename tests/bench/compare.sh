@@ -4,7 +4,7 @@
 # and apt-cache are used when they are there.
 #
 #     bash compare.sh            # prints a Markdown table
-#     curl -fsSL https://raw.githubusercontent.com/ssfuisu/cortex/main/tests/bench/compare.sh | bash
+#     curl -fsSL https://raw.githubusercontent.com/Syuhadak27/ubuntu-LTS/main/tests/bench/compare.sh | bash
 #
 # Every number is the median of RUNS runs (default 5). Lower is better except for MB/s.
 set -u

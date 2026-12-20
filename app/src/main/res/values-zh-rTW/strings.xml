@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex 設定</string>
+    <string name="settings_title">Ubuntu LTS 設定</string>
     <string name="yes">是</string>
     <string name="no">否</string>
     <string name="ok">確定</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">上一個符合項目</string>
     <string name="search_next">下一個符合項目</string>
     <string name="search_close">關閉搜尋</string>
-    <string name="bootstrap_progress">正在設定 Cortex Glibc 環境…\n正在解壓縮基礎系統…</string>
+    <string name="bootstrap_progress">正在設定 Ubuntu LTS Glibc 環境…\n正在解壓縮基礎系統…</string>
     <string name="bootstrap_failed">無法初始化環境。請重新啟動應用程式。</string>
     <string name="storage_permission_title">管理所有檔案權限</string>
-    <string name="storage_permission_message">Cortex Terminal 需要「存取所有檔案」權限，才能管理裝置儲存空間（/sdcard）並以完整權限執行命令列開發工具。</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal 需要「存取所有檔案」權限，才能管理裝置儲存空間（/sdcard）並以完整權限執行命令列開發工具。</string>
     <string name="storage_permission_grant">授與權限</string>
     <string name="storage_permission_open_failed">無法開啟權限設定</string>
     <string name="check_for_updates">檢查更新</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">伺服器回應代碼 %1$d</string>
     <string name="update_no_asset">在發行版本中找不到相容的 APK 檔案</string>
     <string name="update_connect_failed">無法連線至 GitHub</string>
-    <string name="update_allow_unknown_sources">請允許 Cortex 安裝未知的應用程式</string>
+    <string name="update_allow_unknown_sources">請允許 Ubuntu LTS 安裝未知的應用程式</string>
     <string name="update_available_title">有可用的更新</string>
-    <string name="update_available_message">Cortex 有新版本可用。\n\n目前版本：%1$s\n最新版本：%2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS 有新版本可用。\n\n目前版本：%1$s\n最新版本：%2$s\n\n</string>
     <string name="update_whats_new">新增內容：\n</string>
     <string name="update_button_update">更新</string>
-    <string name="update_up_to_date_message">您正在使用最新版本的 Cortex。\n\n目前版本：%1$s\n最新版本：%2$s</string>
+    <string name="update_up_to_date_message">您正在使用最新版本的 Ubuntu LTS。\n\n目前版本：%1$s\n最新版本：%2$s</string>
     <string name="update_settings_open_failed">無法開啟設定：%1$s</string>
     <string name="update_temp_file_failed">無法建立暫時的更新檔案</string>
     <string name="update_preparing">正在準備更新…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">更新驗證失敗</string>
     <string name="update_verification_failed_message">無法驗證下載的更新，或其數位簽章與此應用程式不符。</string>
     <string name="update_install_permission_title">需要安裝權限</string>
-    <string name="update_install_permission_message">Cortex 需要權限才能安裝下載的 APK 更新。請在系統設定中為 Cortex 啟用「允許來自這個來源」。</string>
+    <string name="update_install_permission_message">Ubuntu LTS 需要權限才能安裝下載的 APK 更新。請在系統設定中為 Ubuntu LTS 啟用「允許來自這個來源」。</string>
     <string name="update_installer_failed">無法啟動安裝程式：%1$s</string>
-    <string name="notif_channel_description">Cortex 使用中的終端機工作階段</string>
+    <string name="notif_channel_description">Ubuntu LTS 使用中的終端機工作階段</string>
     <string name="notif_sessions">工作階段：%1$d</string>
     <string name="notif_sessions_wake_lock">工作階段：%1$d（已持有喚醒鎖）</string>
     <string name="notif_action_exit">結束</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys:%1$s。正在顯示預設按鍵。</string>
     <string name="pref_cat_remote">遠端存取</string>
     <string name="pref_ssh_title">啟動 SSH 伺服器</string>
-    <string name="pref_ssh_summary">在新的工作階段中於連接埠 8022 啟動 OpenSSH,以便從電腦使用 Cortex(第一次會安裝;cortex-sshd stop 可停止)</string>
+    <string name="pref_ssh_summary">在新的工作階段中於連接埠 8022 啟動 OpenSSH,以便從電腦使用 Ubuntu LTS(第一次會安裝;cortex-sshd stop 可停止)</string>
     <string name="servers_channel_name">本機網頁伺服器</string>
-    <string name="servers_channel_description">Cortex 中的程式啟動的網頁伺服器,可在瀏覽器中開啟</string>
+    <string name="servers_channel_description">Ubuntu LTS 中的程式啟動的網頁伺服器,可在瀏覽器中開啟</string>
     <string name="server_notification_title">%1$s 正在連接埠 %2$d 提供網頁</string>
     <string name="server_notification_title_unknown">連接埠 %1$d 上有網頁伺服器在執行</string>
     <string name="server_notification_text">輕觸以開啟 %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">停止</string>
     <string name="pref_cat_updates">更新</string>
     <string name="pref_update_prompt_title">啟動時通知</string>
-    <string name="pref_update_prompt_summary">有新版本時，每次開啟 Cortex 都會提示</string>
+    <string name="pref_update_prompt_summary">有新版本時，每次開啟 Ubuntu LTS 都會提示</string>
     <string name="pref_update_check_summary">已安裝版本：%1$s</string>
 </resources>

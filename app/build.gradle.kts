@@ -10,17 +10,16 @@ android {
     ndkVersion = "26.1.10909125"
 
     defaultConfig {
-        applicationId = "org.cortex.terminal"
+        applicationId = "com.ubuntu.lts"
         minSdk = 24
         // Target Android 15 (API 35) so Android / Play Protect installs cleanly without legacy
         // privacy warnings. Writable rootfs binaries (app_data_file) execute via libcortex-exec.so
         // in nativeLibraryDir (apk_data_file), which holds execute_no_trans under targetSdk >= 29.
         targetSdk = 35
-        // versionCode = MAJOR * 100000 + MINOR * 1000 + PATCH * 10 + FIX, so that a fix release
-        // (1.29.4.1 = 129041) fits between two patch releases (1.29.4 was 12904, 1.29.5 is 129050).
-        // Every code is larger than every one before the change, so updates install as before.
-        versionCode = 130110
-        versionName = "1.30.11"
+        // Ubuntu LTS is a new app identity (com.ubuntu.lts), so its version starts at 1.0.0.
+        // Increase versionCode for every release: Android only installs a newer code.
+        versionCode = 1
+        versionName = "1.0.0"
         // UbuntuOnDeviceTest (app/src/androidTest), on Firebase Test Lab
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -51,31 +50,29 @@ android {
         noCompress += listOf("gz", "tgz", "gpg", "zst")
     }
 
-    val releaseStoreFile = System.getenv("RELEASE_STORE_FILE")
-    val releaseStorePassword = System.getenv("RELEASE_STORE_PASSWORD")
-    val releaseKeyAlias = System.getenv("RELEASE_KEY_ALIAS")
-    val releaseKeyPassword = System.getenv("RELEASE_KEY_PASSWORD")
-    val resolvedCustomKeystore = if (!releaseStoreFile.isNullOrEmpty()) {
-        val candidate = file(releaseStoreFile)
-        if (candidate.exists()) candidate else rootProject.file(releaseStoreFile)
-    } else {
-        null
-    }
-    // The release key is never read from the repository (it used to be committed together with its
-    // password). It comes only from the environment, which CI fills from repository secrets.
-    val (activeKeystore, activeStorePass, activeAlias, activeKeyPass) = when {
-        resolvedCustomKeystore != null &&
-            resolvedCustomKeystore.exists() &&
-            !releaseStorePassword.isNullOrEmpty() &&
-            !releaseKeyAlias.isNullOrEmpty() &&
-            !releaseKeyPassword.isNullOrEmpty() -> {
-            listOf(resolvedCustomKeystore, releaseStorePassword, releaseKeyAlias, releaseKeyPassword)
-        }
-        else -> {
-            listOf(null, null, null, null)
+    // Release signing: this app is self-distributed, so the keystore and its passwords live in
+    // signing/ (they are committed on purpose). The environment can still override them in CI.
+    val keystorePropertiesFile = rootProject.file("signing/keystore.properties")
+    val keystoreProperties = java.util.Properties().apply {
+        if (keystorePropertiesFile.exists()) {
+            keystorePropertiesFile.inputStream().use { load(it) }
         }
     }
-    val hasReleaseSigning = activeKeystore != null
+    fun signingValue(envName: String, propertyName: String): String? =
+        System.getenv(envName)?.takeIf { it.isNotBlank() }
+            ?: keystoreProperties.getProperty(propertyName)?.takeIf { it.isNotBlank() }
+
+    val releaseStorePath = signingValue("RELEASE_STORE_FILE", "storeFile")
+    val releaseStorePassword = signingValue("RELEASE_STORE_PASSWORD", "storePassword")
+    val releaseKeyAlias = signingValue("RELEASE_KEY_ALIAS", "keyAlias")
+    val releaseKeyPassword = signingValue("RELEASE_KEY_PASSWORD", "keyPassword")
+    val resolvedCustomKeystore = releaseStorePath?.let { path ->
+        rootProject.file(path).takeIf { it.exists() } ?: file(path).takeIf { it.exists() }
+    }
+    val hasReleaseSigning = resolvedCustomKeystore != null &&
+        !releaseStorePassword.isNullOrEmpty() &&
+        !releaseKeyAlias.isNullOrEmpty() &&
+        !releaseKeyPassword.isNullOrEmpty()
 
     val isReleaseTaskRequested = gradle.startParameter.taskNames.any { taskName ->
         taskName.contains("Release", ignoreCase = true) &&
@@ -91,11 +88,12 @@ android {
 
     signingConfigs {
         create("release") {
-            if (hasReleaseSigning && activeKeystore != null) {
-                storeFile = activeKeystore as java.io.File
-                storePassword = activeStorePass as String
-                keyAlias = activeAlias as String
-                keyPassword = activeKeyPass as String
+            if (hasReleaseSigning) {
+                storeFile = resolvedCustomKeystore
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+                storeType = "PKCS12"
             } else {
                 initWith(getByName("debug"))
             }

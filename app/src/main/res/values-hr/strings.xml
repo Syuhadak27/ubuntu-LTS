@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Postavke Cortexa</string>
+    <string name="settings_title">Postavke Ubuntu LTSa</string>
     <string name="yes">Da</string>
     <string name="no">Ne</string>
     <string name="ok">U redu</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Prethodno podudaranje</string>
     <string name="search_next">Sljedeće podudaranje</string>
     <string name="search_close">Zatvori pretraživanje</string>
-    <string name="bootstrap_progress">Postavljanje okruženja Cortex Glibc…\nRaspakiravanje osnovnog sustava…</string>
+    <string name="bootstrap_progress">Postavljanje okruženja Ubuntu LTS Glibc…\nRaspakiravanje osnovnog sustava…</string>
     <string name="bootstrap_failed">Pokretanje okruženja nije uspjelo. Ponovno pokrenite aplikaciju.</string>
     <string name="storage_permission_title">Dopuštenje za upravljanje svim datotekama</string>
-    <string name="storage_permission_message">Cortex Terminal treba dopuštenje „Pristup svim datotekama” za upravljanje pohranom uređaja (/sdcard) i pokretanje razvojnih alata naredbenog retka s punim ovlastima.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal treba dopuštenje „Pristup svim datotekama” za upravljanje pohranom uređaja (/sdcard) i pokretanje razvojnih alata naredbenog retka s punim ovlastima.</string>
     <string name="storage_permission_grant">Dodijeli dopuštenje</string>
     <string name="storage_permission_open_failed">Nije moguće otvoriti postavke dopuštenja</string>
     <string name="check_for_updates">Provjeri ažuriranja</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Poslužitelj je odgovorio kodom %1$d</string>
     <string name="update_no_asset">U izdanju nije pronađena kompatibilna APK datoteka</string>
     <string name="update_connect_failed">Povezivanje s GitHubom nije uspjelo</string>
-    <string name="update_allow_unknown_sources">Dopustite Cortexu instaliranje nepoznatih aplikacija</string>
+    <string name="update_allow_unknown_sources">Dopustite Ubuntu LTSu instaliranje nepoznatih aplikacija</string>
     <string name="update_available_title">Dostupno je ažuriranje</string>
-    <string name="update_available_message">Dostupna je nova verzija Cortexa.\n\nTrenutačna verzija: %1$s\nNajnovija verzija: %2$s\n\n</string>
+    <string name="update_available_message">Dostupna je nova verzija Ubuntu LTSa.\n\nTrenutačna verzija: %1$s\nNajnovija verzija: %2$s\n\n</string>
     <string name="update_whats_new">Što je novo:\n</string>
     <string name="update_button_update">Ažuriraj</string>
-    <string name="update_up_to_date_message">Koristite najnoviju verziju Cortexa.\n\nTrenutačna verzija: %1$s\nNajnovija verzija: %2$s</string>
+    <string name="update_up_to_date_message">Koristite najnoviju verziju Ubuntu LTSa.\n\nTrenutačna verzija: %1$s\nNajnovija verzija: %2$s</string>
     <string name="update_settings_open_failed">Otvaranje postavki nije uspjelo: %1$s</string>
     <string name="update_temp_file_failed">Izrada privremene datoteke ažuriranja nije uspjela</string>
     <string name="update_preparing">Priprema ažuriranja…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Provjera ažuriranja nije uspjela</string>
     <string name="update_verification_failed_message">Preuzeto ažuriranje nije moglo biti provjereno ili njegov digitalni potpis ne odgovara ovoj aplikaciji.</string>
     <string name="update_install_permission_title">Potrebno je dopuštenje za instalaciju</string>
-    <string name="update_install_permission_message">Cortexu je potrebno dopuštenje za instaliranje preuzetih APK ažuriranja. Uključite „Dopusti iz ovog izvora” za Cortex u postavkama sustava.</string>
+    <string name="update_install_permission_message">Ubuntu LTSu je potrebno dopuštenje za instaliranje preuzetih APK ažuriranja. Uključite „Dopusti iz ovog izvora” za Ubuntu LTS u postavkama sustava.</string>
     <string name="update_installer_failed">Pokretanje instalatera nije uspjelo: %1$s</string>
-    <string name="notif_channel_description">Aktivne sesije terminala Cortexa</string>
+    <string name="notif_channel_description">Aktivne sesije terminala Ubuntu LTSa</string>
     <string name="notif_sessions">Sesije: %1$d</string>
     <string name="notif_sessions_wake_lock">Sesije: %1$d (wake lock aktivan)</string>
     <string name="notif_action_exit">Izlaz</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Prikazane su zadane tipke.</string>
     <string name="pref_cat_remote">Daljinski pristup</string>
     <string name="pref_ssh_title">Pokreni SSH poslužitelj</string>
-    <string name="pref_ssh_summary">Pokreće OpenSSH na priključku 8022 u novoj sesiji, za korištenje Cortexa s računala (prvi put ga instalira; cortex-sshd stop ga zaustavlja)</string>
+    <string name="pref_ssh_summary">Pokreće OpenSSH na priključku 8022 u novoj sesiji, za korištenje Ubuntu LTSa s računala (prvi put ga instalira; cortex-sshd stop ga zaustavlja)</string>
     <string name="servers_channel_name">Lokalni web-poslužitelji</string>
-    <string name="servers_channel_description">Web-poslužitelji koje pokreću programi u Cortexu, za otvaranje u pregledniku</string>
+    <string name="servers_channel_description">Web-poslužitelji koje pokreću programi u Ubuntu LTSu, za otvaranje u pregledniku</string>
     <string name="server_notification_title">%1$s poslužuje web-stranice na priključku %2$d</string>
     <string name="server_notification_title_unknown">Na priključku %1$d radi web-poslužitelj</string>
     <string name="server_notification_text">Dodirnite za otvaranje %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Zaustavi</string>
     <string name="pref_cat_updates">Ažuriranja</string>
     <string name="pref_update_prompt_title">Obavijesti pri pokretanju</string>
-    <string name="pref_update_prompt_summary">Kad izađe nova verzija, nudi se pri svakom otvaranju Cortexa</string>
+    <string name="pref_update_prompt_summary">Kad izađe nova verzija, nudi se pri svakom otvaranju Ubuntu LTSa</string>
     <string name="pref_update_check_summary">Instalirana verzija: %1$s</string>
 </resources>

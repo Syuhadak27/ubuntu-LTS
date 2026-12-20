@@ -10,8 +10,6 @@
 .cxx
 *.apk
 *.aab
-*.keystore
-*.jks
 extra-rootfs/
 hook-libs/
 /app/src/main/assets/devpkgs-*.tar.gz

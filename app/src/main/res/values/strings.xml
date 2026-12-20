@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Cortex</string>
-    <string name="settings_title">Cortex Settings</string>
+    <string name="app_name" translatable="false">Ubuntu LTS</string>
+    <string name="settings_title">Ubuntu LTS Settings</string>
 
     <!-- Generic buttons -->
     <string name="yes">Yes</string>
@@ -39,12 +39,12 @@
     <string name="search_close">Close search</string>
 
     <!-- First start -->
-    <string name="bootstrap_progress">Setting up Cortex Glibc environment…\nExtracting base system…</string>
+    <string name="bootstrap_progress">Setting up Ubuntu LTS Glibc environment…\nExtracting base system…</string>
     <string name="bootstrap_failed">Failed to initialize environment. Please restart the app.</string>
 
     <!-- Storage permission -->
     <string name="storage_permission_title">Manage All Files Permission</string>
-    <string name="storage_permission_message">Cortex Terminal requires \'All files access\' permission to manage device storage (/sdcard) and run CLI development tools with full privileges.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal requires \'All files access\' permission to manage device storage (/sdcard) and run CLI development tools with full privileges.</string>
     <string name="storage_permission_grant">Grant Permission</string>
     <string name="storage_permission_open_failed">Unable to open permission settings</string>
 
@@ -55,12 +55,12 @@
     <string name="update_server_code">Server responded with code %1$d</string>
     <string name="update_no_asset">No compatible APK asset found in release</string>
     <string name="update_connect_failed">Failed to connect to GitHub</string>
-    <string name="update_allow_unknown_sources">Please allow Cortex to install unknown apps</string>
+    <string name="update_allow_unknown_sources">Please allow Ubuntu LTS to install unknown apps</string>
     <string name="update_available_title">Update Available</string>
-    <string name="update_available_message">A new version of Cortex is available.\n\nCurrent version: %1$s\nLatest version: %2$s\n\n</string>
+    <string name="update_available_message">A new version of Ubuntu LTS is available.\n\nCurrent version: %1$s\nLatest version: %2$s\n\n</string>
     <string name="update_whats_new">What\'s New:\n</string>
     <string name="update_button_update">Update</string>
-    <string name="update_up_to_date_message">You are using the latest version of Cortex.\n\nCurrent version: %1$s\nLatest version: %2$s</string>
+    <string name="update_up_to_date_message">You are using the latest version of Ubuntu LTS.\n\nCurrent version: %1$s\nLatest version: %2$s</string>
     <string name="update_settings_open_failed">Failed to open settings: %1$s</string>
     <string name="update_temp_file_failed">Failed to create temporary update file</string>
     <string name="update_preparing">Preparing update…</string>
@@ -74,12 +74,12 @@
     <string name="update_verification_failed_title">Update Verification Failed</string>
     <string name="update_verification_failed_message">The downloaded update could not be verified or its digital signature does not match this app.</string>
     <string name="update_install_permission_title">Install Permission Required</string>
-    <string name="update_install_permission_message">Cortex needs permission to install downloaded APK updates. Please enable \'Allow from this source\' for Cortex in system settings.</string>
+    <string name="update_install_permission_message">Ubuntu LTS needs permission to install downloaded APK updates. Please enable \'Allow from this source\' for Ubuntu LTS in system settings.</string>
     <string name="update_installer_failed">Failed to launch installer: %1$s</string>
 
     <!-- Foreground service notification -->
-    <string name="notif_channel_name" translatable="false">Cortex Terminal</string>
-    <string name="notif_channel_description">Cortex active terminal sessions</string>
+    <string name="notif_channel_name" translatable="false">Ubuntu LTS Terminal</string>
+    <string name="notif_channel_description">Ubuntu LTS active terminal sessions</string>
     <string name="notif_sessions">Sessions: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessions: %1$d (wake lock held)</string>
     <string name="notif_action_exit">Exit</string>
@@ -123,9 +123,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. The default keys are shown.</string>
     <string name="pref_cat_remote">Remote access</string>
     <string name="pref_ssh_title">Start the SSH server</string>
-    <string name="pref_ssh_summary">Starts OpenSSH on port 8022 in a new session, to use Cortex from a computer (installs it the first time; cortex-sshd stop ends it)</string>
+    <string name="pref_ssh_summary">Starts OpenSSH on port 8022 in a new session, to use Ubuntu LTS from a computer (installs it the first time; cortex-sshd stop ends it)</string>
     <string name="servers_channel_name">Local web servers</string>
-    <string name="servers_channel_description">Web servers that programs in Cortex start, to open them in the browser</string>
+    <string name="servers_channel_description">Web servers that programs in Ubuntu LTS start, to open them in the browser</string>
     <string name="server_notification_title">%1$s serves web pages on port %2$d</string>
     <string name="server_notification_title_unknown">A web server runs on port %1$d</string>
     <string name="server_notification_text">Tap to open %1$s</string>
@@ -161,6 +161,6 @@
     <string name="desktop_stop">Stop</string>
     <string name="pref_cat_updates">Updates</string>
     <string name="pref_update_prompt_title">Notify at startup</string>
-    <string name="pref_update_prompt_summary">When a new version is out, offer it every time Cortex opens</string>
+    <string name="pref_update_prompt_summary">When a new version is out, offer it every time Ubuntu LTS opens</string>
     <string name="pref_update_check_summary">Installed version: %1$s</string>
 </resources>

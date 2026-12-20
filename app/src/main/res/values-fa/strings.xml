@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">تنظیمات Cortex</string>
+    <string name="settings_title">تنظیمات Ubuntu LTS</string>
     <string name="yes">بله</string>
     <string name="no">خیر</string>
     <string name="ok">تأیید</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">نتیجه قبلی</string>
     <string name="search_next">نتیجه بعدی</string>
     <string name="search_close">بستن جستجو</string>
-    <string name="bootstrap_progress">در حال راه‌اندازی محیط Cortex Glibc…\nدر حال استخراج سیستم پایه…</string>
+    <string name="bootstrap_progress">در حال راه‌اندازی محیط Ubuntu LTS Glibc…\nدر حال استخراج سیستم پایه…</string>
     <string name="bootstrap_failed">راه‌اندازی محیط ناموفق بود. لطفاً برنامه را دوباره اجرا کنید.</string>
     <string name="storage_permission_title">مجوز مدیریت همه فایل‌ها</string>
-    <string name="storage_permission_message">Cortex Terminal برای مدیریت حافظه دستگاه (/sdcard) و اجرای ابزارهای توسعه خط فرمان با دسترسی کامل به مجوز «دسترسی به همه فایل‌ها» نیاز دارد.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal برای مدیریت حافظه دستگاه (/sdcard) و اجرای ابزارهای توسعه خط فرمان با دسترسی کامل به مجوز «دسترسی به همه فایل‌ها» نیاز دارد.</string>
     <string name="storage_permission_grant">اعطای مجوز</string>
     <string name="storage_permission_open_failed">باز کردن تنظیمات مجوز ممکن نیست</string>
     <string name="check_for_updates">بررسی به‌روزرسانی‌ها</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">سرور با کد %1$d پاسخ داد</string>
     <string name="update_no_asset">فایل APK سازگاری در نسخه یافت نشد</string>
     <string name="update_connect_failed">اتصال به GitHub ناموفق بود</string>
-    <string name="update_allow_unknown_sources">لطفاً به Cortex اجازه نصب برنامه‌های ناشناس را بدهید</string>
+    <string name="update_allow_unknown_sources">لطفاً به Ubuntu LTS اجازه نصب برنامه‌های ناشناس را بدهید</string>
     <string name="update_available_title">به‌روزرسانی موجود است</string>
-    <string name="update_available_message">نسخه جدیدی از Cortex موجود است.\n\nنسخه فعلی: %1$s\nآخرین نسخه: %2$s\n\n</string>
+    <string name="update_available_message">نسخه جدیدی از Ubuntu LTS موجود است.\n\nنسخه فعلی: %1$s\nآخرین نسخه: %2$s\n\n</string>
     <string name="update_whats_new">تازه‌ها:\n</string>
     <string name="update_button_update">به‌روزرسانی</string>
-    <string name="update_up_to_date_message">شما از آخرین نسخه Cortex استفاده می‌کنید.\n\nنسخه فعلی: %1$s\nآخرین نسخه: %2$s</string>
+    <string name="update_up_to_date_message">شما از آخرین نسخه Ubuntu LTS استفاده می‌کنید.\n\nنسخه فعلی: %1$s\nآخرین نسخه: %2$s</string>
     <string name="update_settings_open_failed">باز کردن تنظیمات ناموفق بود: %1$s</string>
     <string name="update_temp_file_failed">ایجاد فایل موقت به‌روزرسانی ناموفق بود</string>
     <string name="update_preparing">در حال آماده‌سازی به‌روزرسانی…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">تأیید به‌روزرسانی ناموفق بود</string>
     <string name="update_verification_failed_message">به‌روزرسانی دانلودشده تأیید نشد یا امضای دیجیتال آن با این برنامه مطابقت ندارد.</string>
     <string name="update_install_permission_title">مجوز نصب لازم است</string>
-    <string name="update_install_permission_message">Cortex برای نصب به‌روزرسانی‌های APK دانلودشده به مجوز نیاز دارد. لطفاً در تنظیمات سیستم، گزینه «اجازه از این منبع» را برای Cortex فعال کنید.</string>
+    <string name="update_install_permission_message">Ubuntu LTS برای نصب به‌روزرسانی‌های APK دانلودشده به مجوز نیاز دارد. لطفاً در تنظیمات سیستم، گزینه «اجازه از این منبع» را برای Ubuntu LTS فعال کنید.</string>
     <string name="update_installer_failed">اجرای نصب‌کننده ناموفق بود: %1$s</string>
-    <string name="notif_channel_description">نشست‌های فعال ترمینال Cortex</string>
+    <string name="notif_channel_description">نشست‌های فعال ترمینال Ubuntu LTS</string>
     <string name="notif_sessions">نشست‌ها: %1$d</string>
     <string name="notif_sessions_wake_lock">نشست‌ها: %1$d (قفل بیداری فعال است)</string>
     <string name="notif_action_exit">خروج</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. کلیدهای پیش‌فرض نمایش داده می‌شوند.</string>
     <string name="pref_cat_remote">دسترسی از راه دور</string>
     <string name="pref_ssh_title">راه‌اندازی سرور SSH</string>
-    <string name="pref_ssh_summary">OpenSSH را روی درگاه 8022 در نشستی تازه اجرا می‌کند تا از رایانه با Cortex کار کنید (بار اول نصبش می‌کند؛ cortex-sshd stop آن را متوقف می‌کند)</string>
+    <string name="pref_ssh_summary">OpenSSH را روی درگاه 8022 در نشستی تازه اجرا می‌کند تا از رایانه با Ubuntu LTS کار کنید (بار اول نصبش می‌کند؛ cortex-sshd stop آن را متوقف می‌کند)</string>
     <string name="servers_channel_name">سرورهای وب محلی</string>
-    <string name="servers_channel_description">سرورهای وبی که برنامه‌های Cortex اجرا می‌کنند، برای باز کردن در مرورگر</string>
+    <string name="servers_channel_description">سرورهای وبی که برنامه‌های Ubuntu LTS اجرا می‌کنند، برای باز کردن در مرورگر</string>
     <string name="server_notification_title">%1$s روی درگاه %2$d صفحه وب ارائه می‌کند</string>
     <string name="server_notification_title_unknown">یک سرور وب روی درگاه %1$d اجرا می‌شود</string>
     <string name="server_notification_text">برای باز کردن %1$s ضربه بزنید</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">توقف</string>
     <string name="pref_cat_updates">به‌روزرسانی‌ها</string>
     <string name="pref_update_prompt_title">اعلان هنگام شروع</string>
-    <string name="pref_update_prompt_summary">وقتی نسخهٔ جدیدی منتشر شود، هر بار که Cortex باز می‌شود پیشنهاد می‌شود</string>
+    <string name="pref_update_prompt_summary">وقتی نسخهٔ جدیدی منتشر شود، هر بار که Ubuntu LTS باز می‌شود پیشنهاد می‌شود</string>
     <string name="pref_update_check_summary">نسخهٔ نصب‌شده: %1$s</string>
 </resources>

@@ -447,11 +447,14 @@ android_su_direct() {
     fi
 
     if [ -z "${CORTEX_ROOT:-}" ]; then
-        if [ -d "/data/user/0/org.cortex.terminal/files/cortex" ]; then
-            CORTEX_ROOT="/data/user/0/org.cortex.terminal/files/cortex"
-        elif [ -d "/data/data/org.cortex.terminal/files/cortex" ]; then
-            CORTEX_ROOT="/data/data/org.cortex.terminal/files/cortex"
-        fi
+        for pkg in com.ubuntu.lts com.ubuntu.lts.debug org.cortex.terminal; do
+            for base in /data/user/0 /data/data; do
+                if [ -d "$base/$pkg/files/cortex" ]; then
+                    CORTEX_ROOT="$base/$pkg/files/cortex"
+                    break 2
+                fi
+            done
+        done
     fi
 
     local ROOT_HOME="$CORTEX_ROOT/root"

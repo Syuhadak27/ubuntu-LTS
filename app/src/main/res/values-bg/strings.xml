@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Настройки на Cortex</string>
+    <string name="settings_title">Настройки на Ubuntu LTS</string>
     <string name="yes">Да</string>
     <string name="no">Не</string>
     <string name="ok">ОК</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Предишно съвпадение</string>
     <string name="search_next">Следващо съвпадение</string>
     <string name="search_close">Затваряне на търсенето</string>
-    <string name="bootstrap_progress">Настройване на средата Cortex Glibc…\nИзвличане на основната система…</string>
+    <string name="bootstrap_progress">Настройване на средата Ubuntu LTS Glibc…\nИзвличане на основната система…</string>
     <string name="bootstrap_failed">Средата не можа да бъде инициализирана. Рестартирайте приложението.</string>
     <string name="storage_permission_title">Разрешение за управление на всички файлове</string>
-    <string name="storage_permission_message">Cortex Terminal се нуждае от разрешение „Достъп до всички файлове“, за да управлява хранилището на устройството (/sdcard) и да изпълнява инструменти за разработка от командния ред с пълни права.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal се нуждае от разрешение „Достъп до всички файлове“, за да управлява хранилището на устройството (/sdcard) и да изпълнява инструменти за разработка от командния ред с пълни права.</string>
     <string name="storage_permission_grant">Предоставяне на разрешение</string>
     <string name="storage_permission_open_failed">Настройките за разрешения не могат да бъдат отворени</string>
     <string name="check_for_updates">Проверка за актуализации</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Сървърът отговори с код %1$d</string>
     <string name="update_no_asset">В изданието не е намерен съвместим APK файл</string>
     <string name="update_connect_failed">Свързването с GitHub е неуспешно</string>
-    <string name="update_allow_unknown_sources">Позволете на Cortex да инсталира неизвестни приложения</string>
+    <string name="update_allow_unknown_sources">Позволете на Ubuntu LTS да инсталира неизвестни приложения</string>
     <string name="update_available_title">Налична е актуализация</string>
-    <string name="update_available_message">Налична е нова версия на Cortex.\n\nТекуща версия: %1$s\nПоследна версия: %2$s\n\n</string>
+    <string name="update_available_message">Налична е нова версия на Ubuntu LTS.\n\nТекуща версия: %1$s\nПоследна версия: %2$s\n\n</string>
     <string name="update_whats_new">Какво е новото:\n</string>
     <string name="update_button_update">Актуализиране</string>
-    <string name="update_up_to_date_message">Използвате последната версия на Cortex.\n\nТекуща версия: %1$s\nПоследна версия: %2$s</string>
+    <string name="update_up_to_date_message">Използвате последната версия на Ubuntu LTS.\n\nТекуща версия: %1$s\nПоследна версия: %2$s</string>
     <string name="update_settings_open_failed">Настройките не можаха да бъдат отворени: %1$s</string>
     <string name="update_temp_file_failed">Временният файл за актуализация не можа да бъде създаден</string>
     <string name="update_preparing">Подготовка на актуализацията…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Проверката на актуализацията е неуспешна</string>
     <string name="update_verification_failed_message">Изтеглената актуализация не можа да бъде проверена или цифровият ѝ подпис не съвпада с това приложение.</string>
     <string name="update_install_permission_title">Необходимо е разрешение за инсталиране</string>
-    <string name="update_install_permission_message">Cortex се нуждае от разрешение да инсталира изтеглените APK актуализации. Включете „Разрешаване от този източник“ за Cortex в системните настройки.</string>
+    <string name="update_install_permission_message">Ubuntu LTS се нуждае от разрешение да инсталира изтеглените APK актуализации. Включете „Разрешаване от този източник“ за Ubuntu LTS в системните настройки.</string>
     <string name="update_installer_failed">Инсталаторът не можа да бъде стартиран: %1$s</string>
-    <string name="notif_channel_description">Активни терминални сесии на Cortex</string>
+    <string name="notif_channel_description">Активни терминални сесии на Ubuntu LTS</string>
     <string name="notif_sessions">Сесии: %1$d</string>
     <string name="notif_sessions_wake_lock">Сесии: %1$d (wake lock е задържан)</string>
     <string name="notif_action_exit">Изход</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Показани са клавишите по подразбиране.</string>
     <string name="pref_cat_remote">Отдалечен достъп</string>
     <string name="pref_ssh_title">Стартиране на SSH сървъра</string>
-    <string name="pref_ssh_summary">Стартира OpenSSH на порт 8022 в нова сесия, за да използвате Cortex от компютър (първия път го инсталира; cortex-sshd stop го спира)</string>
+    <string name="pref_ssh_summary">Стартира OpenSSH на порт 8022 в нова сесия, за да използвате Ubuntu LTS от компютър (първия път го инсталира; cortex-sshd stop го спира)</string>
     <string name="servers_channel_name">Локални уеб сървъри</string>
-    <string name="servers_channel_description">Уеб сървъри, стартирани от програми в Cortex, за отваряне в браузъра</string>
+    <string name="servers_channel_description">Уеб сървъри, стартирани от програми в Ubuntu LTS, за отваряне в браузъра</string>
     <string name="server_notification_title">%1$s обслужва уеб страници на порт %2$d</string>
     <string name="server_notification_title_unknown">На порт %1$d работи уеб сървър</string>
     <string name="server_notification_text">Докоснете, за да отворите %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Спиране</string>
     <string name="pref_cat_updates">Актуализации</string>
     <string name="pref_update_prompt_title">Известие при стартиране</string>
-    <string name="pref_update_prompt_summary">Когато излезе нова версия, тя се предлага при всяко отваряне на Cortex</string>
+    <string name="pref_update_prompt_summary">Когато излезе нова версия, тя се предлага при всяко отваряне на Ubuntu LTS</string>
     <string name="pref_update_check_summary">Инсталирана версия: %1$s</string>
 </resources>

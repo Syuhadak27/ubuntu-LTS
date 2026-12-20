@@ -11,7 +11,7 @@ If you find a security problem in Cortex, please don't open a public issue. Writ
 - It cannot change Android, the system partition, the bootloader or other apps' private data. It cannot brick the phone. A broken package can break Cortex's own Ubuntu, and clearing the app's data (or reinstalling it) gives you a fresh one.
 - Uninstalling the app removes everything in its own storage. Nothing is left in the system.
 - **Shared storage is the exception.** If you allow storage access, programs in Cortex can read, change and delete your files in `/sdcard` (photos, downloads, documents) just like a file manager can. A bad `rm` there is not undone by clearing data or uninstalling, and files programs create there stay after uninstalling.
-- Ubuntu's files live in the app's private storage (`/data/data/org.cortex.terminal`), which other apps cannot read. Your phone's shared storage (`/sdcard`) is only reachable after you allow it.
+- Ubuntu's files live in the app's private storage (`/data/data/com.ubuntu.lts`), which other apps cannot read. Your phone's shared storage (`/sdcard`) is only reachable after you allow it.
 - Packages come from Ubuntu's own mirrors and `apt` checks Ubuntu's signatures, the same as on a PC. Cortex ships Ubuntu's keyring and does not add any other package source.
 
 **Using `tsu` / `android-su` on rooted phones is separate.** Those explicit commands call the phone's Android `su` binary (Magisk, KernelSU, APatch) only when you ask for Android host root; Ubuntu's local `sudo` and `su` never invoke phone root.

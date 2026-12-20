@@ -1,1 +1,1 @@
-Cortex Terminal
+Ubuntu LTS

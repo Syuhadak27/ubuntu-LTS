@@ -36,7 +36,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 object UpdateManager {
 
     private const val GITHUB_LATEST_RELEASE_URL =
-        "https://api.github.com/repos/ssfuisu/cortex/releases/latest"
+        "https://api.github.com/repos/Syuhadak27/ubuntu-LTS/releases/latest"
 
     data class ReleaseAsset(
         val name: String,
@@ -89,9 +89,9 @@ object UpdateManager {
                 @Suppress("DEPRECATION")
                 context.packageManager.getPackageInfo(context.packageName, 0)
             }
-            packageInfo.versionName ?: "1.24.55"
+            packageInfo.versionName ?: "1.0.0"
         } catch (e: Exception) {
-            "1.24.55"
+            "1.0.0"
         }
     }
 
@@ -129,7 +129,7 @@ object UpdateManager {
                 connection = url.openConnection() as HttpURLConnection
                 connection.connectTimeout = 10000
                 connection.readTimeout = 15000
-                connection.setRequestProperty("User-Agent", "Cortex-Terminal-App")
+                connection.setRequestProperty("User-Agent", "Ubuntu-LTS-App")
                 connection.setRequestProperty("Accept", "application/vnd.github.v3+json")
 
                 val responseCode = connection.responseCode
@@ -356,10 +356,10 @@ object UpdateManager {
         val filtered = lines
             .filter { line ->
                 val trimmed = line.trim()
-                !trimmed.startsWith("### Cortex Release") &&
-                !trimmed.startsWith("Cortex turns your Android device") &&
+                !trimmed.startsWith("### Ubuntu LTS Release") &&
+                !trimmed.startsWith("Ubuntu LTS turns your Android device") &&
                 !trimmed.startsWith("#### Included Packages") &&
-                !trimmed.startsWith("- `Cortex-")
+                !trimmed.startsWith("- `Ubuntu-LTS-")
             }
             .joinToString("\n")
             .trim()
@@ -465,7 +465,7 @@ object UpdateManager {
                     connection.instanceFollowRedirects = false
                     connection.connectTimeout = 15000
                     connection.readTimeout = 30000
-                    connection.setRequestProperty("User-Agent", "Cortex-Terminal-App")
+                    connection.setRequestProperty("User-Agent", "Ubuntu-LTS-App")
                     connection.setRequestProperty("Accept", "*/*")
 
                     activeConnection.set(connection)

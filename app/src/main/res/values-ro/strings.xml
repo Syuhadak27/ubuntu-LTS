@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Setări Cortex</string>
+    <string name="settings_title">Setări Ubuntu LTS</string>
     <string name="yes">Da</string>
     <string name="no">Nu</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Potrivirea anterioară</string>
     <string name="search_next">Potrivirea următoare</string>
     <string name="search_close">Închide căutarea</string>
-    <string name="bootstrap_progress">Se configurează mediul Cortex Glibc…\nSe extrage sistemul de bază…</string>
+    <string name="bootstrap_progress">Se configurează mediul Ubuntu LTS Glibc…\nSe extrage sistemul de bază…</string>
     <string name="bootstrap_failed">Mediul nu a putut fi inițializat. Repornește aplicația.</string>
     <string name="storage_permission_title">Permisiunea de gestionare a tuturor fișierelor</string>
-    <string name="storage_permission_message">Cortex Terminal are nevoie de permisiunea „Acces la toate fișierele” pentru a gestiona stocarea dispozitivului (/sdcard) și a rula instrumente de dezvoltare din linia de comandă cu toate privilegiile.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal are nevoie de permisiunea „Acces la toate fișierele” pentru a gestiona stocarea dispozitivului (/sdcard) și a rula instrumente de dezvoltare din linia de comandă cu toate privilegiile.</string>
     <string name="storage_permission_grant">Acordă permisiunea</string>
     <string name="storage_permission_open_failed">Setările de permisiuni nu pot fi deschise</string>
     <string name="check_for_updates">Caută actualizări</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Serverul a răspuns cu codul %1$d</string>
     <string name="update_no_asset">Nu s-a găsit niciun fișier APK compatibil în versiune</string>
     <string name="update_connect_failed">Conectarea la GitHub a eșuat</string>
-    <string name="update_allow_unknown_sources">Permite Cortex să instaleze aplicații necunoscute</string>
+    <string name="update_allow_unknown_sources">Permite Ubuntu LTS să instaleze aplicații necunoscute</string>
     <string name="update_available_title">Actualizare disponibilă</string>
-    <string name="update_available_message">Este disponibilă o versiune nouă de Cortex.\n\nVersiunea curentă: %1$s\nUltima versiune: %2$s\n\n</string>
+    <string name="update_available_message">Este disponibilă o versiune nouă de Ubuntu LTS.\n\nVersiunea curentă: %1$s\nUltima versiune: %2$s\n\n</string>
     <string name="update_whats_new">Noutăți:\n</string>
     <string name="update_button_update">Actualizează</string>
-    <string name="update_up_to_date_message">Folosești cea mai recentă versiune de Cortex.\n\nVersiunea curentă: %1$s\nUltima versiune: %2$s</string>
+    <string name="update_up_to_date_message">Folosești cea mai recentă versiune de Ubuntu LTS.\n\nVersiunea curentă: %1$s\nUltima versiune: %2$s</string>
     <string name="update_settings_open_failed">Setările nu au putut fi deschise: %1$s</string>
     <string name="update_temp_file_failed">Fișierul temporar de actualizare nu a putut fi creat</string>
     <string name="update_preparing">Se pregătește actualizarea…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verificarea actualizării a eșuat</string>
     <string name="update_verification_failed_message">Actualizarea descărcată nu a putut fi verificată sau semnătura ei digitală nu se potrivește cu această aplicație.</string>
     <string name="update_install_permission_title">Este necesară permisiunea de instalare</string>
-    <string name="update_install_permission_message">Cortex are nevoie de permisiunea de a instala actualizările APK descărcate. Activează „Permite din această sursă” pentru Cortex în setările sistemului.</string>
+    <string name="update_install_permission_message">Ubuntu LTS are nevoie de permisiunea de a instala actualizările APK descărcate. Activează „Permite din această sursă” pentru Ubuntu LTS în setările sistemului.</string>
     <string name="update_installer_failed">Programul de instalare nu a putut fi pornit: %1$s</string>
-    <string name="notif_channel_description">Sesiuni de terminal active Cortex</string>
+    <string name="notif_channel_description">Sesiuni de terminal active Ubuntu LTS</string>
     <string name="notif_sessions">Sesiuni: %1$d</string>
     <string name="notif_sessions_wake_lock">Sesiuni: %1$d (wake lock activ)</string>
     <string name="notif_action_exit">Ieșire</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Sunt afișate tastele implicite.</string>
     <string name="pref_cat_remote">Acces la distanță</string>
     <string name="pref_ssh_title">Pornește serverul SSH</string>
-    <string name="pref_ssh_summary">Pornește OpenSSH pe portul 8022 într-o sesiune nouă, pentru a folosi Cortex de pe un computer (îl instalează prima dată; cortex-sshd stop îl oprește)</string>
+    <string name="pref_ssh_summary">Pornește OpenSSH pe portul 8022 într-o sesiune nouă, pentru a folosi Ubuntu LTS de pe un computer (îl instalează prima dată; cortex-sshd stop îl oprește)</string>
     <string name="servers_channel_name">Servere web locale</string>
-    <string name="servers_channel_description">Servere web pornite de programele din Cortex, de deschis în browser</string>
+    <string name="servers_channel_description">Servere web pornite de programele din Ubuntu LTS, de deschis în browser</string>
     <string name="server_notification_title">%1$s servește pagini web pe portul %2$d</string>
     <string name="server_notification_title_unknown">Un server web rulează pe portul %1$d</string>
     <string name="server_notification_text">Atinge pentru a deschide %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Oprește</string>
     <string name="pref_cat_updates">Actualizări</string>
     <string name="pref_update_prompt_title">Anunță la pornire</string>
-    <string name="pref_update_prompt_summary">Când apare o versiune nouă, este propusă la fiecare deschidere a Cortex</string>
+    <string name="pref_update_prompt_summary">Când apare o versiune nouă, este propusă la fiecare deschidere a Ubuntu LTS</string>
     <string name="pref_update_check_summary">Versiune instalată: %1$s</string>
 </resources>

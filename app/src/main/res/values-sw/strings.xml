@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Mipangilio ya Cortex</string>
+    <string name="settings_title">Mipangilio ya Ubuntu LTS</string>
     <string name="yes">Ndiyo</string>
     <string name="no">Hapana</string>
     <string name="ok">Sawa</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Inayolingana ya awali</string>
     <string name="search_next">Inayolingana inayofuata</string>
     <string name="search_close">Funga utafutaji</string>
-    <string name="bootstrap_progress">Inaweka mazingira ya Cortex Glibc…\nInatoa mfumo msingi…</string>
+    <string name="bootstrap_progress">Inaweka mazingira ya Ubuntu LTS Glibc…\nInatoa mfumo msingi…</string>
     <string name="bootstrap_failed">Imeshindwa kuanzisha mazingira. Tafadhali anzisha upya programu.</string>
     <string name="storage_permission_title">Ruhusa ya Kudhibiti Faili Zote</string>
-    <string name="storage_permission_message">Cortex Terminal inahitaji ruhusa ya “Ufikiaji wa faili zote” ili kudhibiti hifadhi ya kifaa (/sdcard) na kuendesha zana za ukuzaji za CLI kwa mamlaka kamili.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal inahitaji ruhusa ya “Ufikiaji wa faili zote” ili kudhibiti hifadhi ya kifaa (/sdcard) na kuendesha zana za ukuzaji za CLI kwa mamlaka kamili.</string>
     <string name="storage_permission_grant">Toa Ruhusa</string>
     <string name="storage_permission_open_failed">Imeshindwa kufungua mipangilio ya ruhusa</string>
     <string name="check_for_updates">Angalia Masasisho</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Seva ilijibu kwa msimbo %1$d</string>
     <string name="update_no_asset">Hakuna faili ya APK inayooana iliyopatikana kwenye toleo</string>
     <string name="update_connect_failed">Imeshindwa kuunganisha kwenye GitHub</string>
-    <string name="update_allow_unknown_sources">Tafadhali ruhusu Cortex isakinishe programu zisizojulikana</string>
+    <string name="update_allow_unknown_sources">Tafadhali ruhusu Ubuntu LTS isakinishe programu zisizojulikana</string>
     <string name="update_available_title">Sasisho Linapatikana</string>
-    <string name="update_available_message">Toleo jipya la Cortex linapatikana.\n\nToleo la sasa: %1$s\nToleo jipya zaidi: %2$s\n\n</string>
+    <string name="update_available_message">Toleo jipya la Ubuntu LTS linapatikana.\n\nToleo la sasa: %1$s\nToleo jipya zaidi: %2$s\n\n</string>
     <string name="update_whats_new">Mapya:\n</string>
     <string name="update_button_update">Sasisha</string>
-    <string name="update_up_to_date_message">Unatumia toleo jipya zaidi la Cortex.\n\nToleo la sasa: %1$s\nToleo jipya zaidi: %2$s</string>
+    <string name="update_up_to_date_message">Unatumia toleo jipya zaidi la Ubuntu LTS.\n\nToleo la sasa: %1$s\nToleo jipya zaidi: %2$s</string>
     <string name="update_settings_open_failed">Imeshindwa kufungua mipangilio: %1$s</string>
     <string name="update_temp_file_failed">Imeshindwa kuunda faili ya muda ya sasisho</string>
     <string name="update_preparing">Inaandaa sasisho…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Uthibitishaji wa Sasisho Umeshindwa</string>
     <string name="update_verification_failed_message">Sasisho lililopakuliwa haliwezi kuthibitishwa au sahihi yake ya kidijitali hailingani na programu hii.</string>
     <string name="update_install_permission_title">Ruhusa ya Kusakinisha Inahitajika</string>
-    <string name="update_install_permission_message">Cortex inahitaji ruhusa ya kusakinisha masasisho ya APK yaliyopakuliwa. Tafadhali washa “Ruhusu kutoka chanzo hiki” kwa Cortex kwenye mipangilio ya mfumo.</string>
+    <string name="update_install_permission_message">Ubuntu LTS inahitaji ruhusa ya kusakinisha masasisho ya APK yaliyopakuliwa. Tafadhali washa “Ruhusu kutoka chanzo hiki” kwa Ubuntu LTS kwenye mipangilio ya mfumo.</string>
     <string name="update_installer_failed">Imeshindwa kuzindua kisakinishi: %1$s</string>
-    <string name="notif_channel_description">Vipindi vinavyotumika vya terminal ya Cortex</string>
+    <string name="notif_channel_description">Vipindi vinavyotumika vya terminal ya Ubuntu LTS</string>
     <string name="notif_sessions">Vipindi: %1$d</string>
     <string name="notif_sessions_wake_lock">Vipindi: %1$d (wake lock imeshikiliwa)</string>
     <string name="notif_action_exit">Toka</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Vitufe chaguomsingi vinaonyeshwa.</string>
     <string name="pref_cat_remote">Ufikiaji wa mbali</string>
     <string name="pref_ssh_title">Anzisha seva ya SSH</string>
-    <string name="pref_ssh_summary">Huanzisha OpenSSH kwenye mlango 8022 katika kipindi kipya, ili kutumia Cortex kutoka kwenye kompyuta (huisakinisha mara ya kwanza; cortex-sshd stop huisimamisha)</string>
+    <string name="pref_ssh_summary">Huanzisha OpenSSH kwenye mlango 8022 katika kipindi kipya, ili kutumia Ubuntu LTS kutoka kwenye kompyuta (huisakinisha mara ya kwanza; cortex-sshd stop huisimamisha)</string>
     <string name="servers_channel_name">Seva za wavuti za ndani</string>
-    <string name="servers_channel_description">Seva za wavuti zinazoanzishwa na programu za Cortex, za kufungua kwenye kivinjari</string>
+    <string name="servers_channel_description">Seva za wavuti zinazoanzishwa na programu za Ubuntu LTS, za kufungua kwenye kivinjari</string>
     <string name="server_notification_title">%1$s inatoa kurasa za wavuti kwenye mlango %2$d</string>
     <string name="server_notification_title_unknown">Seva ya wavuti inaendeshwa kwenye mlango %1$d</string>
     <string name="server_notification_text">Gusa ili kufungua %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Simamisha</string>
     <string name="pref_cat_updates">Masasisho</string>
     <string name="pref_update_prompt_title">Arifu wakati wa kufungua</string>
-    <string name="pref_update_prompt_summary">Toleo jipya likitoka, litapendekezwa kila mara Cortex inapofunguliwa</string>
+    <string name="pref_update_prompt_summary">Toleo jipya likitoka, litapendekezwa kila mara Ubuntu LTS inapofunguliwa</string>
     <string name="pref_update_check_summary">Toleo lililosakinishwa: %1$s</string>
 </resources>

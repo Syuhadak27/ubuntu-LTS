@@ -32,7 +32,7 @@ class TerminalSession(
     var onCloseRequested: (() -> Unit)? = null
     var exitCode: Int? = null
         private set
-    var title = "Cortex"
+    var title = "Ubuntu LTS"
 
     /** The name the user gave this session (a long press on its tab); null: its number. */
     @Volatile

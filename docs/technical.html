@@ -305,8 +305,8 @@ footer a:hover{color:var(--ink)}
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <div class="right">
-      <a class="gh" href="https://github.com/ssfuisu/cortex">GitHub <b id="stars"></b></a>
-      <a class="btn dark small" href="https://github.com/ssfuisu/cortex/releases/latest">Download</a>
+      <a class="gh" href="https://github.com/Syuhadak27/ubuntu-LTS">GitHub <b id="stars"></b></a>
+      <a class="btn dark small" href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest">Download</a>
     </div>
   </div>
 </nav>
@@ -315,11 +315,11 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <a class="eyebrow" id="release-pill" href="https://github.com/ssfuisu/cortex/blob/main/CHANGELOG.md"><span class="dot"></span><span id="release-text">Latest release on GitHub</span></a>
+        <a class="eyebrow" id="release-pill" href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/CHANGELOG.md"><span class="dot"></span><span id="release-text">Latest release on GitHub</span></a>
         <h1>Ubuntu on your phone. <span class="soft">Its own packages, on the phone's own CPU.</span></h1>
         <p class="lead">Cortex runs Ubuntu 26.04's arm64 programs, installed with <code>apt</code>, as ordinary processes of an Android app. A small <code>LD_PRELOAD</code> library maps the paths and covers for what Android forbids. No root, no <code>ptrace</code>, no virtual machine.</p>
         <div class="cta">
-          <a class="btn dark" href="https://github.com/ssfuisu/cortex/releases/latest">Download the APK <span class="v" id="btn-version"></span></a>
+          <a class="btn dark" href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest">Download the APK <span class="v" id="btn-version"></span></a>
           <a class="btn light" href="#how">How it works</a>
         </div>
         <div class="fine"><span>Android 7.0+</span><span>arm64 and 32-bit ARM</span><span>Apache 2.0</span><span>No ads, no trackers</span></div>
@@ -382,7 +382,7 @@ footer a:hover{color:var(--ink)}
           </tbody>
         </table>
       </div>
-      <p class="tblnote">Cortex contains no fakechroot or PRoot code. Don't take the speed for granted: <a href="https://github.com/ssfuisu/cortex/blob/main/tests/bench/compare.sh">compare.sh</a> runs the same tests in Cortex and in proot-distro on your phone.</p>
+      <p class="tblnote">Cortex contains no fakechroot or PRoot code. Don't take the speed for granted: <a href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/tests/bench/compare.sh">compare.sh</a> runs the same tests in Cortex and in proot-distro on your phone.</p>
     </div>
   </section>
 
@@ -436,8 +436,8 @@ footer a:hover{color:var(--ink)}
         <h2>The library costs nanoseconds, only where a path is involved.</h2>
         <p class="intro" style="margin-bottom:0">Code that doesn't call the kernel runs exactly as fast as it would anywhere. Measured on one 8-core phone (Linux 4.14, one big core, median of 9 runs). Run the same on yours:</p>
         <div class="code">
-          <div class="bar-top"><span>bash</span><button type="button" class="copy" data-copy="curl -fsSL https://raw.githubusercontent.com/ssfuisu/cortex/main/tests/bench/compare.sh | bash">Copy</button></div>
-          <pre><span class="p">$ </span>curl -fsSL https://raw.githubusercontent.com/ssfuisu/cortex/main/tests/bench/compare.sh | bash</pre>
+          <div class="bar-top"><span>bash</span><button type="button" class="copy" data-copy="curl -fsSL https://raw.githubusercontent.com/Syuhadak27/ubuntu-LTS/main/tests/bench/compare.sh | bash">Copy</button></div>
+          <pre><span class="p">$ </span>curl -fsSL https://raw.githubusercontent.com/Syuhadak27/ubuntu-LTS/main/tests/bench/compare.sh | bash</pre>
         </div>
       </div>
       <div class="bars" aria-label="Time the library adds per call">
@@ -524,7 +524,7 @@ footer a:hover{color:var(--ink)}
       <div>
         <h2>Running in a few minutes.</h2>
         <ol class="steps">
-          <li><b>Download the APK</b><p><code>Cortex-arm64-v8a-signed.apk</code> from the <a href="https://github.com/ssfuisu/cortex/releases/latest">latest release</a>, or <code>armeabi-v7a</code> for 32-bit phones.</p></li>
+          <li><b>Download the APK</b><p><code>Ubuntu-LTS-arm64-v8a-signed.apk</code> from the <a href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest">latest release</a>, or <code>armeabi-v7a</code> for 32-bit phones.</p></li>
           <li><b>Install and open it</b><p>Ubuntu's base system is unpacked once. Allow storage access if you want <code>/sdcard</code>.</p></li>
           <li><b>Use apt</b><p>The first install fetches the package lists itself.</p></li>
         </ol>
@@ -537,9 +537,9 @@ footer a:hover{color:var(--ink)}
 <span class="p">$ </span>cortex-desktop install xfce  <span class="c"># optional desktop</span></pre>
         </div>
         <div class="code">
-          <div class="bar-top"><span>verify a download</span><button type="button" class="copy" data-copy="gh attestation verify Cortex-arm64-v8a-signed.apk --repo ssfuisu/cortex">Copy</button></div>
+          <div class="bar-top"><span>verify a download</span><button type="button" class="copy" data-copy="gh attestation verify Ubuntu-LTS-arm64-v8a-signed.apk --repo Syuhadak27/ubuntu-LTS">Copy</button></div>
           <pre><span class="c"># built by GitHub Actions from the tagged source</span>
-<span class="p">$ </span>gh attestation verify Cortex-arm64-v8a-signed.apk --repo ssfuisu/cortex
+<span class="p">$ </span>gh attestation verify Ubuntu-LTS-arm64-v8a-signed.apk --repo Syuhadak27/ubuntu-LTS
 <span class="p">$ </span>sha256sum -c SHA256SUMS.txt --ignore-missing</pre>
         </div>
       </div>
@@ -551,14 +551,14 @@ footer a:hover{color:var(--ink)}
     <h2>Asked often, answered plainly.</h2>
     <div class="faq">
       <details><summary>Is this just PRoot or fakechroot?</summary><div class="ans"><p>Not PRoot: nothing traces the programs. Close to fakechroot: an <code>LD_PRELOAD</code> library maps <code>/usr</code> and <code>/etc</code> into the app's storage and emulates userspace privileges, which is fakechroot's and fakeroot's technique. Cortex doesn't contain their code. It was written for what Android adds: the seccomp filter, no hard links, no SysV shared memory, execution under targetSdk 35 SELinux policies, and static programs.</p></div></details>
-      <details><summary>Can it break my phone?</summary><div class="ans"><p>No. Everything runs as the app's own Android user, inside the app sandbox, so it cannot touch Android, the system or other apps' private data. If you allow storage access, programs can change your files in <code>/sdcard</code> like a file manager could. Use <code>tsu</code> only when you intentionally want Android host root on a rooted device. See <a href="https://github.com/ssfuisu/cortex/blob/main/SECURITY.md">SECURITY.md</a>.</p></div></details>
-      <details><summary>How do I know the APK is the code on GitHub?</summary><div class="ans"><p>Releases are built and signed by GitHub Actions from the tagged source, and each APK has a build attestation: <code>gh attestation verify</code> shows the workflow and commit it came from. Checksums and the signing key are in <a href="https://github.com/ssfuisu/cortex/blob/main/signing/README.md">signing/README.md</a>.</p></div></details>
+      <details><summary>Can it break my phone?</summary><div class="ans"><p>No. Everything runs as the app's own Android user, inside the app sandbox, so it cannot touch Android, the system or other apps' private data. If you allow storage access, programs can change your files in <code>/sdcard</code> like a file manager could. Use <code>tsu</code> only when you intentionally want Android host root on a rooted device. See <a href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/SECURITY.md">SECURITY.md</a>.</p></div></details>
+      <details><summary>How do I know the APK is the code on GitHub?</summary><div class="ans"><p>Releases are built and signed by GitHub Actions from the tagged source, and each APK has a build attestation: <code>gh attestation verify</code> shows the workflow and commit it came from. Checksums and the signing key are in <a href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/signing/README.md">signing/README.md</a>.</p></div></details>
       <details><summary>How do sudo, su, and tsu work?</summary><div class="ans"><p>Sessions start as normal user <code>cortex@localhost</code> with passwordless <code>sudo</code>. <code>sudo</code> and <code>su</code> stay strictly inside Ubuntu; <code>tsu</code> (or <code>su --android</code>) invokes real Android host <code>su</code> on rooted phones without colliding with Ubuntu commands.</p></div></details>
       <details><summary>Can I run Docker or Podman?</summary><div class="ans"><p>No. Containers need Linux namespaces, mounts and cgroups, which Android does not give ordinary apps.</p></div></details>
       <details><summary>Why does Go need special code?</summary><div class="ans"><p>Go programs don't use the C library, they make their system calls themselves, so a preloaded library never sees them. Cortex adds a small piece of code to Go 1.19+ programs before their first start that does the same path mapping.</p></div></details>
       <details><summary>Is there a desktop or GUI?</summary><div class="ans"><p>Yes, as an add-on. The menu's <em>Desktop</em> button installs XFCE and Firefox and shows it inside the app with touch or touchpad control, a shared clipboard and sound. It is X11 drawn by the CPU, so it suits editors and browsing more than games.</p></div></details>
       <details><summary>Which phones are supported?</summary><div class="ans"><p>Android 7.0 and newer (<code>targetSdk 35</code>), with APKs for 64-bit (arm64-v8a) and 32-bit (armeabi-v7a) ARM.</p></div></details>
-      <details><summary>Where do I report problems?</summary><div class="ans"><p><em>Settings › Send a bug report</em> writes a file with the versions and logs. Attach it to a <a href="https://github.com/ssfuisu/cortex/issues">GitHub issue</a> or send it on <a href="https://t.me/ratzgn">Telegram</a>.</p></div></details>
+      <details><summary>Where do I report problems?</summary><div class="ans"><p><em>Settings › Send a bug report</em> writes a file with the versions and logs. Attach it to a <a href="https://github.com/Syuhadak27/ubuntu-LTS/issues">GitHub issue</a> or send it on <a href="https://t.me/ratzgn">Telegram</a>.</p></div></details>
     </div>
   </section>
 
@@ -569,8 +569,8 @@ footer a:hover{color:var(--ink)}
         <p>Free and open source. Download the APK, run <code>apt</code>, get to work.</p>
       </div>
       <div class="cta">
-        <a class="btn dark" href="https://github.com/ssfuisu/cortex/releases/latest">Download the APK</a>
-        <a class="btn light" href="https://github.com/ssfuisu/cortex">Source code</a>
+        <a class="btn dark" href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest">Download the APK</a>
+        <a class="btn light" href="https://github.com/Syuhadak27/ubuntu-LTS">Source code</a>
       </div>
     </div>
   </div>
@@ -581,11 +581,11 @@ footer a:hover{color:var(--ink)}
     <span>Cortex Terminal · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></span>
     <nav aria-label="Footer">
       <a href="./">Home</a>
-      <a href="https://github.com/ssfuisu/cortex">Source</a>
-      <a href="https://github.com/ssfuisu/cortex/releases">Releases</a>
-      <a href="https://github.com/ssfuisu/cortex/blob/main/CHANGELOG.md">Changelog</a>
+      <a href="https://github.com/Syuhadak27/ubuntu-LTS">Source</a>
+      <a href="https://github.com/Syuhadak27/ubuntu-LTS/releases">Releases</a>
+      <a href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/CHANGELOG.md">Changelog</a>
       <a href="compat.html">Packages</a>
-      <a href="https://github.com/ssfuisu/cortex/blob/main/SECURITY.md">Security</a>
+      <a href="https://github.com/Syuhadak27/ubuntu-LTS/blob/main/SECURITY.md">Security</a>
       <a href="https://t.me/ratzgn">Telegram</a>
     </nav>
   </div>
@@ -608,12 +608,12 @@ footer a:hover{color:var(--ink)}
   });
 
   // The latest release and the star count, from GitHub (the page works without them)
-  fetch('https://api.github.com/repos/ssfuisu/cortex/releases/latest').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+  fetch('https://api.github.com/repos/Syuhadak27/ubuntu-LTS/releases/latest').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !j.tag_name) return;
     document.getElementById('release-text').textContent = j.tag_name + ' is out: see what changed';
     document.getElementById('btn-version').textContent = j.tag_name;
   }).catch(function () {});
-  fetch('https://api.github.com/repos/ssfuisu/cortex').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+  fetch('https://api.github.com/repos/Syuhadak27/ubuntu-LTS').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (j && typeof j.stargazers_count === 'number') document.getElementById('stars').textContent = '★ ' + j.stargazers_count;
   }).catch(function () {});
 
@@ -639,7 +639,7 @@ footer a:hover{color:var(--ink)}
     fetch(urls[0], { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(showPackages).catch(function () { load(urls.slice(1)); });
   }
-  load(['https://raw.githubusercontent.com/ssfuisu/cortex/main/docs/compat.json', 'compat.json']);
+  load(['https://raw.githubusercontent.com/Syuhadak27/ubuntu-LTS/main/docs/compat.json', 'compat.json']);
 })();
 </script>
 </body>

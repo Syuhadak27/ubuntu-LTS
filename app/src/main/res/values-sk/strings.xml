@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Nastavenia Cortex</string>
+    <string name="settings_title">Nastavenia Ubuntu LTS</string>
     <string name="yes">Áno</string>
     <string name="no">Nie</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Predchádzajúca zhoda</string>
     <string name="search_next">Ďalšia zhoda</string>
     <string name="search_close">Zavrieť hľadanie</string>
-    <string name="bootstrap_progress">Nastavuje sa prostredie Cortex Glibc…\nRozbaľuje sa základný systém…</string>
+    <string name="bootstrap_progress">Nastavuje sa prostredie Ubuntu LTS Glibc…\nRozbaľuje sa základný systém…</string>
     <string name="bootstrap_failed">Prostredie sa nepodarilo inicializovať. Reštartujte aplikáciu.</string>
     <string name="storage_permission_title">Povolenie na správu všetkých súborov</string>
-    <string name="storage_permission_message">Cortex Terminal potrebuje povolenie „Prístup ku všetkým súborom“, aby mohol spravovať úložisko zariadenia (/sdcard) a spúšťať vývojárske nástroje v príkazovom riadku s plnými oprávneniami.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal potrebuje povolenie „Prístup ku všetkým súborom“, aby mohol spravovať úložisko zariadenia (/sdcard) a spúšťať vývojárske nástroje v príkazovom riadku s plnými oprávneniami.</string>
     <string name="storage_permission_grant">Udeliť povolenie</string>
     <string name="storage_permission_open_failed">Nastavenia povolení sa nepodarilo otvoriť</string>
     <string name="check_for_updates">Skontrolovať aktualizácie</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Server odpovedal kódom %1$d</string>
     <string name="update_no_asset">Vo vydaní sa nenašiel kompatibilný súbor APK</string>
     <string name="update_connect_failed">Pripojenie ku GitHubu zlyhalo</string>
-    <string name="update_allow_unknown_sources">Povoľte aplikácii Cortex inštalovať neznáme aplikácie</string>
+    <string name="update_allow_unknown_sources">Povoľte aplikácii Ubuntu LTS inštalovať neznáme aplikácie</string>
     <string name="update_available_title">K dispozícii je aktualizácia</string>
-    <string name="update_available_message">K dispozícii je nová verzia Cortex.\n\nAktuálna verzia: %1$s\nNajnovšia verzia: %2$s\n\n</string>
+    <string name="update_available_message">K dispozícii je nová verzia Ubuntu LTS.\n\nAktuálna verzia: %1$s\nNajnovšia verzia: %2$s\n\n</string>
     <string name="update_whats_new">Čo je nové:\n</string>
     <string name="update_button_update">Aktualizovať</string>
-    <string name="update_up_to_date_message">Používate najnovšiu verziu Cortex.\n\nAktuálna verzia: %1$s\nNajnovšia verzia: %2$s</string>
+    <string name="update_up_to_date_message">Používate najnovšiu verziu Ubuntu LTS.\n\nAktuálna verzia: %1$s\nNajnovšia verzia: %2$s</string>
     <string name="update_settings_open_failed">Nastavenia sa nepodarilo otvoriť: %1$s</string>
     <string name="update_temp_file_failed">Dočasný súbor aktualizácie sa nepodarilo vytvoriť</string>
     <string name="update_preparing">Príprava aktualizácie…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Overenie aktualizácie zlyhalo</string>
     <string name="update_verification_failed_message">Stiahnutú aktualizáciu sa nepodarilo overiť alebo jej digitálny podpis nezodpovedá tejto aplikácii.</string>
     <string name="update_install_permission_title">Vyžaduje sa povolenie na inštaláciu</string>
-    <string name="update_install_permission_message">Cortex potrebuje povolenie na inštaláciu stiahnutých aktualizácií APK. V nastaveniach systému povoľte pre Cortex možnosť „Povoliť z tohto zdroja“.</string>
+    <string name="update_install_permission_message">Ubuntu LTS potrebuje povolenie na inštaláciu stiahnutých aktualizácií APK. V nastaveniach systému povoľte pre Ubuntu LTS možnosť „Povoliť z tohto zdroja“.</string>
     <string name="update_installer_failed">Inštalátor sa nepodarilo spustiť: %1$s</string>
-    <string name="notif_channel_description">Aktívne relácie terminálu Cortex</string>
+    <string name="notif_channel_description">Aktívne relácie terminálu Ubuntu LTS</string>
     <string name="notif_sessions">Relácie: %1$d</string>
     <string name="notif_sessions_wake_lock">Relácie: %1$d (wake lock aktívny)</string>
     <string name="notif_action_exit">Ukončiť</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Zobrazujú sa predvolené klávesy.</string>
     <string name="pref_cat_remote">Vzdialený prístup</string>
     <string name="pref_ssh_title">Spustiť server SSH</string>
-    <string name="pref_ssh_summary">Spustí OpenSSH na porte 8022 v novej relácii, aby ste mohli Cortex používať z počítača (prvýkrát ho nainštaluje; cortex-sshd stop ho ukončí)</string>
+    <string name="pref_ssh_summary">Spustí OpenSSH na porte 8022 v novej relácii, aby ste mohli Ubuntu LTS používať z počítača (prvýkrát ho nainštaluje; cortex-sshd stop ho ukončí)</string>
     <string name="servers_channel_name">Miestne webové servery</string>
-    <string name="servers_channel_description">Webové servery spustené programami v Cortexe, na otvorenie v prehliadači</string>
+    <string name="servers_channel_description">Webové servery spustené programami v Ubuntu LTSe, na otvorenie v prehliadači</string>
     <string name="server_notification_title">%1$s poskytuje webové stránky na porte %2$d</string>
     <string name="server_notification_title_unknown">Na porte %1$d beží webový server</string>
     <string name="server_notification_text">Klepnutím otvoríte %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Zastaviť</string>
     <string name="pref_cat_updates">Aktualizácie</string>
     <string name="pref_update_prompt_title">Upozorniť pri spustení</string>
-    <string name="pref_update_prompt_summary">Keď vyjde nová verzia, ponúkne sa pri každom otvorení Cortexu</string>
+    <string name="pref_update_prompt_summary">Keď vyjde nová verzia, ponúkne sa pri každom otvorení Ubuntu LTSu</string>
     <string name="pref_update_check_summary">Nainštalovaná verzia: %1$s</string>
 </resources>

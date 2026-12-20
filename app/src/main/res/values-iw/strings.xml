@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">הגדרות Cortex</string>
+    <string name="settings_title">הגדרות Ubuntu LTS</string>
     <string name="yes">כן</string>
     <string name="no">לא</string>
     <string name="ok">אישור</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">ההתאמה הקודמת</string>
     <string name="search_next">ההתאמה הבאה</string>
     <string name="search_close">סגירת החיפוש</string>
-    <string name="bootstrap_progress">מגדיר את סביבת Cortex Glibc…\nמחלץ את מערכת הבסיס…</string>
+    <string name="bootstrap_progress">מגדיר את סביבת Ubuntu LTS Glibc…\nמחלץ את מערכת הבסיס…</string>
     <string name="bootstrap_failed">אתחול הסביבה נכשל. הפעל מחדש את האפליקציה.</string>
     <string name="storage_permission_title">הרשאה לניהול כל הקבצים</string>
-    <string name="storage_permission_message">ל-Cortex Terminal נדרשת הרשאת ״גישה לכל הקבצים״ כדי לנהל את אחסון המכשיר (/sdcard) ולהריץ כלי פיתוח בשורת הפקודה עם הרשאות מלאות.</string>
+    <string name="storage_permission_message">ל-Ubuntu LTS Terminal נדרשת הרשאת ״גישה לכל הקבצים״ כדי לנהל את אחסון המכשיר (/sdcard) ולהריץ כלי פיתוח בשורת הפקודה עם הרשאות מלאות.</string>
     <string name="storage_permission_grant">מתן הרשאה</string>
     <string name="storage_permission_open_failed">לא ניתן לפתוח את הגדרות ההרשאות</string>
     <string name="check_for_updates">בדיקת עדכונים</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">השרת השיב בקוד %1$d</string>
     <string name="update_no_asset">לא נמצא קובץ APK תואם בגרסה</string>
     <string name="update_connect_failed">ההתחברות ל-GitHub נכשלה</string>
-    <string name="update_allow_unknown_sources">אפשר ל-Cortex להתקין אפליקציות לא מוכרות</string>
+    <string name="update_allow_unknown_sources">אפשר ל-Ubuntu LTS להתקין אפליקציות לא מוכרות</string>
     <string name="update_available_title">עדכון זמין</string>
-    <string name="update_available_message">גרסה חדשה של Cortex זמינה.\n\nהגרסה הנוכחית: %1$s\nהגרסה האחרונה: %2$s\n\n</string>
+    <string name="update_available_message">גרסה חדשה של Ubuntu LTS זמינה.\n\nהגרסה הנוכחית: %1$s\nהגרסה האחרונה: %2$s\n\n</string>
     <string name="update_whats_new">מה חדש:\n</string>
     <string name="update_button_update">עדכון</string>
-    <string name="update_up_to_date_message">אתה משתמש בגרסה האחרונה של Cortex.\n\nהגרסה הנוכחית: %1$s\nהגרסה האחרונה: %2$s</string>
+    <string name="update_up_to_date_message">אתה משתמש בגרסה האחרונה של Ubuntu LTS.\n\nהגרסה הנוכחית: %1$s\nהגרסה האחרונה: %2$s</string>
     <string name="update_settings_open_failed">פתיחת ההגדרות נכשלה: %1$s</string>
     <string name="update_temp_file_failed">יצירת קובץ העדכון הזמני נכשלה</string>
     <string name="update_preparing">מכין את העדכון…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">אימות העדכון נכשל</string>
     <string name="update_verification_failed_message">לא ניתן היה לאמת את העדכון שהורד, או שהחתימה הדיגיטלית שלו אינה תואמת לאפליקציה זו.</string>
     <string name="update_install_permission_title">נדרשת הרשאת התקנה</string>
-    <string name="update_install_permission_message">Cortex צריך הרשאה להתקין עדכוני APK שהורדו. הפעל ב״הגדרות המערכת״ את ״אפשר ממקור זה״ עבור Cortex.</string>
+    <string name="update_install_permission_message">Ubuntu LTS צריך הרשאה להתקין עדכוני APK שהורדו. הפעל ב״הגדרות המערכת״ את ״אפשר ממקור זה״ עבור Ubuntu LTS.</string>
     <string name="update_installer_failed">הפעלת המתקין נכשלה: %1$s</string>
-    <string name="notif_channel_description">הפעלות מסוף פעילות של Cortex</string>
+    <string name="notif_channel_description">הפעלות מסוף פעילות של Ubuntu LTS</string>
     <string name="notif_sessions">הפעלות: %1$d</string>
     <string name="notif_sessions_wake_lock">הפעלות: %1$d (נעילת השכמה פעילה)</string>
     <string name="notif_action_exit">יציאה</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. מוצגים מקשי ברירת המחדל.</string>
     <string name="pref_cat_remote">גישה מרחוק</string>
     <string name="pref_ssh_title">הפעלת שרת SSH</string>
-    <string name="pref_ssh_summary">מפעיל את OpenSSH בפורט 8022 בהפעלה חדשה, כדי להשתמש ב-Cortex ממחשב (מתקין אותו בפעם הראשונה; cortex-sshd stop עוצר אותו)</string>
+    <string name="pref_ssh_summary">מפעיל את OpenSSH בפורט 8022 בהפעלה חדשה, כדי להשתמש ב-Ubuntu LTS ממחשב (מתקין אותו בפעם הראשונה; cortex-sshd stop עוצר אותו)</string>
     <string name="servers_channel_name">שרתי אינטרנט מקומיים</string>
-    <string name="servers_channel_description">שרתי אינטרנט שתוכניות ב-Cortex מפעילות, לפתיחה בדפדפן</string>
+    <string name="servers_channel_description">שרתי אינטרנט שתוכניות ב-Ubuntu LTS מפעילות, לפתיחה בדפדפן</string>
     <string name="server_notification_title">%1$s מגיש דפי אינטרנט בפורט %2$d</string>
     <string name="server_notification_title_unknown">שרת אינטרנט פועל בפורט %1$d</string>
     <string name="server_notification_text">הקישו כדי לפתוח את %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">עצירה</string>
     <string name="pref_cat_updates">עדכונים</string>
     <string name="pref_update_prompt_title">הודעה בהפעלה</string>
-    <string name="pref_update_prompt_summary">כשיוצאת גרסה חדשה, היא מוצעת בכל פתיחה של Cortex</string>
+    <string name="pref_update_prompt_summary">כשיוצאת גרסה חדשה, היא מוצעת בכל פתיחה של Ubuntu LTS</string>
     <string name="pref_update_check_summary">הגרסה המותקנת: %1$s</string>
 </resources>

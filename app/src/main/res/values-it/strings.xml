@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Impostazioni di Cortex</string>
+    <string name="settings_title">Impostazioni di Ubuntu LTS</string>
     <string name="yes">Sì</string>
     <string name="no">No</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Risultato precedente</string>
     <string name="search_next">Risultato successivo</string>
     <string name="search_close">Chiudi ricerca</string>
-    <string name="bootstrap_progress">Configurazione dell’ambiente Cortex Glibc…\nEstrazione del sistema di base…</string>
+    <string name="bootstrap_progress">Configurazione dell’ambiente Ubuntu LTS Glibc…\nEstrazione del sistema di base…</string>
     <string name="bootstrap_failed">Impossibile inizializzare l’ambiente. Riavvia l’app.</string>
     <string name="storage_permission_title">Autorizzazione per gestire tutti i file</string>
-    <string name="storage_permission_message">Cortex Terminal richiede l’autorizzazione «Accesso a tutti i file» per gestire la memoria del dispositivo (/sdcard) ed eseguire strumenti di sviluppo da riga di comando con tutti i privilegi.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal richiede l’autorizzazione «Accesso a tutti i file» per gestire la memoria del dispositivo (/sdcard) ed eseguire strumenti di sviluppo da riga di comando con tutti i privilegi.</string>
     <string name="storage_permission_grant">Concedi autorizzazione</string>
     <string name="storage_permission_open_failed">Impossibile aprire le impostazioni delle autorizzazioni</string>
     <string name="check_for_updates">Controlla aggiornamenti</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Il server ha risposto con il codice %1$d</string>
     <string name="update_no_asset">Nessun APK compatibile trovato nella release</string>
     <string name="update_connect_failed">Impossibile connettersi a GitHub</string>
-    <string name="update_allow_unknown_sources">Consenti a Cortex di installare app sconosciute</string>
+    <string name="update_allow_unknown_sources">Consenti a Ubuntu LTS di installare app sconosciute</string>
     <string name="update_available_title">Aggiornamento disponibile</string>
-    <string name="update_available_message">È disponibile una nuova versione di Cortex.\n\nVersione attuale: %1$s\nUltima versione: %2$s\n\n</string>
+    <string name="update_available_message">È disponibile una nuova versione di Ubuntu LTS.\n\nVersione attuale: %1$s\nUltima versione: %2$s\n\n</string>
     <string name="update_whats_new">Novità:\n</string>
     <string name="update_button_update">Aggiorna</string>
-    <string name="update_up_to_date_message">Stai usando l’ultima versione di Cortex.\n\nVersione attuale: %1$s\nUltima versione: %2$s</string>
+    <string name="update_up_to_date_message">Stai usando l’ultima versione di Ubuntu LTS.\n\nVersione attuale: %1$s\nUltima versione: %2$s</string>
     <string name="update_settings_open_failed">Impossibile aprire le impostazioni: %1$s</string>
     <string name="update_temp_file_failed">Impossibile creare il file di aggiornamento temporaneo</string>
     <string name="update_preparing">Preparazione dell’aggiornamento…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verifica dell’aggiornamento non riuscita</string>
     <string name="update_verification_failed_message">Impossibile verificare l’aggiornamento scaricato oppure la firma digitale non corrisponde a questa app.</string>
     <string name="update_install_permission_title">Autorizzazione di installazione richiesta</string>
-    <string name="update_install_permission_message">Cortex ha bisogno dell’autorizzazione per installare gli aggiornamenti APK scaricati. Attiva «Consenti da questa fonte» per Cortex nelle impostazioni di sistema.</string>
+    <string name="update_install_permission_message">Ubuntu LTS ha bisogno dell’autorizzazione per installare gli aggiornamenti APK scaricati. Attiva «Consenti da questa fonte» per Ubuntu LTS nelle impostazioni di sistema.</string>
     <string name="update_installer_failed">Impossibile avviare il programma di installazione: %1$s</string>
-    <string name="notif_channel_description">Sessioni di terminale attive di Cortex</string>
+    <string name="notif_channel_description">Sessioni di terminale attive di Ubuntu LTS</string>
     <string name="notif_sessions">Sessioni: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessioni: %1$d (wake lock attivo)</string>
     <string name="notif_action_exit">Esci</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Vengono mostrati i tasti predefiniti.</string>
     <string name="pref_cat_remote">Accesso remoto</string>
     <string name="pref_ssh_title">Avvia il server SSH</string>
-    <string name="pref_ssh_summary">Avvia OpenSSH sulla porta 8022 in una nuova sessione, per usare Cortex da un computer (la prima volta lo installa; cortex-sshd stop lo ferma)</string>
+    <string name="pref_ssh_summary">Avvia OpenSSH sulla porta 8022 in una nuova sessione, per usare Ubuntu LTS da un computer (la prima volta lo installa; cortex-sshd stop lo ferma)</string>
     <string name="servers_channel_name">Server web locali</string>
-    <string name="servers_channel_description">Server web avviati dai programmi in Cortex, da aprire nel browser</string>
+    <string name="servers_channel_description">Server web avviati dai programmi in Ubuntu LTS, da aprire nel browser</string>
     <string name="server_notification_title">%1$s fornisce pagine web sulla porta %2$d</string>
     <string name="server_notification_title_unknown">Un server web è attivo sulla porta %1$d</string>
     <string name="server_notification_text">Tocca per aprire %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Ferma</string>
     <string name="pref_cat_updates">Aggiornamenti</string>
     <string name="pref_update_prompt_title">Avvisa all\'avvio</string>
-    <string name="pref_update_prompt_summary">Quando esce una nuova versione, viene proposta a ogni apertura di Cortex</string>
+    <string name="pref_update_prompt_summary">Quando esce una nuova versione, viene proposta a ogni apertura di Ubuntu LTS</string>
     <string name="pref_update_check_summary">Versione installata: %1$s</string>
 </resources>

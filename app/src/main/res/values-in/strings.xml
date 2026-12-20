@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Pengaturan Cortex</string>
+    <string name="settings_title">Pengaturan Ubuntu LTS</string>
     <string name="yes">Ya</string>
     <string name="no">Tidak</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Kecocokan sebelumnya</string>
     <string name="search_next">Kecocokan berikutnya</string>
     <string name="search_close">Tutup pencarian</string>
-    <string name="bootstrap_progress">Menyiapkan lingkungan Cortex Glibc…\nMengekstrak sistem dasar…</string>
+    <string name="bootstrap_progress">Menyiapkan lingkungan Ubuntu LTS Glibc…\nMengekstrak sistem dasar…</string>
     <string name="bootstrap_failed">Gagal menginisialisasi lingkungan. Mulai ulang aplikasi.</string>
     <string name="storage_permission_title">Izin Kelola Semua File</string>
-    <string name="storage_permission_message">Cortex Terminal memerlukan izin “Akses semua file” untuk mengelola penyimpanan perangkat (/sdcard) dan menjalankan alat pengembangan CLI dengan hak penuh.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal memerlukan izin “Akses semua file” untuk mengelola penyimpanan perangkat (/sdcard) dan menjalankan alat pengembangan CLI dengan hak penuh.</string>
     <string name="storage_permission_grant">Berikan Izin</string>
     <string name="storage_permission_open_failed">Tidak dapat membuka pengaturan izin</string>
     <string name="check_for_updates">Periksa Pembaruan</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Server merespons dengan kode %1$d</string>
     <string name="update_no_asset">Tidak ada file APK yang kompatibel di rilis</string>
     <string name="update_connect_failed">Gagal terhubung ke GitHub</string>
-    <string name="update_allow_unknown_sources">Izinkan Cortex menginstal aplikasi tidak dikenal</string>
+    <string name="update_allow_unknown_sources">Izinkan Ubuntu LTS menginstal aplikasi tidak dikenal</string>
     <string name="update_available_title">Pembaruan Tersedia</string>
-    <string name="update_available_message">Versi baru Cortex tersedia.\n\nVersi saat ini: %1$s\nVersi terbaru: %2$s\n\n</string>
+    <string name="update_available_message">Versi baru Ubuntu LTS tersedia.\n\nVersi saat ini: %1$s\nVersi terbaru: %2$s\n\n</string>
     <string name="update_whats_new">Yang Baru:\n</string>
     <string name="update_button_update">Perbarui</string>
-    <string name="update_up_to_date_message">Anda menggunakan versi Cortex terbaru.\n\nVersi saat ini: %1$s\nVersi terbaru: %2$s</string>
+    <string name="update_up_to_date_message">Anda menggunakan versi Ubuntu LTS terbaru.\n\nVersi saat ini: %1$s\nVersi terbaru: %2$s</string>
     <string name="update_settings_open_failed">Gagal membuka pengaturan: %1$s</string>
     <string name="update_temp_file_failed">Gagal membuat file pembaruan sementara</string>
     <string name="update_preparing">Menyiapkan pembaruan…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verifikasi Pembaruan Gagal</string>
     <string name="update_verification_failed_message">Pembaruan yang diunduh tidak dapat diverifikasi atau tanda tangan digitalnya tidak cocok dengan aplikasi ini.</string>
     <string name="update_install_permission_title">Izin Instalasi Diperlukan</string>
-    <string name="update_install_permission_message">Cortex memerlukan izin untuk menginstal pembaruan APK yang diunduh. Aktifkan “Izinkan dari sumber ini” untuk Cortex di pengaturan sistem.</string>
+    <string name="update_install_permission_message">Ubuntu LTS memerlukan izin untuk menginstal pembaruan APK yang diunduh. Aktifkan “Izinkan dari sumber ini” untuk Ubuntu LTS di pengaturan sistem.</string>
     <string name="update_installer_failed">Gagal menjalankan penginstal: %1$s</string>
-    <string name="notif_channel_description">Sesi terminal Cortex yang aktif</string>
+    <string name="notif_channel_description">Sesi terminal Ubuntu LTS yang aktif</string>
     <string name="notif_sessions">Sesi: %1$d</string>
     <string name="notif_sessions_wake_lock">Sesi: %1$d (wake lock ditahan)</string>
     <string name="notif_action_exit">Keluar</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Tombol bawaan ditampilkan.</string>
     <string name="pref_cat_remote">Akses jarak jauh</string>
     <string name="pref_ssh_title">Mulai server SSH</string>
-    <string name="pref_ssh_summary">Memulai OpenSSH di port 8022 dalam sesi baru, untuk memakai Cortex dari komputer (memasangnya pertama kali; cortex-sshd stop menghentikannya)</string>
+    <string name="pref_ssh_summary">Memulai OpenSSH di port 8022 dalam sesi baru, untuk memakai Ubuntu LTS dari komputer (memasangnya pertama kali; cortex-sshd stop menghentikannya)</string>
     <string name="servers_channel_name">Server web lokal</string>
-    <string name="servers_channel_description">Server web yang dimulai program di Cortex, untuk dibuka di browser</string>
+    <string name="servers_channel_description">Server web yang dimulai program di Ubuntu LTS, untuk dibuka di browser</string>
     <string name="server_notification_title">%1$s menyajikan halaman web di port %2$d</string>
     <string name="server_notification_title_unknown">Server web berjalan di port %1$d</string>
     <string name="server_notification_text">Ketuk untuk membuka %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Hentikan</string>
     <string name="pref_cat_updates">Pembaruan</string>
     <string name="pref_update_prompt_title">Beri tahu saat dibuka</string>
-    <string name="pref_update_prompt_summary">Saat versi baru keluar, versi itu ditawarkan setiap kali Cortex dibuka</string>
+    <string name="pref_update_prompt_summary">Saat versi baru keluar, versi itu ditawarkan setiap kali Ubuntu LTS dibuka</string>
     <string name="pref_update_check_summary">Versi terpasang: %1$s</string>
 </resources>

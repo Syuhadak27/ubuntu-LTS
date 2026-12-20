@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex Ayarları</string>
+    <string name="settings_title">Ubuntu LTS Ayarları</string>
     <string name="yes">Bəli</string>
     <string name="no">Xeyr</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Əvvəlki uyğunluq</string>
     <string name="search_next">Növbəti uyğunluq</string>
     <string name="search_close">Axtarışı bağla</string>
-    <string name="bootstrap_progress">Cortex Glibc mühiti qurulur…\nƏsas sistem çıxarılır…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc mühiti qurulur…\nƏsas sistem çıxarılır…</string>
     <string name="bootstrap_failed">Mühiti işə salmaq alınmadı. Zəhmət olmasa tətbiqi yenidən başladın.</string>
     <string name="storage_permission_title">Bütün faylları idarə etmə icazəsi</string>
-    <string name="storage_permission_message">Cortex Terminal cihaz yaddaşını (/sdcard) idarə etmək və CLI inkişaf alətlərini tam səlahiyyətlə işə salmaq üçün “Bütün fayllara giriş” icazəsinə ehtiyac duyur.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal cihaz yaddaşını (/sdcard) idarə etmək və CLI inkişaf alətlərini tam səlahiyyətlə işə salmaq üçün “Bütün fayllara giriş” icazəsinə ehtiyac duyur.</string>
     <string name="storage_permission_grant">İcazə ver</string>
     <string name="storage_permission_open_failed">İcazə ayarlarını açmaq mümkün olmadı</string>
     <string name="check_for_updates">Yeniləmələri yoxla</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Server %1$d kodu ilə cavab verdi</string>
     <string name="update_no_asset">Buraxılışda uyğun APK faylı tapılmadı</string>
     <string name="update_connect_failed">GitHub-a qoşulmaq alınmadı</string>
-    <string name="update_allow_unknown_sources">Zəhmət olmasa Cortex-ə naməlum tətbiqləri quraşdırmağa icazə verin</string>
+    <string name="update_allow_unknown_sources">Zəhmət olmasa Ubuntu LTS-ə naməlum tətbiqləri quraşdırmağa icazə verin</string>
     <string name="update_available_title">Yeniləmə mövcuddur</string>
-    <string name="update_available_message">Cortex-in yeni versiyası mövcuddur.\n\nCari versiya: %1$s\nSon versiya: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS-in yeni versiyası mövcuddur.\n\nCari versiya: %1$s\nSon versiya: %2$s\n\n</string>
     <string name="update_whats_new">Yeniliklər:\n</string>
     <string name="update_button_update">Yenilə</string>
-    <string name="update_up_to_date_message">Cortex-in ən son versiyasından istifadə edirsiniz.\n\nCari versiya: %1$s\nSon versiya: %2$s</string>
+    <string name="update_up_to_date_message">Ubuntu LTS-in ən son versiyasından istifadə edirsiniz.\n\nCari versiya: %1$s\nSon versiya: %2$s</string>
     <string name="update_settings_open_failed">Ayarları açmaq alınmadı: %1$s</string>
     <string name="update_temp_file_failed">Müvəqqəti yeniləmə faylını yaratmaq alınmadı</string>
     <string name="update_preparing">Yeniləmə hazırlanır…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Yeniləmənin yoxlanılması uğursuz oldu</string>
     <string name="update_verification_failed_message">Yüklənmiş yeniləməni yoxlamaq mümkün olmadı və ya onun rəqəmsal imzası bu tətbiqə uyğun gəlmir.</string>
     <string name="update_install_permission_title">Quraşdırma icazəsi tələb olunur</string>
-    <string name="update_install_permission_message">Cortex-in yüklənmiş APK yeniləmələrini quraşdırmaq üçün icazəyə ehtiyacı var. Zəhmət olmasa sistem ayarlarında Cortex üçün “Bu mənbədən icazə ver” seçimini aktivləşdirin.</string>
+    <string name="update_install_permission_message">Ubuntu LTS-in yüklənmiş APK yeniləmələrini quraşdırmaq üçün icazəyə ehtiyacı var. Zəhmət olmasa sistem ayarlarında Ubuntu LTS üçün “Bu mənbədən icazə ver” seçimini aktivləşdirin.</string>
     <string name="update_installer_failed">Quraşdırıcını işə salmaq alınmadı: %1$s</string>
-    <string name="notif_channel_description">Cortex-in aktiv terminal sessiyaları</string>
+    <string name="notif_channel_description">Ubuntu LTS-in aktiv terminal sessiyaları</string>
     <string name="notif_sessions">Sessiyalar: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessiyalar: %1$d (wake lock saxlanılır)</string>
     <string name="notif_action_exit">Çıxış</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Standart düymələr göstərilir.</string>
     <string name="pref_cat_remote">Uzaqdan giriş</string>
     <string name="pref_ssh_title">SSH serverini başlat</string>
-    <string name="pref_ssh_summary">Cortex-dən kompüterdən istifadə üçün yeni sessiyada 8022 portunda OpenSSH-i başladır (ilk dəfə quraşdırır; cortex-sshd stop onu dayandırır)</string>
+    <string name="pref_ssh_summary">Ubuntu LTS-dən kompüterdən istifadə üçün yeni sessiyada 8022 portunda OpenSSH-i başladır (ilk dəfə quraşdırır; cortex-sshd stop onu dayandırır)</string>
     <string name="servers_channel_name">Yerli veb serverlər</string>
-    <string name="servers_channel_description">Cortex-dəki proqramların başlatdığı veb serverlər, brauzerdə açmaq üçün</string>
+    <string name="servers_channel_description">Ubuntu LTS-dəki proqramların başlatdığı veb serverlər, brauzerdə açmaq üçün</string>
     <string name="server_notification_title">%1$s %2$d portunda veb səhifələr təqdim edir</string>
     <string name="server_notification_title_unknown">%1$d portunda veb server işləyir</string>
     <string name="server_notification_text">%1$s açmaq üçün toxunun</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Dayandır</string>
     <string name="pref_cat_updates">Yeniləmələr</string>
     <string name="pref_update_prompt_title">Açılışda bildir</string>
-    <string name="pref_update_prompt_summary">Yeni versiya çıxanda Cortex hər açılanda təklif edilsin</string>
+    <string name="pref_update_prompt_summary">Yeni versiya çıxanda Ubuntu LTS hər açılanda təklif edilsin</string>
     <string name="pref_update_check_summary">Quraşdırılmış versiya: %1$s</string>
 </resources>

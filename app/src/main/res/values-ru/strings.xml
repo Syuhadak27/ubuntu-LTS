@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Настройки Cortex</string>
+    <string name="settings_title">Настройки Ubuntu LTS</string>
     <string name="yes">Да</string>
     <string name="no">Нет</string>
     <string name="ok">ОК</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Предыдущее совпадение</string>
     <string name="search_next">Следующее совпадение</string>
     <string name="search_close">Закрыть поиск</string>
-    <string name="bootstrap_progress">Настройка среды Cortex Glibc…\nРаспаковка базовой системы…</string>
+    <string name="bootstrap_progress">Настройка среды Ubuntu LTS Glibc…\nРаспаковка базовой системы…</string>
     <string name="bootstrap_failed">Не удалось инициализировать среду. Перезапустите приложение.</string>
     <string name="storage_permission_title">Разрешение на управление всеми файлами</string>
-    <string name="storage_permission_message">Cortex Terminal требуется разрешение «Доступ ко всем файлам», чтобы управлять хранилищем устройства (/sdcard) и запускать инструменты разработки командной строки с полными правами.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal требуется разрешение «Доступ ко всем файлам», чтобы управлять хранилищем устройства (/sdcard) и запускать инструменты разработки командной строки с полными правами.</string>
     <string name="storage_permission_grant">Предоставить разрешение</string>
     <string name="storage_permission_open_failed">Не удалось открыть настройки разрешений</string>
     <string name="check_for_updates">Проверить обновления</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Сервер ответил с кодом %1$d</string>
     <string name="update_no_asset">В релизе не найден подходящий APK-файл</string>
     <string name="update_connect_failed">Не удалось подключиться к GitHub</string>
-    <string name="update_allow_unknown_sources">Разрешите Cortex устанавливать неизвестные приложения</string>
+    <string name="update_allow_unknown_sources">Разрешите Ubuntu LTS устанавливать неизвестные приложения</string>
     <string name="update_available_title">Доступно обновление</string>
-    <string name="update_available_message">Доступна новая версия Cortex.\n\nТекущая версия: %1$s\nПоследняя версия: %2$s\n\n</string>
+    <string name="update_available_message">Доступна новая версия Ubuntu LTS.\n\nТекущая версия: %1$s\nПоследняя версия: %2$s\n\n</string>
     <string name="update_whats_new">Что нового:\n</string>
     <string name="update_button_update">Обновить</string>
-    <string name="update_up_to_date_message">Вы используете последнюю версию Cortex.\n\nТекущая версия: %1$s\nПоследняя версия: %2$s</string>
+    <string name="update_up_to_date_message">Вы используете последнюю версию Ubuntu LTS.\n\nТекущая версия: %1$s\nПоследняя версия: %2$s</string>
     <string name="update_settings_open_failed">Не удалось открыть настройки: %1$s</string>
     <string name="update_temp_file_failed">Не удалось создать временный файл обновления</string>
     <string name="update_preparing">Подготовка обновления…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Не удалось проверить обновление</string>
     <string name="update_verification_failed_message">Загруженное обновление не удалось проверить, либо его цифровая подпись не совпадает с подписью этого приложения.</string>
     <string name="update_install_permission_title">Требуется разрешение на установку</string>
-    <string name="update_install_permission_message">Cortex нужно разрешение на установку загруженных APK-обновлений. Включите для Cortex параметр «Разрешить из этого источника» в настройках системы.</string>
+    <string name="update_install_permission_message">Ubuntu LTS нужно разрешение на установку загруженных APK-обновлений. Включите для Ubuntu LTS параметр «Разрешить из этого источника» в настройках системы.</string>
     <string name="update_installer_failed">Не удалось запустить установщик: %1$s</string>
-    <string name="notif_channel_description">Активные сеансы терминала Cortex</string>
+    <string name="notif_channel_description">Активные сеансы терминала Ubuntu LTS</string>
     <string name="notif_sessions">Сеансы: %1$d</string>
     <string name="notif_sessions_wake_lock">Сеансы: %1$d (wake lock удерживается)</string>
     <string name="notif_action_exit">Выход</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Показаны клавиши по умолчанию.</string>
     <string name="pref_cat_remote">Удалённый доступ</string>
     <string name="pref_ssh_title">Запустить SSH-сервер</string>
-    <string name="pref_ssh_summary">Запускает OpenSSH на порту 8022 в новом сеансе, чтобы работать с Cortex с компьютера (в первый раз устанавливает его; cortex-sshd stop останавливает)</string>
+    <string name="pref_ssh_summary">Запускает OpenSSH на порту 8022 в новом сеансе, чтобы работать с Ubuntu LTS с компьютера (в первый раз устанавливает его; cortex-sshd stop останавливает)</string>
     <string name="servers_channel_name">Локальные веб-серверы</string>
-    <string name="servers_channel_description">Веб-серверы, запущенные программами в Cortex, — чтобы открыть их в браузере</string>
+    <string name="servers_channel_description">Веб-серверы, запущенные программами в Ubuntu LTS, — чтобы открыть их в браузере</string>
     <string name="server_notification_title">%1$s отдаёт веб-страницы на порту %2$d</string>
     <string name="server_notification_title_unknown">На порту %1$d работает веб-сервер</string>
     <string name="server_notification_text">Нажмите, чтобы открыть %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Остановить</string>
     <string name="pref_cat_updates">Обновления</string>
     <string name="pref_update_prompt_title">Сообщать при запуске</string>
-    <string name="pref_update_prompt_summary">Когда выходит новая версия, она предлагается при каждом открытии Cortex</string>
+    <string name="pref_update_prompt_summary">Когда выходит новая версия, она предлагается при каждом открытии Ubuntu LTS</string>
     <string name="pref_update_check_summary">Установленная версия: %1$s</string>
 </resources>

@@ -329,7 +329,7 @@ object ShellScriptsInstaller {
         )
         for ((name, asset) in tools) {
             try {
-                val fallback = "#!/bin/sh\necho \"$name is not available in this build of Cortex.\" >&2\nexit 1\n"
+                val fallback = "#!/bin/sh\necho \"$name is not available in this build of Ubuntu LTS.\" >&2\nexit 1\n"
                 val script = loadAssetScript(context, asset, fallback)
                 FileInstaller.install(File(localBin, name), script, 493) // 0755
             } catch (e: Exception) {

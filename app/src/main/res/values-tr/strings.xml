@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex Ayarları</string>
+    <string name="settings_title">Ubuntu LTS Ayarları</string>
     <string name="yes">Evet</string>
     <string name="no">Hayır</string>
     <string name="ok">Tamam</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Önceki eşleşme</string>
     <string name="search_next">Sonraki eşleşme</string>
     <string name="search_close">Aramayı kapat</string>
-    <string name="bootstrap_progress">Cortex Glibc ortamı kuruluyor…\nTemel sistem çıkarılıyor…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc ortamı kuruluyor…\nTemel sistem çıkarılıyor…</string>
     <string name="bootstrap_failed">Ortam başlatılamadı. Lütfen uygulamayı yeniden başlatın.</string>
     <string name="storage_permission_title">Tüm dosyaları yönetme izni</string>
-    <string name="storage_permission_message">Cortex Terminal, cihaz depolamasını (/sdcard) yönetmek ve komut satırı geliştirme araçlarını tam yetkiyle çalıştırmak için “Tüm dosyalara erişim” iznine ihtiyaç duyar.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal, cihaz depolamasını (/sdcard) yönetmek ve komut satırı geliştirme araçlarını tam yetkiyle çalıştırmak için “Tüm dosyalara erişim” iznine ihtiyaç duyar.</string>
     <string name="storage_permission_grant">İzin ver</string>
     <string name="storage_permission_open_failed">İzin ayarları açılamıyor</string>
     <string name="check_for_updates">Güncellemeleri denetle</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Sunucu %1$d koduyla yanıt verdi</string>
     <string name="update_no_asset">Sürümde uyumlu bir APK dosyası bulunamadı</string>
     <string name="update_connect_failed">GitHub’a bağlanılamadı</string>
-    <string name="update_allow_unknown_sources">Lütfen Cortex’in bilinmeyen uygulamaları yüklemesine izin verin</string>
+    <string name="update_allow_unknown_sources">Lütfen Ubuntu LTS’in bilinmeyen uygulamaları yüklemesine izin verin</string>
     <string name="update_available_title">Güncelleme mevcut</string>
-    <string name="update_available_message">Cortex’in yeni bir sürümü mevcut.\n\nGeçerli sürüm: %1$s\nSon sürüm: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS’in yeni bir sürümü mevcut.\n\nGeçerli sürüm: %1$s\nSon sürüm: %2$s\n\n</string>
     <string name="update_whats_new">Yenilikler:\n</string>
     <string name="update_button_update">Güncelle</string>
-    <string name="update_up_to_date_message">Cortex’in en son sürümünü kullanıyorsunuz.\n\nGeçerli sürüm: %1$s\nSon sürüm: %2$s</string>
+    <string name="update_up_to_date_message">Ubuntu LTS’in en son sürümünü kullanıyorsunuz.\n\nGeçerli sürüm: %1$s\nSon sürüm: %2$s</string>
     <string name="update_settings_open_failed">Ayarlar açılamadı: %1$s</string>
     <string name="update_temp_file_failed">Geçici güncelleme dosyası oluşturulamadı</string>
     <string name="update_preparing">Güncelleme hazırlanıyor…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Güncelleme doğrulaması başarısız</string>
     <string name="update_verification_failed_message">İndirilen güncelleme doğrulanamadı veya dijital imzası bu uygulamayla eşleşmiyor.</string>
     <string name="update_install_permission_title">Yükleme izni gerekli</string>
-    <string name="update_install_permission_message">Cortex’in indirilen APK güncellemelerini yüklemek için izne ihtiyacı var. Lütfen sistem ayarlarında Cortex için “Bu kaynaktan izin ver” seçeneğini etkinleştirin.</string>
+    <string name="update_install_permission_message">Ubuntu LTS’in indirilen APK güncellemelerini yüklemek için izne ihtiyacı var. Lütfen sistem ayarlarında Ubuntu LTS için “Bu kaynaktan izin ver” seçeneğini etkinleştirin.</string>
     <string name="update_installer_failed">Yükleyici başlatılamadı: %1$s</string>
-    <string name="notif_channel_description">Cortex etkin terminal oturumları</string>
+    <string name="notif_channel_description">Ubuntu LTS etkin terminal oturumları</string>
     <string name="notif_sessions">Oturumlar: %1$d</string>
     <string name="notif_sessions_wake_lock">Oturumlar: %1$d (wake lock tutuluyor)</string>
     <string name="notif_action_exit">Çıkış</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Varsayılan tuşlar gösteriliyor.</string>
     <string name="pref_cat_remote">Uzaktan erişim</string>
     <string name="pref_ssh_title">SSH sunucusunu başlat</string>
-    <string name="pref_ssh_summary">Cortex\'i bir bilgisayardan kullanmak için OpenSSH\'yi yeni bir oturumda 8022 portunda başlatır (ilk seferde kurar; cortex-sshd stop durdurur)</string>
+    <string name="pref_ssh_summary">Ubuntu LTS\'i bir bilgisayardan kullanmak için OpenSSH\'yi yeni bir oturumda 8022 portunda başlatır (ilk seferde kurar; cortex-sshd stop durdurur)</string>
     <string name="servers_channel_name">Yerel web sunucuları</string>
-    <string name="servers_channel_description">Cortex\'teki programların başlattığı web sunucuları, tarayıcıda açmak için</string>
+    <string name="servers_channel_description">Ubuntu LTS\'teki programların başlattığı web sunucuları, tarayıcıda açmak için</string>
     <string name="server_notification_title">%1$s, %2$d portunda web sayfaları sunuyor</string>
     <string name="server_notification_title_unknown">%1$d portunda bir web sunucusu çalışıyor</string>
     <string name="server_notification_text">%1$s adresini açmak için dokunun</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Durdur</string>
     <string name="pref_cat_updates">Güncellemeler</string>
     <string name="pref_update_prompt_title">Açılışta bildir</string>
-    <string name="pref_update_prompt_summary">Yeni sürüm çıktığında Cortex her açıldığında indirmeyi önerir</string>
+    <string name="pref_update_prompt_summary">Yeni sürüm çıktığında Ubuntu LTS her açıldığında indirmeyi önerir</string>
     <string name="pref_update_check_summary">Yüklü sürüm: %1$s</string>
 </resources>

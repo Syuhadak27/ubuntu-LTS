@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex-indstillinger</string>
+    <string name="settings_title">Ubuntu LTS-indstillinger</string>
     <string name="yes">Ja</string>
     <string name="no">Nej</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Forrige match</string>
     <string name="search_next">Næste match</string>
     <string name="search_close">Luk søgning</string>
-    <string name="bootstrap_progress">Opsætter Cortex Glibc-miljøet…\nPakker basissystemet ud…</string>
+    <string name="bootstrap_progress">Opsætter Ubuntu LTS Glibc-miljøet…\nPakker basissystemet ud…</string>
     <string name="bootstrap_failed">Miljøet kunne ikke initialiseres. Genstart appen.</string>
     <string name="storage_permission_title">Tilladelse til at administrere alle filer</string>
-    <string name="storage_permission_message">Cortex Terminal kræver tilladelsen „Adgang til alle filer“ for at administrere enhedens lager (/sdcard) og køre udviklingsværktøjer til kommandolinjen med fulde rettigheder.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal kræver tilladelsen „Adgang til alle filer“ for at administrere enhedens lager (/sdcard) og køre udviklingsværktøjer til kommandolinjen med fulde rettigheder.</string>
     <string name="storage_permission_grant">Giv tilladelse</string>
     <string name="storage_permission_open_failed">Tilladelsesindstillingerne kan ikke åbnes</string>
     <string name="check_for_updates">Søg efter opdateringer</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Serveren svarede med kode %1$d</string>
     <string name="update_no_asset">Der blev ikke fundet nogen kompatibel APK-fil i udgivelsen</string>
     <string name="update_connect_failed">Der kunne ikke oprettes forbindelse til GitHub</string>
-    <string name="update_allow_unknown_sources">Tillad, at Cortex installerer ukendte apps</string>
+    <string name="update_allow_unknown_sources">Tillad, at Ubuntu LTS installerer ukendte apps</string>
     <string name="update_available_title">Opdatering tilgængelig</string>
-    <string name="update_available_message">En ny version af Cortex er tilgængelig.\n\nNuværende version: %1$s\nSeneste version: %2$s\n\n</string>
+    <string name="update_available_message">En ny version af Ubuntu LTS er tilgængelig.\n\nNuværende version: %1$s\nSeneste version: %2$s\n\n</string>
     <string name="update_whats_new">Nyheder:\n</string>
     <string name="update_button_update">Opdater</string>
-    <string name="update_up_to_date_message">Du bruger den nyeste version af Cortex.\n\nNuværende version: %1$s\nSeneste version: %2$s</string>
+    <string name="update_up_to_date_message">Du bruger den nyeste version af Ubuntu LTS.\n\nNuværende version: %1$s\nSeneste version: %2$s</string>
     <string name="update_settings_open_failed">Indstillingerne kunne ikke åbnes: %1$s</string>
     <string name="update_temp_file_failed">Den midlertidige opdateringsfil kunne ikke oprettes</string>
     <string name="update_preparing">Forbereder opdatering…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verificering af opdateringen mislykkedes</string>
     <string name="update_verification_failed_message">Den downloadede opdatering kunne ikke verificeres, eller dens digitale signatur passer ikke til denne app.</string>
     <string name="update_install_permission_title">Installationstilladelse påkrævet</string>
-    <string name="update_install_permission_message">Cortex har brug for tilladelse til at installere downloadede APK-opdateringer. Aktiver „Tillad fra denne kilde“ for Cortex i systemindstillingerne.</string>
+    <string name="update_install_permission_message">Ubuntu LTS har brug for tilladelse til at installere downloadede APK-opdateringer. Aktiver „Tillad fra denne kilde“ for Ubuntu LTS i systemindstillingerne.</string>
     <string name="update_installer_failed">Installationsprogrammet kunne ikke startes: %1$s</string>
-    <string name="notif_channel_description">Aktive terminalsessioner i Cortex</string>
+    <string name="notif_channel_description">Aktive terminalsessioner i Ubuntu LTS</string>
     <string name="notif_sessions">Sessioner: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessioner: %1$d (wake lock holdes)</string>
     <string name="notif_action_exit">Afslut</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Standardtasterne vises.</string>
     <string name="pref_cat_remote">Fjernadgang</string>
     <string name="pref_ssh_title">Start SSH-serveren</string>
-    <string name="pref_ssh_summary">Starter OpenSSH på port 8022 i en ny session, så du kan bruge Cortex fra en computer (installerer den første gang; cortex-sshd stop stopper den)</string>
+    <string name="pref_ssh_summary">Starter OpenSSH på port 8022 i en ny session, så du kan bruge Ubuntu LTS fra en computer (installerer den første gang; cortex-sshd stop stopper den)</string>
     <string name="servers_channel_name">Lokale webservere</string>
-    <string name="servers_channel_description">Webservere, som programmer i Cortex starter, til at åbne i browseren</string>
+    <string name="servers_channel_description">Webservere, som programmer i Ubuntu LTS starter, til at åbne i browseren</string>
     <string name="server_notification_title">%1$s leverer websider på port %2$d</string>
     <string name="server_notification_title_unknown">En webserver kører på port %1$d</string>
     <string name="server_notification_text">Tryk for at åbne %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Stop</string>
     <string name="pref_cat_updates">Opdateringer</string>
     <string name="pref_update_prompt_title">Giv besked ved start</string>
-    <string name="pref_update_prompt_summary">Når en ny version udkommer, tilbydes den hver gang Cortex åbnes</string>
+    <string name="pref_update_prompt_summary">Når en ny version udkommer, tilbydes den hver gang Ubuntu LTS åbnes</string>
     <string name="pref_update_check_summary">Installeret version: %1$s</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Ustawienia Cortex</string>
+    <string name="settings_title">Ustawienia Ubuntu LTS</string>
     <string name="yes">Tak</string>
     <string name="no">Nie</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Poprzedni wynik</string>
     <string name="search_next">Następny wynik</string>
     <string name="search_close">Zamknij wyszukiwanie</string>
-    <string name="bootstrap_progress">Konfigurowanie środowiska Cortex Glibc…\nRozpakowywanie systemu bazowego…</string>
+    <string name="bootstrap_progress">Konfigurowanie środowiska Ubuntu LTS Glibc…\nRozpakowywanie systemu bazowego…</string>
     <string name="bootstrap_failed">Nie udało się zainicjować środowiska. Uruchom aplikację ponownie.</string>
     <string name="storage_permission_title">Uprawnienie do zarządzania wszystkimi plikami</string>
-    <string name="storage_permission_message">Cortex Terminal wymaga uprawnienia „Dostęp do wszystkich plików”, aby zarządzać pamięcią urządzenia (/sdcard) i uruchamiać narzędzia programistyczne z wiersza poleceń z pełnymi uprawnieniami.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal wymaga uprawnienia „Dostęp do wszystkich plików”, aby zarządzać pamięcią urządzenia (/sdcard) i uruchamiać narzędzia programistyczne z wiersza poleceń z pełnymi uprawnieniami.</string>
     <string name="storage_permission_grant">Przyznaj uprawnienie</string>
     <string name="storage_permission_open_failed">Nie można otworzyć ustawień uprawnień</string>
     <string name="check_for_updates">Sprawdź aktualizacje</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Serwer odpowiedział kodem %1$d</string>
     <string name="update_no_asset">Nie znaleziono zgodnego pliku APK w wydaniu</string>
     <string name="update_connect_failed">Nie udało się połączyć z GitHub</string>
-    <string name="update_allow_unknown_sources">Zezwól Cortex na instalowanie nieznanych aplikacji</string>
+    <string name="update_allow_unknown_sources">Zezwól Ubuntu LTS na instalowanie nieznanych aplikacji</string>
     <string name="update_available_title">Dostępna aktualizacja</string>
-    <string name="update_available_message">Dostępna jest nowa wersja Cortex.\n\nBieżąca wersja: %1$s\nNajnowsza wersja: %2$s\n\n</string>
+    <string name="update_available_message">Dostępna jest nowa wersja Ubuntu LTS.\n\nBieżąca wersja: %1$s\nNajnowsza wersja: %2$s\n\n</string>
     <string name="update_whats_new">Co nowego:\n</string>
     <string name="update_button_update">Zaktualizuj</string>
-    <string name="update_up_to_date_message">Używasz najnowszej wersji Cortex.\n\nBieżąca wersja: %1$s\nNajnowsza wersja: %2$s</string>
+    <string name="update_up_to_date_message">Używasz najnowszej wersji Ubuntu LTS.\n\nBieżąca wersja: %1$s\nNajnowsza wersja: %2$s</string>
     <string name="update_settings_open_failed">Nie udało się otworzyć ustawień: %1$s</string>
     <string name="update_temp_file_failed">Nie udało się utworzyć tymczasowego pliku aktualizacji</string>
     <string name="update_preparing">Przygotowywanie aktualizacji…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Weryfikacja aktualizacji nie powiodła się</string>
     <string name="update_verification_failed_message">Nie udało się zweryfikować pobranej aktualizacji lub jej podpis cyfrowy nie pasuje do tej aplikacji.</string>
     <string name="update_install_permission_title">Wymagane uprawnienie do instalacji</string>
-    <string name="update_install_permission_message">Cortex potrzebuje uprawnienia do instalowania pobranych aktualizacji APK. Włącz „Zezwalaj z tego źródła” dla Cortex w ustawieniach systemu.</string>
+    <string name="update_install_permission_message">Ubuntu LTS potrzebuje uprawnienia do instalowania pobranych aktualizacji APK. Włącz „Zezwalaj z tego źródła” dla Ubuntu LTS w ustawieniach systemu.</string>
     <string name="update_installer_failed">Nie udało się uruchomić instalatora: %1$s</string>
-    <string name="notif_channel_description">Aktywne sesje terminala Cortex</string>
+    <string name="notif_channel_description">Aktywne sesje terminala Ubuntu LTS</string>
     <string name="notif_sessions">Sesje: %1$d</string>
     <string name="notif_sessions_wake_lock">Sesje: %1$d (wake lock aktywny)</string>
     <string name="notif_action_exit">Zakończ</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Pokazano domyślne klawisze.</string>
     <string name="pref_cat_remote">Dostęp zdalny</string>
     <string name="pref_ssh_title">Uruchom serwer SSH</string>
-    <string name="pref_ssh_summary">Uruchamia OpenSSH na porcie 8022 w nowej sesji, aby korzystać z Cortex z komputera (za pierwszym razem go instaluje; cortex-sshd stop go zatrzymuje)</string>
+    <string name="pref_ssh_summary">Uruchamia OpenSSH na porcie 8022 w nowej sesji, aby korzystać z Ubuntu LTS z komputera (za pierwszym razem go instaluje; cortex-sshd stop go zatrzymuje)</string>
     <string name="servers_channel_name">Lokalne serwery WWW</string>
-    <string name="servers_channel_description">Serwery WWW uruchamiane przez programy w Cortex, do otwarcia w przeglądarce</string>
+    <string name="servers_channel_description">Serwery WWW uruchamiane przez programy w Ubuntu LTS, do otwarcia w przeglądarce</string>
     <string name="server_notification_title">%1$s udostępnia strony WWW na porcie %2$d</string>
     <string name="server_notification_title_unknown">Na porcie %1$d działa serwer WWW</string>
     <string name="server_notification_text">Dotknij, aby otworzyć %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Zatrzymaj</string>
     <string name="pref_cat_updates">Aktualizacje</string>
     <string name="pref_update_prompt_title">Powiadamiaj przy uruchomieniu</string>
-    <string name="pref_update_prompt_summary">Gdy pojawi się nowa wersja, będzie proponowana przy każdym otwarciu Cortexa</string>
+    <string name="pref_update_prompt_summary">Gdy pojawi się nowa wersja, będzie proponowana przy każdym otwarciu Ubuntu LTSa</string>
     <string name="pref_update_check_summary">Zainstalowana wersja: %1$s</string>
 </resources>

@@ -354,7 +354,7 @@ class DesktopActivity : AppCompatActivity() {
                 if (gen != generation) return@runOnUiThread
                 lastClipboardFromDesktop = text
                 try {
-                    clipboard.setPrimaryClip(ClipData.newPlainText("Cortex desktop", text))
+                    clipboard.setPrimaryClip(ClipData.newPlainText("Ubuntu LTS desktop", text))
                 } catch (e: Exception) {
                     Log.w(TAG, "clipboard: ${e.message}")
                 }

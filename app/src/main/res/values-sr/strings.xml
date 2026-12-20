@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex подешавања</string>
+    <string name="settings_title">Ubuntu LTS подешавања</string>
     <string name="yes">Да</string>
     <string name="no">Не</string>
     <string name="ok">У реду</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Претходно поклапање</string>
     <string name="search_next">Следеће поклапање</string>
     <string name="search_close">Затвори претрагу</string>
-    <string name="bootstrap_progress">Подешавање Cortex Glibc окружења…\nИзвлачење основног система…</string>
+    <string name="bootstrap_progress">Подешавање Ubuntu LTS Glibc окружења…\nИзвлачење основног система…</string>
     <string name="bootstrap_failed">Покретање окружења није успело. Поново покрените апликацију.</string>
     <string name="storage_permission_title">Дозвола за управљање свим датотекама</string>
-    <string name="storage_permission_message">Cortex Terminal захтева дозволу „Приступ свим датотекама“ да би управљао меморијом уређаја (/sdcard) и покретао алате за развој у командној линији са пуним овлашћењима.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal захтева дозволу „Приступ свим датотекама“ да би управљао меморијом уређаја (/sdcard) и покретао алате за развој у командној линији са пуним овлашћењима.</string>
     <string name="storage_permission_grant">Дозволи</string>
     <string name="storage_permission_open_failed">Није могуће отворити подешавања дозвола</string>
     <string name="check_for_updates">Провери ажурирања</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Сервер је одговорио кодом %1$d</string>
     <string name="update_no_asset">У издању није пронађена компатибилна APK датотека</string>
     <string name="update_connect_failed">Повезивање са GitHub-ом није успело</string>
-    <string name="update_allow_unknown_sources">Дозволите Cortex-у да инсталира непознате апликације</string>
+    <string name="update_allow_unknown_sources">Дозволите Ubuntu LTS-у да инсталира непознате апликације</string>
     <string name="update_available_title">Ажурирање је доступно</string>
-    <string name="update_available_message">Доступна је нова верзија Cortex-а.\n\nТренутна верзија: %1$s\nНајновија верзија: %2$s\n\n</string>
+    <string name="update_available_message">Доступна је нова верзија Ubuntu LTS-а.\n\nТренутна верзија: %1$s\nНајновија верзија: %2$s\n\n</string>
     <string name="update_whats_new">Шта је ново:\n</string>
     <string name="update_button_update">Ажурирај</string>
-    <string name="update_up_to_date_message">Користите најновију верзију Cortex-а.\n\nТренутна верзија: %1$s\nНајновија верзија: %2$s</string>
+    <string name="update_up_to_date_message">Користите најновију верзију Ubuntu LTS-а.\n\nТренутна верзија: %1$s\nНајновија верзија: %2$s</string>
     <string name="update_settings_open_failed">Отварање подешавања није успело: %1$s</string>
     <string name="update_temp_file_failed">Прављење привремене датотеке за ажурирање није успело</string>
     <string name="update_preparing">Припрема ажурирања…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Провера ажурирања није успела</string>
     <string name="update_verification_failed_message">Преузето ажурирање није могло да се провери или његов дигитални потпис не одговара овој апликацији.</string>
     <string name="update_install_permission_title">Потребна је дозвола за инсталацију</string>
-    <string name="update_install_permission_message">Cortex-у је потребна дозвола да инсталира преузета APK ажурирања. Укључите „Дозволи из овог извора“ за Cortex у подешавањима система.</string>
+    <string name="update_install_permission_message">Ubuntu LTS-у је потребна дозвола да инсталира преузета APK ажурирања. Укључите „Дозволи из овог извора“ за Ubuntu LTS у подешавањима система.</string>
     <string name="update_installer_failed">Покретање инсталера није успело: %1$s</string>
-    <string name="notif_channel_description">Активне сесије терминала Cortex-а</string>
+    <string name="notif_channel_description">Активне сесије терминала Ubuntu LTS-а</string>
     <string name="notif_sessions">Сесије: %1$d</string>
     <string name="notif_sessions_wake_lock">Сесије: %1$d (wake lock је активан)</string>
     <string name="notif_action_exit">Изађи</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Приказани су подразумевани тастери.</string>
     <string name="pref_cat_remote">Даљински приступ</string>
     <string name="pref_ssh_title">Покрени SSH сервер</string>
-    <string name="pref_ssh_summary">Покреће OpenSSH на порту 8022 у новој сесији, за коришћење Cortex-а са рачунара (први пут га инсталира; cortex-sshd stop га зауставља)</string>
+    <string name="pref_ssh_summary">Покреће OpenSSH на порту 8022 у новој сесији, за коришћење Ubuntu LTS-а са рачунара (први пут га инсталира; cortex-sshd stop га зауставља)</string>
     <string name="servers_channel_name">Локални веб-сервери</string>
-    <string name="servers_channel_description">Веб-сервери које покрећу програми у Cortex-у, за отварање у прегледачу</string>
+    <string name="servers_channel_description">Веб-сервери које покрећу програми у Ubuntu LTS-у, за отварање у прегледачу</string>
     <string name="server_notification_title">%1$s служи веб-странице на порту %2$d</string>
     <string name="server_notification_title_unknown">На порту %1$d ради веб-сервер</string>
     <string name="server_notification_text">Додирните да отворите %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Заустави</string>
     <string name="pref_cat_updates">Ажурирања</string>
     <string name="pref_update_prompt_title">Обавести при покретању</string>
-    <string name="pref_update_prompt_summary">Кад изађе нова верзија, нуди се при сваком отварању Cortex-а</string>
+    <string name="pref_update_prompt_summary">Кад изађе нова верзија, нуди се при сваком отварању Ubuntu LTS-а</string>
     <string name="pref_update_check_summary">Инсталирана верзија: %1$s</string>
 </resources>

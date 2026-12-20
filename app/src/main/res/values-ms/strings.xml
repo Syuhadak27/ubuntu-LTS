@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Tetapan Cortex</string>
+    <string name="settings_title">Tetapan Ubuntu LTS</string>
     <string name="yes">Ya</string>
     <string name="no">Tidak</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Padanan sebelumnya</string>
     <string name="search_next">Padanan seterusnya</string>
     <string name="search_close">Tutup carian</string>
-    <string name="bootstrap_progress">Menyediakan persekitaran Cortex Glibc…\nMengekstrak sistem asas…</string>
+    <string name="bootstrap_progress">Menyediakan persekitaran Ubuntu LTS Glibc…\nMengekstrak sistem asas…</string>
     <string name="bootstrap_failed">Gagal memulakan persekitaran. Sila mulakan semula apl.</string>
     <string name="storage_permission_title">Kebenaran Urus Semua Fail</string>
-    <string name="storage_permission_message">Cortex Terminal memerlukan kebenaran “Akses semua fail” untuk mengurus storan peranti (/sdcard) dan menjalankan alat pembangunan CLI dengan keistimewaan penuh.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal memerlukan kebenaran “Akses semua fail” untuk mengurus storan peranti (/sdcard) dan menjalankan alat pembangunan CLI dengan keistimewaan penuh.</string>
     <string name="storage_permission_grant">Berikan Kebenaran</string>
     <string name="storage_permission_open_failed">Tidak dapat membuka tetapan kebenaran</string>
     <string name="check_for_updates">Semak Kemas Kini</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Pelayan membalas dengan kod %1$d</string>
     <string name="update_no_asset">Tiada fail APK serasi ditemui dalam keluaran</string>
     <string name="update_connect_failed">Gagal menyambung ke GitHub</string>
-    <string name="update_allow_unknown_sources">Sila benarkan Cortex memasang apl yang tidak dikenali</string>
+    <string name="update_allow_unknown_sources">Sila benarkan Ubuntu LTS memasang apl yang tidak dikenali</string>
     <string name="update_available_title">Kemas Kini Tersedia</string>
-    <string name="update_available_message">Versi baharu Cortex tersedia.\n\nVersi semasa: %1$s\nVersi terkini: %2$s\n\n</string>
+    <string name="update_available_message">Versi baharu Ubuntu LTS tersedia.\n\nVersi semasa: %1$s\nVersi terkini: %2$s\n\n</string>
     <string name="update_whats_new">Apa yang Baharu:\n</string>
     <string name="update_button_update">Kemas kini</string>
-    <string name="update_up_to_date_message">Anda menggunakan versi terkini Cortex.\n\nVersi semasa: %1$s\nVersi terkini: %2$s</string>
+    <string name="update_up_to_date_message">Anda menggunakan versi terkini Ubuntu LTS.\n\nVersi semasa: %1$s\nVersi terkini: %2$s</string>
     <string name="update_settings_open_failed">Gagal membuka tetapan: %1$s</string>
     <string name="update_temp_file_failed">Gagal mencipta fail kemas kini sementara</string>
     <string name="update_preparing">Menyediakan kemas kini…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Pengesahan Kemas Kini Gagal</string>
     <string name="update_verification_failed_message">Kemas kini yang dimuat turun tidak dapat disahkan atau tandatangan digitalnya tidak sepadan dengan apl ini.</string>
     <string name="update_install_permission_title">Kebenaran Pemasangan Diperlukan</string>
-    <string name="update_install_permission_message">Cortex memerlukan kebenaran untuk memasang kemas kini APK yang dimuat turun. Sila dayakan “Benarkan daripada sumber ini” untuk Cortex dalam tetapan sistem.</string>
+    <string name="update_install_permission_message">Ubuntu LTS memerlukan kebenaran untuk memasang kemas kini APK yang dimuat turun. Sila dayakan “Benarkan daripada sumber ini” untuk Ubuntu LTS dalam tetapan sistem.</string>
     <string name="update_installer_failed">Gagal melancarkan pemasang: %1$s</string>
-    <string name="notif_channel_description">Sesi terminal Cortex yang aktif</string>
+    <string name="notif_channel_description">Sesi terminal Ubuntu LTS yang aktif</string>
     <string name="notif_sessions">Sesi: %1$d</string>
     <string name="notif_sessions_wake_lock">Sesi: %1$d (wake lock dipegang)</string>
     <string name="notif_action_exit">Keluar</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Kekunci lalai ditunjukkan.</string>
     <string name="pref_cat_remote">Akses jauh</string>
     <string name="pref_ssh_title">Mulakan pelayan SSH</string>
-    <string name="pref_ssh_summary">Memulakan OpenSSH pada port 8022 dalam sesi baharu, untuk menggunakan Cortex dari komputer (memasangnya kali pertama; cortex-sshd stop menghentikannya)</string>
+    <string name="pref_ssh_summary">Memulakan OpenSSH pada port 8022 dalam sesi baharu, untuk menggunakan Ubuntu LTS dari komputer (memasangnya kali pertama; cortex-sshd stop menghentikannya)</string>
     <string name="servers_channel_name">Pelayan web setempat</string>
-    <string name="servers_channel_description">Pelayan web yang dimulakan oleh program dalam Cortex, untuk dibuka dalam pelayar</string>
+    <string name="servers_channel_description">Pelayan web yang dimulakan oleh program dalam Ubuntu LTS, untuk dibuka dalam pelayar</string>
     <string name="server_notification_title">%1$s menyajikan halaman web pada port %2$d</string>
     <string name="server_notification_title_unknown">Pelayan web berjalan pada port %1$d</string>
     <string name="server_notification_text">Ketik untuk membuka %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Henti</string>
     <string name="pref_cat_updates">Kemas kini</string>
     <string name="pref_update_prompt_title">Maklumkan semasa dibuka</string>
-    <string name="pref_update_prompt_summary">Apabila versi baharu keluar, ia ditawarkan setiap kali Cortex dibuka</string>
+    <string name="pref_update_prompt_summary">Apabila versi baharu keluar, ia ditawarkan setiap kali Ubuntu LTS dibuka</string>
     <string name="pref_update_check_summary">Versi dipasang: %1$s</string>
 </resources>

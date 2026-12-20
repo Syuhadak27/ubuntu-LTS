@@ -1,10 +1,13 @@
-<p>Cortex is a terminal app that runs Ubuntu 26.04 LTS on your phone. The programs are Ubuntu's own arm64 (or armhf) builds, installed with <b>apt</b> from Ubuntu's archive, and they run as ordinary processes of the app, directly on the phone's CPU and kernel.</p>
+<p>Ubuntu LTS is a terminal app that runs Ubuntu 26.04 LTS on your phone. The programs are Ubuntu's own arm64 (or armhf) builds, installed with <b>apt</b> from Ubuntu's archive, and they run as ordinary processes of the app, directly on the phone's CPU and kernel.</p>
+
+<p><b>Ready to use after installing:</b> Python 3, Flask, Git, curl, cloudflared and OpenCode come with the app, so you can start a Python project, open a Cloudflare tunnel or run an AI coding agent in the terminal right away.</p>
 
 <p><b>How it works, honestly:</b> a small library loaded into every program with LD_PRELOAD maps paths like /usr and /etc into the app's private storage and covers for what Android forbids an app (some system calls, hard links, SysV shared memory, other users). It is the same technique as fakechroot and fakeroot, written for Android. There is no ptrace (not PRoot) and no virtual machine, so programs run at full speed. Statically linked programs are patched once before their first start.</p>
 
 <p><b>Features</b></p>
 <ul>
 <li>apt with Ubuntu's mirrors and signatures: build-essential, Python, Node.js, Go, Rust, Java, PostgreSQL, nginx and the rest</li>
+<li>Python 3, Flask, Git, curl, cloudflared and OpenCode included</li>
 <li>Starts as normal user cortex@localhost with passwordless sudo; tsu accesses Android root separately on rooted devices</li>
 <li>Tabs and sessions that come back after Android ends the app, renamable with a long press</li>
 <li>Extra keys you can define, pinch to zoom, hardware keyboard shortcuts, 14 color schemes</li>

@@ -79,4 +79,4 @@ If `dockerd` stops right away, the end of `/var/log/dockerd.log` says which kern
 - **"PIDs limit discarded"** means the `pids` cgroup controller isn't there. Before 1.27.7 root mode had no cgroups at all. Now it mounts every controller the kernel has, so if you still see this, your kernel was built without `CONFIG_CGROUP_PIDS`.
 - **Capabilities.** `podman info` lists the capabilities a *container* gets by default (`CAP_CHOWN`, `CAP_KILL`, `CAP_NET_BIND_SERVICE` and so on). `CAP_NET_ADMIN` and `CAP_SYS_ADMIN` aren't on that list on any Linux. It's Podman's default, not a Cortex limit. Add them per container with `--cap-add` when you need them.
 
-If something here doesn't match what you see on your phone, open an issue with your phone model, kernel version (`uname -r`) and the error. That's how this page gets better. See [#72](https://github.com/ssfuisu/cortex/issues/72) for the first report.
+If something here doesn't match what you see on your phone, open an issue with your phone model, kernel version (`uname -r`) and the error. That's how this page gets better. See [#72](https://github.com/Syuhadak27/ubuntu-LTS/issues/72) for the first report.

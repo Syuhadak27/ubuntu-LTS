@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cài đặt Cortex</string>
+    <string name="settings_title">Cài đặt Ubuntu LTS</string>
     <string name="yes">Có</string>
     <string name="no">Không</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Kết quả trước</string>
     <string name="search_next">Kết quả tiếp theo</string>
     <string name="search_close">Đóng tìm kiếm</string>
-    <string name="bootstrap_progress">Đang thiết lập môi trường Cortex Glibc…\nĐang giải nén hệ thống cơ sở…</string>
+    <string name="bootstrap_progress">Đang thiết lập môi trường Ubuntu LTS Glibc…\nĐang giải nén hệ thống cơ sở…</string>
     <string name="bootstrap_failed">Không thể khởi tạo môi trường. Vui lòng khởi động lại ứng dụng.</string>
     <string name="storage_permission_title">Quyền quản lý tất cả tệp</string>
-    <string name="storage_permission_message">Cortex Terminal cần quyền “Truy cập tất cả tệp” để quản lý bộ nhớ thiết bị (/sdcard) và chạy các công cụ phát triển dòng lệnh với đầy đủ đặc quyền.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal cần quyền “Truy cập tất cả tệp” để quản lý bộ nhớ thiết bị (/sdcard) và chạy các công cụ phát triển dòng lệnh với đầy đủ đặc quyền.</string>
     <string name="storage_permission_grant">Cấp quyền</string>
     <string name="storage_permission_open_failed">Không thể mở cài đặt quyền</string>
     <string name="check_for_updates">Kiểm tra cập nhật</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Máy chủ phản hồi với mã %1$d</string>
     <string name="update_no_asset">Không tìm thấy tệp APK tương thích trong bản phát hành</string>
     <string name="update_connect_failed">Không thể kết nối với GitHub</string>
-    <string name="update_allow_unknown_sources">Vui lòng cho phép Cortex cài đặt ứng dụng không rõ nguồn gốc</string>
+    <string name="update_allow_unknown_sources">Vui lòng cho phép Ubuntu LTS cài đặt ứng dụng không rõ nguồn gốc</string>
     <string name="update_available_title">Có bản cập nhật</string>
-    <string name="update_available_message">Đã có phiên bản Cortex mới.\n\nPhiên bản hiện tại: %1$s\nPhiên bản mới nhất: %2$s\n\n</string>
+    <string name="update_available_message">Đã có phiên bản Ubuntu LTS mới.\n\nPhiên bản hiện tại: %1$s\nPhiên bản mới nhất: %2$s\n\n</string>
     <string name="update_whats_new">Có gì mới:\n</string>
     <string name="update_button_update">Cập nhật</string>
-    <string name="update_up_to_date_message">Bạn đang dùng phiên bản Cortex mới nhất.\n\nPhiên bản hiện tại: %1$s\nPhiên bản mới nhất: %2$s</string>
+    <string name="update_up_to_date_message">Bạn đang dùng phiên bản Ubuntu LTS mới nhất.\n\nPhiên bản hiện tại: %1$s\nPhiên bản mới nhất: %2$s</string>
     <string name="update_settings_open_failed">Không thể mở cài đặt: %1$s</string>
     <string name="update_temp_file_failed">Không thể tạo tệp cập nhật tạm thời</string>
     <string name="update_preparing">Đang chuẩn bị cập nhật…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Xác minh bản cập nhật thất bại</string>
     <string name="update_verification_failed_message">Không thể xác minh bản cập nhật đã tải hoặc chữ ký số của nó không khớp với ứng dụng này.</string>
     <string name="update_install_permission_title">Cần quyền cài đặt</string>
-    <string name="update_install_permission_message">Cortex cần quyền để cài đặt các bản cập nhật APK đã tải. Vui lòng bật “Cho phép từ nguồn này” cho Cortex trong cài đặt hệ thống.</string>
+    <string name="update_install_permission_message">Ubuntu LTS cần quyền để cài đặt các bản cập nhật APK đã tải. Vui lòng bật “Cho phép từ nguồn này” cho Ubuntu LTS trong cài đặt hệ thống.</string>
     <string name="update_installer_failed">Không thể khởi chạy trình cài đặt: %1$s</string>
-    <string name="notif_channel_description">Các phiên terminal Cortex đang hoạt động</string>
+    <string name="notif_channel_description">Các phiên terminal Ubuntu LTS đang hoạt động</string>
     <string name="notif_sessions">Phiên: %1$d</string>
     <string name="notif_sessions_wake_lock">Phiên: %1$d (đang giữ wake lock)</string>
     <string name="notif_action_exit">Thoát</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Đang hiển thị các phím mặc định.</string>
     <string name="pref_cat_remote">Truy cập từ xa</string>
     <string name="pref_ssh_title">Khởi động máy chủ SSH</string>
-    <string name="pref_ssh_summary">Khởi động OpenSSH trên cổng 8022 trong một phiên mới để dùng Cortex từ máy tính (cài đặt ở lần đầu; cortex-sshd stop sẽ dừng nó)</string>
+    <string name="pref_ssh_summary">Khởi động OpenSSH trên cổng 8022 trong một phiên mới để dùng Ubuntu LTS từ máy tính (cài đặt ở lần đầu; cortex-sshd stop sẽ dừng nó)</string>
     <string name="servers_channel_name">Máy chủ web cục bộ</string>
-    <string name="servers_channel_description">Máy chủ web do các chương trình trong Cortex khởi động, để mở trong trình duyệt</string>
+    <string name="servers_channel_description">Máy chủ web do các chương trình trong Ubuntu LTS khởi động, để mở trong trình duyệt</string>
     <string name="server_notification_title">%1$s đang phục vụ trang web trên cổng %2$d</string>
     <string name="server_notification_title_unknown">Một máy chủ web đang chạy trên cổng %1$d</string>
     <string name="server_notification_text">Nhấn để mở %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Dừng</string>
     <string name="pref_cat_updates">Cập nhật</string>
     <string name="pref_update_prompt_title">Thông báo khi mở</string>
-    <string name="pref_update_prompt_summary">Khi có phiên bản mới, ứng dụng sẽ đề xuất mỗi lần mở Cortex</string>
+    <string name="pref_update_prompt_summary">Khi có phiên bản mới, ứng dụng sẽ đề xuất mỗi lần mở Ubuntu LTS</string>
     <string name="pref_update_check_summary">Phiên bản đã cài: %1$s</string>
 </resources>

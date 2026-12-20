@@ -25,5 +25,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "cortex"
+rootProject.name = "ubuntu-LTS"
 include(":app")

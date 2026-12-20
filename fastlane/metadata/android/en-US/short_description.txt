@@ -1,1 +1,1 @@
-Ubuntu 26.04 with apt on Android, through a preload library. No root, no VM.
+Ubuntu with apt, Python, Flask, Git, cloudflared and OpenCode on Android. No root, no VM.

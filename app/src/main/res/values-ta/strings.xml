@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex அமைப்புகள்</string>
+    <string name="settings_title">Ubuntu LTS அமைப்புகள்</string>
     <string name="yes">ஆம்</string>
     <string name="no">இல்லை</string>
     <string name="ok">சரி</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">முந்தைய பொருத்தம்</string>
     <string name="search_next">அடுத்த பொருத்தம்</string>
     <string name="search_close">தேடலை மூடு</string>
-    <string name="bootstrap_progress">Cortex Glibc சூழல் அமைக்கப்படுகிறது…\nஅடிப்படை அமைப்பு பிரித்தெடுக்கப்படுகிறது…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc சூழல் அமைக்கப்படுகிறது…\nஅடிப்படை அமைப்பு பிரித்தெடுக்கப்படுகிறது…</string>
     <string name="bootstrap_failed">சூழலைத் தொடங்க முடியவில்லை. தயவுசெய்து செயலியை மீண்டும் தொடங்கவும்.</string>
     <string name="storage_permission_title">அனைத்து கோப்புகளையும் நிர்வகிக்கும் அனுமதி</string>
-    <string name="storage_permission_message">சாதன சேமிப்பகத்தை (/sdcard) நிர்வகிக்கவும், CLI மேம்பாட்டுக் கருவிகளை முழு உரிமைகளுடன் இயக்கவும் Cortex Terminal-க்கு “அனைத்து கோப்புகளுக்கான அணுகல்” அனுமதி தேவை.</string>
+    <string name="storage_permission_message">சாதன சேமிப்பகத்தை (/sdcard) நிர்வகிக்கவும், CLI மேம்பாட்டுக் கருவிகளை முழு உரிமைகளுடன் இயக்கவும் Ubuntu LTS Terminal-க்கு “அனைத்து கோப்புகளுக்கான அணுகல்” அனுமதி தேவை.</string>
     <string name="storage_permission_grant">அனுமதி வழங்கு</string>
     <string name="storage_permission_open_failed">அனுமதி அமைப்புகளைத் திறக்க முடியவில்லை</string>
     <string name="check_for_updates">புதுப்பிப்புகளைச் சரிபார்</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">சேவையகம் %1$d குறியீட்டுடன் பதிலளித்தது</string>
     <string name="update_no_asset">வெளியீட்டில் இணக்கமான APK கோப்பு இல்லை</string>
     <string name="update_connect_failed">GitHub-உடன் இணைக்க முடியவில்லை</string>
-    <string name="update_allow_unknown_sources">தெரியாத செயலிகளை நிறுவ Cortex-ஐ அனுமதிக்கவும்</string>
+    <string name="update_allow_unknown_sources">தெரியாத செயலிகளை நிறுவ Ubuntu LTS-ஐ அனுமதிக்கவும்</string>
     <string name="update_available_title">புதுப்பிப்பு உள்ளது</string>
-    <string name="update_available_message">Cortex-இன் புதிய பதிப்பு உள்ளது.\n\nதற்போதைய பதிப்பு: %1$s\nசமீபத்திய பதிப்பு: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS-இன் புதிய பதிப்பு உள்ளது.\n\nதற்போதைய பதிப்பு: %1$s\nசமீபத்திய பதிப்பு: %2$s\n\n</string>
     <string name="update_whats_new">புதியவை:\n</string>
     <string name="update_button_update">புதுப்பி</string>
-    <string name="update_up_to_date_message">நீங்கள் Cortex-இன் சமீபத்திய பதிப்பைப் பயன்படுத்துகிறீர்கள்.\n\nதற்போதைய பதிப்பு: %1$s\nசமீபத்திய பதிப்பு: %2$s</string>
+    <string name="update_up_to_date_message">நீங்கள் Ubuntu LTS-இன் சமீபத்திய பதிப்பைப் பயன்படுத்துகிறீர்கள்.\n\nதற்போதைய பதிப்பு: %1$s\nசமீபத்திய பதிப்பு: %2$s</string>
     <string name="update_settings_open_failed">அமைப்புகளைத் திறக்க முடியவில்லை: %1$s</string>
     <string name="update_temp_file_failed">தற்காலிகப் புதுப்பிப்புக் கோப்பை உருவாக்க முடியவில்லை</string>
     <string name="update_preparing">புதுப்பிப்பு தயாராகிறது…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">புதுப்பிப்புச் சரிபார்ப்பு தோல்வி</string>
     <string name="update_verification_failed_message">பதிவிறக்கிய புதுப்பிப்பைச் சரிபார்க்க முடியவில்லை அல்லது அதன் டிஜிட்டல் கையொப்பம் இந்தச் செயலியுடன் பொருந்தவில்லை.</string>
     <string name="update_install_permission_title">நிறுவ அனுமதி தேவை</string>
-    <string name="update_install_permission_message">பதிவிறக்கிய APK புதுப்பிப்புகளை நிறுவ Cortex-க்கு அனுமதி தேவை. கணினி அமைப்புகளில் Cortex-க்கு “இந்த மூலத்திலிருந்து அனுமதி” என்பதை இயக்கவும்.</string>
+    <string name="update_install_permission_message">பதிவிறக்கிய APK புதுப்பிப்புகளை நிறுவ Ubuntu LTS-க்கு அனுமதி தேவை. கணினி அமைப்புகளில் Ubuntu LTS-க்கு “இந்த மூலத்திலிருந்து அனுமதி” என்பதை இயக்கவும்.</string>
     <string name="update_installer_failed">நிறுவியைத் தொடங்க முடியவில்லை: %1$s</string>
-    <string name="notif_channel_description">Cortex-இன் செயலில் உள்ள டெர்மினல் அமர்வுகள்</string>
+    <string name="notif_channel_description">Ubuntu LTS-இன் செயலில் உள்ள டெர்மினல் அமர்வுகள்</string>
     <string name="notif_sessions">அமர்வுகள்: %1$d</string>
     <string name="notif_sessions_wake_lock">அமர்வுகள்: %1$d (வேக் லாக் பிடிக்கப்பட்டுள்ளது)</string>
     <string name="notif_action_exit">வெளியேறு</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. இயல்புநிலை விசைகள் காட்டப்படுகின்றன.</string>
     <string name="pref_cat_remote">தொலைநிலை அணுகல்</string>
     <string name="pref_ssh_title">SSH சேவையகத்தைத் தொடங்கு</string>
-    <string name="pref_ssh_summary">கணினியிலிருந்து Cortex-ஐப் பயன்படுத்த புதிய அமர்வில் போர்ட் 8022-இல் OpenSSH-ஐத் தொடங்கும் (முதல் முறை நிறுவும்; cortex-sshd stop அதை நிறுத்தும்)</string>
+    <string name="pref_ssh_summary">கணினியிலிருந்து Ubuntu LTS-ஐப் பயன்படுத்த புதிய அமர்வில் போர்ட் 8022-இல் OpenSSH-ஐத் தொடங்கும் (முதல் முறை நிறுவும்; cortex-sshd stop அதை நிறுத்தும்)</string>
     <string name="servers_channel_name">உள்ளூர் இணையச் சேவையகங்கள்</string>
-    <string name="servers_channel_description">Cortex நிரல்கள் தொடங்கும் இணையச் சேவையகங்கள், உலாவியில் திறப்பதற்கு</string>
+    <string name="servers_channel_description">Ubuntu LTS நிரல்கள் தொடங்கும் இணையச் சேவையகங்கள், உலாவியில் திறப்பதற்கு</string>
     <string name="server_notification_title">%1$s போர்ட் %2$d-இல் இணையப் பக்கங்களை வழங்குகிறது</string>
     <string name="server_notification_title_unknown">போர்ட் %1$d-இல் இணையச் சேவையகம் இயங்குகிறது</string>
     <string name="server_notification_text">%1$s-ஐத் திறக்கத் தட்டவும்</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">நிறுத்து</string>
     <string name="pref_cat_updates">புதுப்பிப்புகள்</string>
     <string name="pref_update_prompt_title">தொடக்கத்தில் தெரிவி</string>
-    <string name="pref_update_prompt_summary">புதிய பதிப்பு வந்தால், Cortex திறக்கும் ஒவ்வொரு முறையும் அது வழங்கப்படும்</string>
+    <string name="pref_update_prompt_summary">புதிய பதிப்பு வந்தால், Ubuntu LTS திறக்கும் ஒவ்வொரு முறையும் அது வழங்கப்படும்</string>
     <string name="pref_update_check_summary">நிறுவிய பதிப்பு: %1$s</string>
 </resources>

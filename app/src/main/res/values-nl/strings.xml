@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex-instellingen</string>
+    <string name="settings_title">Ubuntu LTS-instellingen</string>
     <string name="yes">Ja</string>
     <string name="no">Nee</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Vorige treffer</string>
     <string name="search_next">Volgende treffer</string>
     <string name="search_close">Zoeken sluiten</string>
-    <string name="bootstrap_progress">Cortex Glibc-omgeving wordt ingesteld…\nBasissysteem wordt uitgepakt…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc-omgeving wordt ingesteld…\nBasissysteem wordt uitgepakt…</string>
     <string name="bootstrap_failed">Omgeving initialiseren mislukt. Start de app opnieuw.</string>
     <string name="storage_permission_title">Toestemming voor beheer van alle bestanden</string>
-    <string name="storage_permission_message">Cortex Terminal heeft de toestemming ‘Toegang tot alle bestanden’ nodig om de opslag van het apparaat (/sdcard) te beheren en ontwikkeltools op de opdrachtregel met volledige rechten uit te voeren.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal heeft de toestemming ‘Toegang tot alle bestanden’ nodig om de opslag van het apparaat (/sdcard) te beheren en ontwikkeltools op de opdrachtregel met volledige rechten uit te voeren.</string>
     <string name="storage_permission_grant">Toestemming verlenen</string>
     <string name="storage_permission_open_failed">Kan de toestemmingsinstellingen niet openen</string>
     <string name="check_for_updates">Controleren op updates</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Server antwoordde met code %1$d</string>
     <string name="update_no_asset">Geen compatibel APK-bestand gevonden in de release</string>
     <string name="update_connect_failed">Verbinden met GitHub mislukt</string>
-    <string name="update_allow_unknown_sources">Sta Cortex toe onbekende apps te installeren</string>
+    <string name="update_allow_unknown_sources">Sta Ubuntu LTS toe onbekende apps te installeren</string>
     <string name="update_available_title">Update beschikbaar</string>
-    <string name="update_available_message">Er is een nieuwe versie van Cortex beschikbaar.\n\nHuidige versie: %1$s\nLaatste versie: %2$s\n\n</string>
+    <string name="update_available_message">Er is een nieuwe versie van Ubuntu LTS beschikbaar.\n\nHuidige versie: %1$s\nLaatste versie: %2$s\n\n</string>
     <string name="update_whats_new">Nieuw:\n</string>
     <string name="update_button_update">Bijwerken</string>
-    <string name="update_up_to_date_message">Je gebruikt de nieuwste versie van Cortex.\n\nHuidige versie: %1$s\nLaatste versie: %2$s</string>
+    <string name="update_up_to_date_message">Je gebruikt de nieuwste versie van Ubuntu LTS.\n\nHuidige versie: %1$s\nLaatste versie: %2$s</string>
     <string name="update_settings_open_failed">Instellingen openen mislukt: %1$s</string>
     <string name="update_temp_file_failed">Tijdelijk updatebestand maken mislukt</string>
     <string name="update_preparing">Update voorbereiden…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Updateverificatie mislukt</string>
     <string name="update_verification_failed_message">De gedownloade update kon niet worden geverifieerd of de digitale handtekening komt niet overeen met deze app.</string>
     <string name="update_install_permission_title">Installatietoestemming vereist</string>
-    <string name="update_install_permission_message">Cortex heeft toestemming nodig om gedownloade APK-updates te installeren. Schakel in de systeeminstellingen ‘Toestaan vanuit deze bron’ in voor Cortex.</string>
+    <string name="update_install_permission_message">Ubuntu LTS heeft toestemming nodig om gedownloade APK-updates te installeren. Schakel in de systeeminstellingen ‘Toestaan vanuit deze bron’ in voor Ubuntu LTS.</string>
     <string name="update_installer_failed">Installatieprogramma starten mislukt: %1$s</string>
-    <string name="notif_channel_description">Actieve terminalsessies van Cortex</string>
+    <string name="notif_channel_description">Actieve terminalsessies van Ubuntu LTS</string>
     <string name="notif_sessions">Sessies: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessies: %1$d (wake lock actief)</string>
     <string name="notif_action_exit">Afsluiten</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. De standaardtoetsen worden getoond.</string>
     <string name="pref_cat_remote">Toegang op afstand</string>
     <string name="pref_ssh_title">SSH-server starten</string>
-    <string name="pref_ssh_summary">Start OpenSSH op poort 8022 in een nieuwe sessie, om Cortex vanaf een computer te gebruiken (installeert het de eerste keer; cortex-sshd stop stopt het)</string>
+    <string name="pref_ssh_summary">Start OpenSSH op poort 8022 in een nieuwe sessie, om Ubuntu LTS vanaf een computer te gebruiken (installeert het de eerste keer; cortex-sshd stop stopt het)</string>
     <string name="servers_channel_name">Lokale webservers</string>
-    <string name="servers_channel_description">Webservers die programma\'s in Cortex starten, om ze in de browser te openen</string>
+    <string name="servers_channel_description">Webservers die programma\'s in Ubuntu LTS starten, om ze in de browser te openen</string>
     <string name="server_notification_title">%1$s levert webpagina\'s op poort %2$d</string>
     <string name="server_notification_title_unknown">Er draait een webserver op poort %1$d</string>
     <string name="server_notification_text">Tik om %1$s te openen</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Stoppen</string>
     <string name="pref_cat_updates">Updates</string>
     <string name="pref_update_prompt_title">Melden bij het starten</string>
-    <string name="pref_update_prompt_summary">Als er een nieuwe versie is, wordt die elke keer aangeboden als Cortex opent</string>
+    <string name="pref_update_prompt_summary">Als er een nieuwe versie is, wordt die elke keer aangeboden als Ubuntu LTS opent</string>
     <string name="pref_update_check_summary">Geïnstalleerde versie: %1$s</string>
 </resources>

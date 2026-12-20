@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">إعدادات Cortex</string>
+    <string name="settings_title">إعدادات Ubuntu LTS</string>
     <string name="yes">نعم</string>
     <string name="no">لا</string>
     <string name="ok">حسنًا</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">التطابق السابق</string>
     <string name="search_next">التطابق التالي</string>
     <string name="search_close">إغلاق البحث</string>
-    <string name="bootstrap_progress">جارٍ إعداد بيئة Cortex Glibc…\nجارٍ استخراج النظام الأساسي…</string>
+    <string name="bootstrap_progress">جارٍ إعداد بيئة Ubuntu LTS Glibc…\nجارٍ استخراج النظام الأساسي…</string>
     <string name="bootstrap_failed">تعذّرت تهيئة البيئة. يُرجى إعادة تشغيل التطبيق.</string>
     <string name="storage_permission_title">إذن إدارة جميع الملفات</string>
-    <string name="storage_permission_message">يحتاج Cortex Terminal إلى إذن «الوصول إلى جميع الملفات» لإدارة مساحة تخزين الجهاز (/sdcard) وتشغيل أدوات التطوير عبر سطر الأوامر بكامل الصلاحيات.</string>
+    <string name="storage_permission_message">يحتاج Ubuntu LTS Terminal إلى إذن «الوصول إلى جميع الملفات» لإدارة مساحة تخزين الجهاز (/sdcard) وتشغيل أدوات التطوير عبر سطر الأوامر بكامل الصلاحيات.</string>
     <string name="storage_permission_grant">منح الإذن</string>
     <string name="storage_permission_open_failed">تعذّر فتح إعدادات الأذونات</string>
     <string name="check_for_updates">التحقق من وجود تحديثات</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">ردّ الخادم بالرمز %1$d</string>
     <string name="update_no_asset">لم يُعثر على ملف APK متوافق في الإصدار</string>
     <string name="update_connect_failed">تعذّر الاتصال بـ GitHub</string>
-    <string name="update_allow_unknown_sources">يُرجى السماح لـ Cortex بتثبيت التطبيقات غير المعروفة</string>
+    <string name="update_allow_unknown_sources">يُرجى السماح لـ Ubuntu LTS بتثبيت التطبيقات غير المعروفة</string>
     <string name="update_available_title">يتوفر تحديث</string>
-    <string name="update_available_message">يتوفر إصدار جديد من Cortex.\n\nالإصدار الحالي: %1$s\nأحدث إصدار: %2$s\n\n</string>
+    <string name="update_available_message">يتوفر إصدار جديد من Ubuntu LTS.\n\nالإصدار الحالي: %1$s\nأحدث إصدار: %2$s\n\n</string>
     <string name="update_whats_new">ما الجديد:\n</string>
     <string name="update_button_update">تحديث</string>
-    <string name="update_up_to_date_message">أنت تستخدم أحدث إصدار من Cortex.\n\nالإصدار الحالي: %1$s\nأحدث إصدار: %2$s</string>
+    <string name="update_up_to_date_message">أنت تستخدم أحدث إصدار من Ubuntu LTS.\n\nالإصدار الحالي: %1$s\nأحدث إصدار: %2$s</string>
     <string name="update_settings_open_failed">تعذّر فتح الإعدادات: %1$s</string>
     <string name="update_temp_file_failed">تعذّر إنشاء ملف التحديث المؤقت</string>
     <string name="update_preparing">جارٍ تجهيز التحديث…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">فشل التحقق من التحديث</string>
     <string name="update_verification_failed_message">تعذّر التحقق من التحديث الذي تم تنزيله أو أن توقيعه الرقمي لا يطابق هذا التطبيق.</string>
     <string name="update_install_permission_title">إذن التثبيت مطلوب</string>
-    <string name="update_install_permission_message">يحتاج Cortex إلى إذن لتثبيت تحديثات APK التي تم تنزيلها. يُرجى تفعيل «السماح من هذا المصدر» لـ Cortex في إعدادات النظام.</string>
+    <string name="update_install_permission_message">يحتاج Ubuntu LTS إلى إذن لتثبيت تحديثات APK التي تم تنزيلها. يُرجى تفعيل «السماح من هذا المصدر» لـ Ubuntu LTS في إعدادات النظام.</string>
     <string name="update_installer_failed">تعذّر تشغيل المثبّت: %1$s</string>
-    <string name="notif_channel_description">جلسات الطرفية النشطة في Cortex</string>
+    <string name="notif_channel_description">جلسات الطرفية النشطة في Ubuntu LTS</string>
     <string name="notif_sessions">الجلسات: %1$d</string>
     <string name="notif_sessions_wake_lock">الجلسات: %1$d (قفل التنبيه مفعّل)</string>
     <string name="notif_action_exit">خروج</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. تُعرض المفاتيح الافتراضية.</string>
     <string name="pref_cat_remote">الوصول عن بُعد</string>
     <string name="pref_ssh_title">تشغيل خادم SSH</string>
-    <string name="pref_ssh_summary">يشغّل OpenSSH على المنفذ 8022 في جلسة جديدة لاستخدام Cortex من حاسوب (يثبّته في المرة الأولى؛ cortex-sshd stop يوقفه)</string>
+    <string name="pref_ssh_summary">يشغّل OpenSSH على المنفذ 8022 في جلسة جديدة لاستخدام Ubuntu LTS من حاسوب (يثبّته في المرة الأولى؛ cortex-sshd stop يوقفه)</string>
     <string name="servers_channel_name">خوادم الويب المحلية</string>
-    <string name="servers_channel_description">خوادم ويب تشغّلها برامج في Cortex لفتحها في المتصفح</string>
+    <string name="servers_channel_description">خوادم ويب تشغّلها برامج في Ubuntu LTS لفتحها في المتصفح</string>
     <string name="server_notification_title">يقدّم %1$s صفحات ويب على المنفذ %2$d</string>
     <string name="server_notification_title_unknown">خادم ويب يعمل على المنفذ %1$d</string>
     <string name="server_notification_text">انقر لفتح %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">إيقاف</string>
     <string name="pref_cat_updates">التحديثات</string>
     <string name="pref_update_prompt_title">الإشعار عند البدء</string>
-    <string name="pref_update_prompt_summary">عند صدور إصدار جديد، يُعرض عليك في كل مرة يُفتح فيها Cortex</string>
+    <string name="pref_update_prompt_summary">عند صدور إصدار جديد، يُعرض عليك في كل مرة يُفتح فيها Ubuntu LTS</string>
     <string name="pref_update_check_summary">الإصدار المثبت: %1$s</string>
 </resources>

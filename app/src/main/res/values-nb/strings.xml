@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex-innstillinger</string>
+    <string name="settings_title">Ubuntu LTS-innstillinger</string>
     <string name="yes">Ja</string>
     <string name="no">Nei</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Forrige treff</string>
     <string name="search_next">Neste treff</string>
     <string name="search_close">Lukk søk</string>
-    <string name="bootstrap_progress">Setter opp Cortex Glibc-miljøet…\nPakker ut basissystemet…</string>
+    <string name="bootstrap_progress">Setter opp Ubuntu LTS Glibc-miljøet…\nPakker ut basissystemet…</string>
     <string name="bootstrap_failed">Kunne ikke initialisere miljøet. Start appen på nytt.</string>
     <string name="storage_permission_title">Tillatelse til å administrere alle filer</string>
-    <string name="storage_permission_message">Cortex Terminal trenger tillatelsen «Tilgang til alle filer» for å administrere enhetens lagring (/sdcard) og kjøre utviklingsverktøy for kommandolinjen med full tilgang.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal trenger tillatelsen «Tilgang til alle filer» for å administrere enhetens lagring (/sdcard) og kjøre utviklingsverktøy for kommandolinjen med full tilgang.</string>
     <string name="storage_permission_grant">Gi tillatelse</string>
     <string name="storage_permission_open_failed">Kan ikke åpne tillatelsesinnstillingene</string>
     <string name="check_for_updates">Se etter oppdateringer</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Serveren svarte med kode %1$d</string>
     <string name="update_no_asset">Fant ingen kompatibel APK-fil i utgivelsen</string>
     <string name="update_connect_failed">Kunne ikke koble til GitHub</string>
-    <string name="update_allow_unknown_sources">Tillat at Cortex installerer ukjente apper</string>
+    <string name="update_allow_unknown_sources">Tillat at Ubuntu LTS installerer ukjente apper</string>
     <string name="update_available_title">Oppdatering tilgjengelig</string>
-    <string name="update_available_message">En ny versjon av Cortex er tilgjengelig.\n\nGjeldende versjon: %1$s\nSiste versjon: %2$s\n\n</string>
+    <string name="update_available_message">En ny versjon av Ubuntu LTS er tilgjengelig.\n\nGjeldende versjon: %1$s\nSiste versjon: %2$s\n\n</string>
     <string name="update_whats_new">Nytt:\n</string>
     <string name="update_button_update">Oppdater</string>
-    <string name="update_up_to_date_message">Du bruker den nyeste versjonen av Cortex.\n\nGjeldende versjon: %1$s\nSiste versjon: %2$s</string>
+    <string name="update_up_to_date_message">Du bruker den nyeste versjonen av Ubuntu LTS.\n\nGjeldende versjon: %1$s\nSiste versjon: %2$s</string>
     <string name="update_settings_open_failed">Kunne ikke åpne innstillingene: %1$s</string>
     <string name="update_temp_file_failed">Kunne ikke opprette den midlertidige oppdateringsfilen</string>
     <string name="update_preparing">Forbereder oppdatering…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verifisering av oppdateringen mislyktes</string>
     <string name="update_verification_failed_message">Den nedlastede oppdateringen kunne ikke verifiseres, eller den digitale signaturen samsvarer ikke med denne appen.</string>
     <string name="update_install_permission_title">Installasjonstillatelse kreves</string>
-    <string name="update_install_permission_message">Cortex trenger tillatelse til å installere nedlastede APK-oppdateringer. Slå på «Tillat fra denne kilden» for Cortex i systeminnstillingene.</string>
+    <string name="update_install_permission_message">Ubuntu LTS trenger tillatelse til å installere nedlastede APK-oppdateringer. Slå på «Tillat fra denne kilden» for Ubuntu LTS i systeminnstillingene.</string>
     <string name="update_installer_failed">Kunne ikke starte installasjonsprogrammet: %1$s</string>
-    <string name="notif_channel_description">Aktive terminaløkter i Cortex</string>
+    <string name="notif_channel_description">Aktive terminaløkter i Ubuntu LTS</string>
     <string name="notif_sessions">Økter: %1$d</string>
     <string name="notif_sessions_wake_lock">Økter: %1$d (wake lock holdes)</string>
     <string name="notif_action_exit">Avslutt</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Standardtastene vises.</string>
     <string name="pref_cat_remote">Ekstern tilgang</string>
     <string name="pref_ssh_title">Start SSH-serveren</string>
-    <string name="pref_ssh_summary">Starter OpenSSH på port 8022 i en ny økt, for å bruke Cortex fra en datamaskin (installerer den første gang; cortex-sshd stop stopper den)</string>
+    <string name="pref_ssh_summary">Starter OpenSSH på port 8022 i en ny økt, for å bruke Ubuntu LTS fra en datamaskin (installerer den første gang; cortex-sshd stop stopper den)</string>
     <string name="servers_channel_name">Lokale nettservere</string>
-    <string name="servers_channel_description">Nettservere som programmer i Cortex starter, for å åpne dem i nettleseren</string>
+    <string name="servers_channel_description">Nettservere som programmer i Ubuntu LTS starter, for å åpne dem i nettleseren</string>
     <string name="server_notification_title">%1$s leverer nettsider på port %2$d</string>
     <string name="server_notification_title_unknown">En nettserver kjører på port %1$d</string>
     <string name="server_notification_text">Trykk for å åpne %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Stopp</string>
     <string name="pref_cat_updates">Oppdateringer</string>
     <string name="pref_update_prompt_title">Varsle ved oppstart</string>
-    <string name="pref_update_prompt_summary">Når en ny versjon kommer, tilbys den hver gang Cortex åpnes</string>
+    <string name="pref_update_prompt_summary">Når en ny versjon kommer, tilbys den hver gang Ubuntu LTS åpnes</string>
     <string name="pref_update_check_summary">Installert versjon: %1$s</string>
 </resources>

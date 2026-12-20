@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex సెట్టింగ్‌లు</string>
+    <string name="settings_title">Ubuntu LTS సెట్టింగ్‌లు</string>
     <string name="yes">అవును</string>
     <string name="no">కాదు</string>
     <string name="ok">సరే</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">మునుపటి సరిపోలిక</string>
     <string name="search_next">తదుపరి సరిపోలిక</string>
     <string name="search_close">శోధనను మూసివేయి</string>
-    <string name="bootstrap_progress">Cortex Glibc వాతావరణం సెటప్ అవుతోంది…\nబేస్ సిస్టమ్ ఎక్స్‌ట్రాక్ట్ అవుతోంది…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc వాతావరణం సెటప్ అవుతోంది…\nబేస్ సిస్టమ్ ఎక్స్‌ట్రాక్ట్ అవుతోంది…</string>
     <string name="bootstrap_failed">వాతావరణాన్ని ప్రారంభించడం విఫలమైంది. దయచేసి యాప్‌ను మళ్లీ ప్రారంభించండి.</string>
     <string name="storage_permission_title">అన్ని ఫైల్‌లను నిర్వహించే అనుమతి</string>
-    <string name="storage_permission_message">పరికర నిల్వను (/sdcard) నిర్వహించడానికి మరియు CLI డెవలప్‌మెంట్ సాధనాలను పూర్తి అధికారాలతో నడపడానికి Cortex Terminalకు “అన్ని ఫైల్‌లకు యాక్సెస్” అనుమతి అవసరం.</string>
+    <string name="storage_permission_message">పరికర నిల్వను (/sdcard) నిర్వహించడానికి మరియు CLI డెవలప్‌మెంట్ సాధనాలను పూర్తి అధికారాలతో నడపడానికి Ubuntu LTS Terminalకు “అన్ని ఫైల్‌లకు యాక్సెస్” అనుమతి అవసరం.</string>
     <string name="storage_permission_grant">అనుమతి ఇవ్వండి</string>
     <string name="storage_permission_open_failed">అనుమతి సెట్టింగ్‌లను తెరవడం సాధ్యం కాలేదు</string>
     <string name="check_for_updates">అప్‌డేట్‌ల కోసం తనిఖీ చేయి</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">సర్వర్ %1$d కోడ్‌తో స్పందించింది</string>
     <string name="update_no_asset">విడుదలలో అనుకూలమైన APK ఫైల్ కనుగొనబడలేదు</string>
     <string name="update_connect_failed">GitHubకు కనెక్ట్ కావడం విఫలమైంది</string>
-    <string name="update_allow_unknown_sources">దయచేసి తెలియని యాప్‌లను ఇన్‌స్టాల్ చేయడానికి Cortexకు అనుమతి ఇవ్వండి</string>
+    <string name="update_allow_unknown_sources">దయచేసి తెలియని యాప్‌లను ఇన్‌స్టాల్ చేయడానికి Ubuntu LTSకు అనుమతి ఇవ్వండి</string>
     <string name="update_available_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
-    <string name="update_available_message">Cortex కొత్త వెర్షన్ అందుబాటులో ఉంది.\n\nప్రస్తుత వెర్షన్: %1$s\nతాజా వెర్షన్: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS కొత్త వెర్షన్ అందుబాటులో ఉంది.\n\nప్రస్తుత వెర్షన్: %1$s\nతాజా వెర్షన్: %2$s\n\n</string>
     <string name="update_whats_new">కొత్తగా ఏమి ఉంది:\n</string>
     <string name="update_button_update">అప్‌డేట్ చేయి</string>
-    <string name="update_up_to_date_message">మీరు Cortex తాజా వెర్షన్‌ను ఉపయోగిస్తున్నారు.\n\nప్రస్తుత వెర్షన్: %1$s\nతాజా వెర్షన్: %2$s</string>
+    <string name="update_up_to_date_message">మీరు Ubuntu LTS తాజా వెర్షన్‌ను ఉపయోగిస్తున్నారు.\n\nప్రస్తుత వెర్షన్: %1$s\nతాజా వెర్షన్: %2$s</string>
     <string name="update_settings_open_failed">సెట్టింగ్‌లను తెరవడం విఫలమైంది: %1$s</string>
     <string name="update_temp_file_failed">తాత్కాలిక అప్‌డేట్ ఫైల్‌ను సృష్టించడం విఫలమైంది</string>
     <string name="update_preparing">అప్‌డేట్ సిద్ధమవుతోంది…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">అప్‌డేట్ ధృవీకరణ విఫలమైంది</string>
     <string name="update_verification_failed_message">డౌన్‌లోడ్ చేసిన అప్‌డేట్‌ను ధృవీకరించడం సాధ్యం కాలేదు లేదా దాని డిజిటల్ సంతకం ఈ యాప్‌తో సరిపోలడం లేదు.</string>
     <string name="update_install_permission_title">ఇన్‌స్టాల్ అనుమతి అవసరం</string>
-    <string name="update_install_permission_message">డౌన్‌లోడ్ చేసిన APK అప్‌డేట్‌లను ఇన్‌స్టాల్ చేయడానికి Cortexకు అనుమతి అవసరం. దయచేసి సిస్టమ్ సెట్టింగ్‌లలో Cortex కోసం “ఈ మూలం నుండి అనుమతించు” ఆన్ చేయండి.</string>
+    <string name="update_install_permission_message">డౌన్‌లోడ్ చేసిన APK అప్‌డేట్‌లను ఇన్‌స్టాల్ చేయడానికి Ubuntu LTSకు అనుమతి అవసరం. దయచేసి సిస్టమ్ సెట్టింగ్‌లలో Ubuntu LTS కోసం “ఈ మూలం నుండి అనుమతించు” ఆన్ చేయండి.</string>
     <string name="update_installer_failed">ఇన్‌స్టాలర్‌ను ప్రారంభించడం విఫలమైంది: %1$s</string>
-    <string name="notif_channel_description">Cortex యొక్క క్రియాశీల టెర్మినల్ సెషన్‌లు</string>
+    <string name="notif_channel_description">Ubuntu LTS యొక్క క్రియాశీల టెర్మినల్ సెషన్‌లు</string>
     <string name="notif_sessions">సెషన్‌లు: %1$d</string>
     <string name="notif_sessions_wake_lock">సెషన్‌లు: %1$d (వేక్ లాక్ పట్టుకొని ఉంది)</string>
     <string name="notif_action_exit">నిష్క్రమించు</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. డిఫాల్ట్ కీలు చూపబడుతున్నాయి.</string>
     <string name="pref_cat_remote">రిమోట్ యాక్సెస్</string>
     <string name="pref_ssh_title">SSH సర్వర్‌ను ప్రారంభించు</string>
-    <string name="pref_ssh_summary">కంప్యూటర్ నుండి Cortex‌ను ఉపయోగించడానికి కొత్త సెషన్‌లో పోర్ట్ 8022 పై OpenSSH‌ను ప్రారంభిస్తుంది (మొదటిసారి ఇన్‌స్టాల్ చేస్తుంది; cortex-sshd stop దాన్ని ఆపుతుంది)</string>
+    <string name="pref_ssh_summary">కంప్యూటర్ నుండి Ubuntu LTS‌ను ఉపయోగించడానికి కొత్త సెషన్‌లో పోర్ట్ 8022 పై OpenSSH‌ను ప్రారంభిస్తుంది (మొదటిసారి ఇన్‌స్టాల్ చేస్తుంది; cortex-sshd stop దాన్ని ఆపుతుంది)</string>
     <string name="servers_channel_name">లోకల్ వెబ్ సర్వర్‌లు</string>
-    <string name="servers_channel_description">Cortex ప్రోగ్రామ్‌లు ప్రారంభించే వెబ్ సర్వర్‌లు, బ్రౌజర్‌లో తెరవడానికి</string>
+    <string name="servers_channel_description">Ubuntu LTS ప్రోగ్రామ్‌లు ప్రారంభించే వెబ్ సర్వర్‌లు, బ్రౌజర్‌లో తెరవడానికి</string>
     <string name="server_notification_title">%1$s పోర్ట్ %2$d పై వెబ్ పేజీలను అందిస్తోంది</string>
     <string name="server_notification_title_unknown">పోర్ట్ %1$d పై వెబ్ సర్వర్ నడుస్తోంది</string>
     <string name="server_notification_text">%1$s తెరవడానికి నొక్కండి</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">ఆపండి</string>
     <string name="pref_cat_updates">అప్‌డేట్‌లు</string>
     <string name="pref_update_prompt_title">ప్రారంభంలో తెలియజేయి</string>
-    <string name="pref_update_prompt_summary">కొత్త వెర్షన్ వచ్చినప్పుడు, Cortex తెరిచిన ప్రతిసారీ అది సూచించబడుతుంది</string>
+    <string name="pref_update_prompt_summary">కొత్త వెర్షన్ వచ్చినప్పుడు, Ubuntu LTS తెరిచిన ప్రతిసారీ అది సూచించబడుతుంది</string>
     <string name="pref_update_check_summary">ఇన్‌స్టాల్ చేసిన వెర్షన్: %1$s</string>
 </resources>

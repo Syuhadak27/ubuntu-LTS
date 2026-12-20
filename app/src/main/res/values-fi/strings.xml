@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortexin asetukset</string>
+    <string name="settings_title">Ubuntu LTSin asetukset</string>
     <string name="yes">Kyllä</string>
     <string name="no">Ei</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Edellinen osuma</string>
     <string name="search_next">Seuraava osuma</string>
     <string name="search_close">Sulje haku</string>
-    <string name="bootstrap_progress">Määritetään Cortex Glibc -ympäristöä…\nPurketaan perusjärjestelmää…</string>
+    <string name="bootstrap_progress">Määritetään Ubuntu LTS Glibc -ympäristöä…\nPurketaan perusjärjestelmää…</string>
     <string name="bootstrap_failed">Ympäristön alustaminen epäonnistui. Käynnistä sovellus uudelleen.</string>
     <string name="storage_permission_title">Lupa hallita kaikkia tiedostoja</string>
-    <string name="storage_permission_message">Cortex Terminal tarvitsee ”Pääsy kaikkiin tiedostoihin” -luvan hallitakseen laitteen tallennustilaa (/sdcard) ja suorittaakseen komentorivin kehitystyökaluja täysin oikeuksin.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal tarvitsee ”Pääsy kaikkiin tiedostoihin” -luvan hallitakseen laitteen tallennustilaa (/sdcard) ja suorittaakseen komentorivin kehitystyökaluja täysin oikeuksin.</string>
     <string name="storage_permission_grant">Myönnä lupa</string>
     <string name="storage_permission_open_failed">Lupa-asetuksia ei voi avata</string>
     <string name="check_for_updates">Tarkista päivitykset</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Palvelin vastasi koodilla %1$d</string>
     <string name="update_no_asset">Julkaisusta ei löytynyt yhteensopivaa APK-tiedostoa</string>
     <string name="update_connect_failed">Yhteyden muodostaminen GitHubiin epäonnistui</string>
-    <string name="update_allow_unknown_sources">Salli Cortexin asentaa tuntemattomia sovelluksia</string>
+    <string name="update_allow_unknown_sources">Salli Ubuntu LTSin asentaa tuntemattomia sovelluksia</string>
     <string name="update_available_title">Päivitys saatavilla</string>
-    <string name="update_available_message">Cortexista on saatavilla uusi versio.\n\nNykyinen versio: %1$s\nUusin versio: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTSista on saatavilla uusi versio.\n\nNykyinen versio: %1$s\nUusin versio: %2$s\n\n</string>
     <string name="update_whats_new">Uutta:\n</string>
     <string name="update_button_update">Päivitä</string>
-    <string name="update_up_to_date_message">Käytät Cortexin uusinta versiota.\n\nNykyinen versio: %1$s\nUusin versio: %2$s</string>
+    <string name="update_up_to_date_message">Käytät Ubuntu LTSin uusinta versiota.\n\nNykyinen versio: %1$s\nUusin versio: %2$s</string>
     <string name="update_settings_open_failed">Asetusten avaaminen epäonnistui: %1$s</string>
     <string name="update_temp_file_failed">Väliaikaisen päivitystiedoston luominen epäonnistui</string>
     <string name="update_preparing">Valmistellaan päivitystä…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Päivityksen vahvistaminen epäonnistui</string>
     <string name="update_verification_failed_message">Ladattua päivitystä ei voitu vahvistaa tai sen digitaalinen allekirjoitus ei vastaa tätä sovellusta.</string>
     <string name="update_install_permission_title">Asennuslupa vaaditaan</string>
-    <string name="update_install_permission_message">Cortex tarvitsee luvan ladattujen APK-päivitysten asentamiseen. Ota järjestelmäasetuksissa Cortexille käyttöön ”Salli tästä lähteestä”.</string>
+    <string name="update_install_permission_message">Ubuntu LTS tarvitsee luvan ladattujen APK-päivitysten asentamiseen. Ota järjestelmäasetuksissa Ubuntu LTSille käyttöön ”Salli tästä lähteestä”.</string>
     <string name="update_installer_failed">Asennusohjelman käynnistäminen epäonnistui: %1$s</string>
-    <string name="notif_channel_description">Cortexin aktiiviset päätteen istunnot</string>
+    <string name="notif_channel_description">Ubuntu LTSin aktiiviset päätteen istunnot</string>
     <string name="notif_sessions">Istunnot: %1$d</string>
     <string name="notif_sessions_wake_lock">Istunnot: %1$d (wake lock pidossa)</string>
     <string name="notif_action_exit">Poistu</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Oletusnäppäimet näytetään.</string>
     <string name="pref_cat_remote">Etäkäyttö</string>
     <string name="pref_ssh_title">Käynnistä SSH-palvelin</string>
-    <string name="pref_ssh_summary">Käynnistää OpenSSH:n porttiin 8022 uudessa istunnossa, jotta Cortexia voi käyttää tietokoneelta (asentaa sen ensimmäisellä kerralla; cortex-sshd stop pysäyttää sen)</string>
+    <string name="pref_ssh_summary">Käynnistää OpenSSH:n porttiin 8022 uudessa istunnossa, jotta Ubuntu LTSia voi käyttää tietokoneelta (asentaa sen ensimmäisellä kerralla; cortex-sshd stop pysäyttää sen)</string>
     <string name="servers_channel_name">Paikalliset verkkopalvelimet</string>
-    <string name="servers_channel_description">Cortexin ohjelmien käynnistämät verkkopalvelimet, avattavaksi selaimessa</string>
+    <string name="servers_channel_description">Ubuntu LTSin ohjelmien käynnistämät verkkopalvelimet, avattavaksi selaimessa</string>
     <string name="server_notification_title">%1$s tarjoaa verkkosivuja portissa %2$d</string>
     <string name="server_notification_title_unknown">Portissa %1$d toimii verkkopalvelin</string>
     <string name="server_notification_text">Avaa %1$s napauttamalla</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Pysäytä</string>
     <string name="pref_cat_updates">Päivitykset</string>
     <string name="pref_update_prompt_title">Ilmoita käynnistyksessä</string>
-    <string name="pref_update_prompt_summary">Kun uusi versio julkaistaan, sitä tarjotaan aina Cortexin avautuessa</string>
+    <string name="pref_update_prompt_summary">Kun uusi versio julkaistaan, sitä tarjotaan aina Ubuntu LTSin avautuessa</string>
     <string name="pref_update_check_summary">Asennettu versio: %1$s</string>
 </resources>

@@ -1,16 +1,8 @@
-name: Build and Release Cortex APKs
+name: Build and Release Ubuntu LTS APKs
 
 on:
+  # Releases are built from a tag push (v1.0.0, ...), not from every commit on main.
   push:
-    branches:
-      - main
-      - master
-    # Documentation-only pushes (README, website, license) must not rebuild the APKs and re-create the
-    # release of the current version. Tag pushes ignore path filters.
-    paths-ignore:
-      - 'docs/**'
-      - '**/*.md'
-      - 'LICENSE'
     tags:
       - 'v*'
   pull_request:
@@ -90,35 +82,6 @@ jobs:
 
       - name: Make Gradle Wrapper Executable
         run: chmod +x gradlew
-
-      - name: Setup Release Signing Key
-        if: github.event_name != 'pull_request'
-        env:
-          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
-          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
-          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
-          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
-          RELEASE_OLD_KEYSTORE_BASE64: ${{ secrets.RELEASE_OLD_KEYSTORE_BASE64 }}
-          RELEASE_OLD_STORE_PASSWORD: ${{ secrets.RELEASE_OLD_STORE_PASSWORD }}
-          RELEASE_OLD_KEY_ALIAS: ${{ secrets.RELEASE_OLD_KEY_ALIAS }}
-          RELEASE_OLD_KEY_PASSWORD: ${{ secrets.RELEASE_OLD_KEY_PASSWORD }}
-        run: |
-          set -euo pipefail
-          # No fallback keys: a release must never be signed with a key that is not the project's.
-          for v in RELEASE_KEYSTORE_BASE64 RELEASE_STORE_PASSWORD RELEASE_KEY_ALIAS RELEASE_KEY_PASSWORD \
-                   RELEASE_OLD_KEYSTORE_BASE64 RELEASE_OLD_STORE_PASSWORD RELEASE_OLD_KEY_ALIAS RELEASE_OLD_KEY_PASSWORD; do
-            if [ -z "${!v:-}" ]; then
-              echo "ERROR: repository secret $v is not set"
-              exit 1
-            fi
-          done
-          echo "Restoring release keystores from secrets..."
-          echo "$RELEASE_KEYSTORE_BASE64" | base64 -d > app/cortex-release.keystore
-          echo "$RELEASE_OLD_KEYSTORE_BASE64" | base64 -d > app/cortex-release-old.keystore
-          chmod 0600 app/cortex-release.keystore app/cortex-release-old.keystore
-          keytool -list -keystore app/cortex-release.keystore -storepass "$RELEASE_STORE_PASSWORD" -alias "$RELEASE_KEY_ALIAS" >/dev/null
-          keytool -list -keystore app/cortex-release-old.keystore -storepass "$RELEASE_OLD_STORE_PASSWORD" -alias "$RELEASE_OLD_KEY_ALIAS" >/dev/null
-          test -s signing/cortex.lineage
 
       - name: Cache cortex-hook Libraries
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -267,6 +230,31 @@ jobs:
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --allow-remove-essential purge rust-coreutils
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends upgrade
             docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends install sudo
+            # Tools that are ready as soon as the app is installed: Python, Flask, Git,
+            # cloudflared and OpenCode (OpenCode only has a 64-bit ARM build).
+            docker exec -e DEBIAN_FRONTEND=noninteractive "$cid" apt-get -y --no-install-recommends install \
+              python3 python3-pip python3-venv python3-flask git curl ca-certificates
+            docker exec "$cid" sh -c '
+              set -e
+              arch=$(uname -m)
+              case "$arch" in
+                aarch64) cf_arch=arm64 ;;
+                armv7l|armv8l) cf_arch=armhf ;;
+                *) echo "Unsupported architecture for cloudflared: $arch" >&2; exit 1 ;;
+              esac
+              curl -fsSL --retry 3 -o /tmp/cloudflared.deb "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-${cf_arch}.deb"
+              dpkg -i /tmp/cloudflared.deb
+              rm -f /tmp/cloudflared.deb
+              if [ "$arch" = "aarch64" ]; then
+                export HOME=/root
+                export SHELL=/bin/bash
+                curl -fsSL https://opencode.ai/v2/install | bash -s -- --no-modify-path
+                ln -sf /root/.opencode/bin/opencode /usr/local/bin/opencode
+              else
+                printf "#!/bin/sh\necho \"OpenCode requires a 64-bit ARM device.\" >&2\nexit 1\n" > /usr/local/bin/opencode
+                chmod 0755 /usr/local/bin/opencode
+              fi
+            '
             docker exec "$cid" sh -c 'id --version | grep -q "GNU coreutils" && [ ! -e /usr/bin/coreutils ]'
             docker exec "$cid" sh -c '
               set -e
@@ -423,11 +411,6 @@ jobs:
 
       - name: Build Release APKs
         if: github.event_name != 'pull_request'
-        env:
-          RELEASE_STORE_FILE: app/cortex-release.keystore
-          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
-          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
-          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
           gcc -std=gnu11 -O2 -Wall -Wextra -pthread tests/native/test_cortex_native.c app/src/main/cpp/zstd/zstd_decoder.c -o /tmp/test_cortex_native -ldl
           /tmp/test_cortex_native
@@ -438,21 +421,16 @@ jobs:
 
       - name: Prepare and Verify Signed APKs
         if: github.event_name != 'pull_request'
-        env:
-          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
-          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
-          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
-          RELEASE_OLD_STORE_PASSWORD: ${{ secrets.RELEASE_OLD_STORE_PASSWORD }}
-          RELEASE_OLD_KEY_ALIAS: ${{ secrets.RELEASE_OLD_KEY_ALIAS }}
-          RELEASE_OLD_KEY_PASSWORD: ${{ secrets.RELEASE_OLD_KEY_PASSWORD }}
         run: |
           set -euo pipefail
           BUILD_TOOLS_DIR=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
           APKSIGNER="$BUILD_TOOLS_DIR/apksigner"
           ZIPALIGN="$BUILD_TOOLS_DIR/zipalign"
-          KS_FILE="app/cortex-release.keystore"
-          OLD_KS_FILE="app/cortex-release-old.keystore"
-          LINEAGE="signing/cortex.lineage"
+          KS_FILE="signing/ubuntu-lts-release.keystore"
+          KS_PROPS="signing/keystore.properties"
+          KS_PASS=$(sed -n 's/^storePassword=//p' "$KS_PROPS")
+          KEY_ALIAS=$(sed -n 's/^keyAlias=//p' "$KS_PROPS")
+          KEY_PASS=$(sed -n 's/^keyPassword=//p' "$KS_PROPS")
           echo "Using build-tools: $BUILD_TOOLS_DIR"
 
           mkdir -p release-apks
@@ -463,18 +441,12 @@ jobs:
           echo "Found 64-bit APK: $ARM64_RAW"
           echo "Found 32-bit APK: $ARM32_RAW"
 
-          # Signing key rotation (APK Signature Scheme v3.x): the APK carries the proof that the new
-          # key succeeds the old one (signing/cortex.lineage). Android 13+ uses the new key (v3.1
-          # block); older devices keep seeing the original key, so installed copies keep updating.
+          # The APK is re-signed after its opposite-architecture assets are stripped, so the
+          # signature covers exactly what is published.
           sign_apk() {
             "$APKSIGNER" sign \
-              --ks "$OLD_KS_FILE" --ks-key-alias "$RELEASE_OLD_KEY_ALIAS" \
-              --ks-pass "pass:$RELEASE_OLD_STORE_PASSWORD" --key-pass "pass:$RELEASE_OLD_KEY_PASSWORD" \
-              --next-signer \
-              --ks "$KS_FILE" --ks-key-alias "$RELEASE_KEY_ALIAS" \
-              --ks-pass "pass:$RELEASE_STORE_PASSWORD" --key-pass "pass:$RELEASE_KEY_PASSWORD" \
-              --lineage "$LINEAGE" \
-              --rotation-min-sdk-version 33 \
+              --ks "$KS_FILE" --ks-key-alias "$KEY_ALIAS" --ks-type PKCS12 \
+              --ks-pass "pass:$KS_PASS" --key-pass "pass:$KEY_PASS" \
               --out "$2" "$1"
           }
 
@@ -509,34 +481,28 @@ jobs:
           echo "Optimizing 64-bit APK size: stripping 32-bit assets..."
           zip -d "$ARM64_RAW" "assets/bootstrap-arm.tar*" "assets/devpkgs-arm.tar*" "assets/runtimepkgs-arm.tar*" "assets/libcortex-hook-arm.so" || true
           $ZIPALIGN -f -p 4 "$ARM64_RAW" release-apks/arm64-aligned.apk
-          sign_apk release-apks/arm64-aligned.apk release-apks/Cortex-arm64-v8a-signed.apk
+          sign_apk release-apks/arm64-aligned.apk release-apks/Ubuntu-LTS-arm64-v8a-signed.apk
           rm -f release-apks/arm64-aligned.apk
 
           # 2. Strip opposite arch assets from 32-bit APK to minimize download size
           echo "Optimizing 32-bit APK size: stripping 64-bit assets..."
           zip -d "$ARM32_RAW" "assets/bootstrap-arm64.tar*" "assets/devpkgs-arm64.tar*" "assets/runtimepkgs-arm64.tar*" "assets/libcortex-hook-arm64.so" || true
           $ZIPALIGN -f -p 4 "$ARM32_RAW" release-apks/arm32-aligned.apk
-          sign_apk release-apks/arm32-aligned.apk release-apks/Cortex-armeabi-v7a-signed.apk
+          sign_apk release-apks/arm32-aligned.apk release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk
           rm -f release-apks/arm32-aligned.apk
 
-          # Verify signatures, certificates and the rotation lineage
+          # Verify signatures and certificates
           fingerprint() {
-            keytool -list -v -keystore "$1" -storepass "$2" -alias "$3" | awk '/SHA256:/ {gsub(":", "", $2); print tolower($2); exit}'
+            keytool -list -v -keystore "$1" -storetype PKCS12 -storepass "$2" -alias "$3" | awk '/SHA256:/ {gsub(":", "", $2); print tolower($2); exit}'
           }
-          NEW_FP=$(fingerprint "$KS_FILE" "$RELEASE_STORE_PASSWORD" "$RELEASE_KEY_ALIAS")
-          OLD_FP=$(fingerprint "$OLD_KS_FILE" "$RELEASE_OLD_STORE_PASSWORD" "$RELEASE_OLD_KEY_ALIAS")
-          if [ -z "$NEW_FP" ] || [ -z "$OLD_FP" ] || [ "$NEW_FP" = "$OLD_FP" ]; then
-            echo "ERROR: could not read two different certificate fingerprints (new='$NEW_FP' old='$OLD_FP')"
+          SIGNER_FP=$(fingerprint "$KS_FILE" "$KS_PASS" "$KEY_ALIAS")
+          if [ -z "$SIGNER_FP" ]; then
+            echo "ERROR: could not read the release certificate fingerprint"
             exit 1
           fi
-          echo "New signing certificate SHA-256: $NEW_FP"
-          echo "Old signing certificate SHA-256: $OLD_FP"
+          echo "Signing certificate SHA-256: $SIGNER_FP"
 
-          LINEAGE_OUT=$("$APKSIGNER" lineage --in "$LINEAGE" --print-certs)
-          echo "$LINEAGE_OUT" | tr 'A-Z' 'a-z' | grep -q "$OLD_FP" || { echo "ERROR: lineage does not contain the old certificate"; exit 1; }
-          echo "$LINEAGE_OUT" | tr 'A-Z' 'a-z' | grep -q "$NEW_FP" || { echo "ERROR: lineage does not contain the new certificate"; exit 1; }
-
-          for apk in release-apks/Cortex-arm64-v8a-signed.apk release-apks/Cortex-armeabi-v7a-signed.apk; do
+          for apk in release-apks/Ubuntu-LTS-arm64-v8a-signed.apk release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk; do
             CERT_OUT=$("$APKSIGNER" verify --verbose --print-certs "$apk")
             echo "$CERT_OUT"
             if echo "$CERT_OUT" | grep -qi "Android Debug"; then
@@ -544,15 +510,10 @@ jobs:
               exit 1
             fi
             echo "$CERT_OUT" | grep -q "Verified using v2 scheme (APK Signature Scheme v2): true" || { echo "ERROR: $apk has no valid v2 signature"; exit 1; }
-            echo "$CERT_OUT" | grep -q "Verified using v3.1 scheme (APK Signature Scheme v3.1): true" || { echo "ERROR: $apk has no valid v3.1 (key rotation) signature"; exit 1; }
-            V31_FP=$(echo "$CERT_OUT" | awk '/V3\.1 Signer:.*certificate SHA-256 digest:/ {print tolower($NF); exit}')
-            V30_FP=$(echo "$CERT_OUT" | awk '/V3\.0 Signer:.*certificate SHA-256 digest:/ {print tolower($NF); exit}')
-            if [ "$V31_FP" != "$NEW_FP" ]; then
-              echo "ERROR: $apk v3.1 signer is '$V31_FP', expected the new certificate $NEW_FP"
-              exit 1
-            fi
-            if [ "$V30_FP" != "$OLD_FP" ]; then
-              echo "ERROR: $apk v3.0 signer is '$V30_FP', expected the original certificate $OLD_FP"
+            echo "$CERT_OUT" | grep -q "Verified using v3 scheme (APK Signature Scheme v3): true" || { echo "ERROR: $apk has no valid v3 signature"; exit 1; }
+            APK_FP=$(echo "$CERT_OUT" | awk '/Signer #1 certificate SHA-256 digest:/ {print tolower($NF); exit}')
+            if [ "$APK_FP" != "$SIGNER_FP" ]; then
+              echo "ERROR: $apk signer is '$APK_FP', expected $SIGNER_FP"
               exit 1
             fi
           done
@@ -570,8 +531,8 @@ jobs:
             unzip -v "$1" | grep "assets/bootstrap-$2.tar.zst" | grep -q " Stored " ||
               { echo "ERROR: $1 compresses assets/bootstrap-$2.tar.zst again"; exit 1; }
           }
-          check_assets release-apks/Cortex-arm64-v8a-signed.apk arm64 arm
-          check_assets release-apks/Cortex-armeabi-v7a-signed.apk arm arm64
+          check_assets release-apks/Ubuntu-LTS-arm64-v8a-signed.apk arm64 arm
+          check_assets release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk arm arm64
 
           echo "Final optimized APK sizes:"
           ls -lh release-apks/
@@ -603,12 +564,12 @@ jobs:
           retention-days: 3
 
       # Anyone can check that a release's APK was built here from this repository's source, by this
-      # workflow, at this commit: gh attestation verify FILE --repo ssfuisu/cortex (signing/README.md)
+      # workflow, at this commit: gh attestation verify FILE --repo Syuhadak27/ubuntu-LTS (signing/README.md)
       - name: Checksums of the APKs
         if: github.event_name != 'pull_request' && github.event.inputs.dry_run != 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
         working-directory: release-apks
         run: |
-          sha256sum Cortex-arm64-v8a-signed.apk Cortex-armeabi-v7a-signed.apk > SHA256SUMS.txt
+          sha256sum Ubuntu-LTS-arm64-v8a-signed.apk Ubuntu-LTS-armeabi-v7a-signed.apk > SHA256SUMS.txt
           cat SHA256SUMS.txt
 
       - name: Attest the APKs
@@ -616,8 +577,8 @@ jobs:
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-path: |
-            release-apks/Cortex-arm64-v8a-signed.apk
-            release-apks/Cortex-armeabi-v7a-signed.apk
+            release-apks/Ubuntu-LTS-arm64-v8a-signed.apk
+            release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk
 
       - name: Create GitHub Release
         if: github.event_name != 'pull_request' && github.event.inputs.dry_run != 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
@@ -630,7 +591,7 @@ jobs:
           fi
           GRADLE_VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -n 1)
           if [ -z "$GRADLE_VER" ]; then
-            GRADLE_VER="1.25.25"
+            GRADLE_VER="1.0.0"
           fi
           VERSION="v${GRADLE_VER#v}"
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then
@@ -667,19 +628,21 @@ jobs:
             found { sub(/^### /, "#### "); print }
           ' CHANGELOG.md > changes.md
           {
-            echo "### Cortex Release $VERSION"
+            echo "### Ubuntu LTS Release $VERSION"
             echo
             if grep -q '[^[:space:]]' changes.md; then
               cat changes.md
             else
-              echo "Cortex runs Ubuntu 26.04 LTS (glibc 2.43) on Android through an \`LD_PRELOAD\` library: no root, no PRoot, no virtual machine."
+              echo "Ubuntu LTS runs Ubuntu 26.04 LTS (glibc 2.43) on Android through an \`LD_PRELOAD\` library: no root, no PRoot, no virtual machine."
+              echo
+              echo "Included after installing: Python 3, Flask, Git, curl, cloudflared and OpenCode."
             fi
             echo
             echo "#### Downloads"
-            echo "- \`Cortex-arm64-v8a-signed.apk\`: 64-bit ARM (almost all current phones)"
-            echo "- \`Cortex-armeabi-v7a-signed.apk\`: 32-bit ARM"
+            echo "- \`Ubuntu-LTS-arm64-v8a-signed.apk\`: 64-bit ARM (almost all current phones)"
+            echo "- \`Ubuntu-LTS-armeabi-v7a-signed.apk\`: 32-bit ARM"
             echo
-            echo "\`SHA256SUMS.txt\` has the checksums. Each APK also has a build attestation: \`gh attestation verify Cortex-arm64-v8a-signed.apk --repo ${GITHUB_REPOSITORY}\` shows it was built by this repository's workflow from the tagged source."
+            echo "\`SHA256SUMS.txt\` has the checksums. Each APK also has a build attestation: \`gh attestation verify Ubuntu-LTS-arm64-v8a-signed.apk --repo ${GITHUB_REPOSITORY}\` shows it was built by this repository's workflow from the tagged source."
             echo
             echo "How to verify a download: [signing/README.md](https://github.com/${GITHUB_REPOSITORY}/blob/main/signing/README.md). All versions: [CHANGELOG.md](https://github.com/${GITHUB_REPOSITORY}/blob/main/CHANGELOG.md)."
           } > release-notes.md
@@ -687,11 +650,11 @@ jobs:
           cat release-notes.md
 
           gh release create "$VERSION" \
-            release-apks/Cortex-arm64-v8a-signed.apk \
-            release-apks/Cortex-armeabi-v7a-signed.apk \
+            release-apks/Ubuntu-LTS-arm64-v8a-signed.apk \
+            release-apks/Ubuntu-LTS-armeabi-v7a-signed.apk \
             release-apks/SHA256SUMS.txt \
             --target "$(git rev-parse HEAD)" \
-            --title "Cortex Release $VERSION" \
+            --title "Ubuntu LTS Release $VERSION" \
             --notes-file release-notes.md \
             $PRERELEASE_FLAG
 

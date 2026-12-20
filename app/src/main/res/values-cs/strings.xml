@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Nastavení Cortex</string>
+    <string name="settings_title">Nastavení Ubuntu LTS</string>
     <string name="yes">Ano</string>
     <string name="no">Ne</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Předchozí shoda</string>
     <string name="search_next">Další shoda</string>
     <string name="search_close">Zavřít hledání</string>
-    <string name="bootstrap_progress">Nastavuje se prostředí Cortex Glibc…\nRozbaluje se základní systém…</string>
+    <string name="bootstrap_progress">Nastavuje se prostředí Ubuntu LTS Glibc…\nRozbaluje se základní systém…</string>
     <string name="bootstrap_failed">Prostředí se nepodařilo inicializovat. Restartujte aplikaci.</string>
     <string name="storage_permission_title">Oprávnění ke správě všech souborů</string>
-    <string name="storage_permission_message">Cortex Terminal potřebuje oprávnění „Přístup ke všem souborům“, aby mohl spravovat úložiště zařízení (/sdcard) a spouštět vývojářské nástroje v příkazové řádce s plnými oprávněními.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal potřebuje oprávnění „Přístup ke všem souborům“, aby mohl spravovat úložiště zařízení (/sdcard) a spouštět vývojářské nástroje v příkazové řádce s plnými oprávněními.</string>
     <string name="storage_permission_grant">Udělit oprávnění</string>
     <string name="storage_permission_open_failed">Nastavení oprávnění nelze otevřít</string>
     <string name="check_for_updates">Zkontrolovat aktualizace</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Server odpověděl kódem %1$d</string>
     <string name="update_no_asset">Ve vydání nebyl nalezen kompatibilní soubor APK</string>
     <string name="update_connect_failed">Připojení ke GitHubu se nezdařilo</string>
-    <string name="update_allow_unknown_sources">Povolte aplikaci Cortex instalovat neznámé aplikace</string>
+    <string name="update_allow_unknown_sources">Povolte aplikaci Ubuntu LTS instalovat neznámé aplikace</string>
     <string name="update_available_title">K dispozici je aktualizace</string>
-    <string name="update_available_message">Je k dispozici nová verze Cortex.\n\nAktuální verze: %1$s\nNejnovější verze: %2$s\n\n</string>
+    <string name="update_available_message">Je k dispozici nová verze Ubuntu LTS.\n\nAktuální verze: %1$s\nNejnovější verze: %2$s\n\n</string>
     <string name="update_whats_new">Co je nového:\n</string>
     <string name="update_button_update">Aktualizovat</string>
-    <string name="update_up_to_date_message">Používáte nejnovější verzi Cortex.\n\nAktuální verze: %1$s\nNejnovější verze: %2$s</string>
+    <string name="update_up_to_date_message">Používáte nejnovější verzi Ubuntu LTS.\n\nAktuální verze: %1$s\nNejnovější verze: %2$s</string>
     <string name="update_settings_open_failed">Nastavení se nepodařilo otevřít: %1$s</string>
     <string name="update_temp_file_failed">Dočasný soubor aktualizace se nepodařilo vytvořit</string>
     <string name="update_preparing">Příprava aktualizace…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Ověření aktualizace se nezdařilo</string>
     <string name="update_verification_failed_message">Staženou aktualizaci se nepodařilo ověřit nebo její digitální podpis neodpovídá této aplikaci.</string>
     <string name="update_install_permission_title">Je vyžadováno oprávnění k instalaci</string>
-    <string name="update_install_permission_message">Cortex potřebuje oprávnění k instalaci stažených aktualizací APK. V nastavení systému povolte pro Cortex možnost „Povolit z tohoto zdroje“.</string>
+    <string name="update_install_permission_message">Ubuntu LTS potřebuje oprávnění k instalaci stažených aktualizací APK. V nastavení systému povolte pro Ubuntu LTS možnost „Povolit z tohoto zdroje“.</string>
     <string name="update_installer_failed">Instalátor se nepodařilo spustit: %1$s</string>
-    <string name="notif_channel_description">Aktivní relace terminálu Cortex</string>
+    <string name="notif_channel_description">Aktivní relace terminálu Ubuntu LTS</string>
     <string name="notif_sessions">Relace: %1$d</string>
     <string name="notif_sessions_wake_lock">Relace: %1$d (wake lock aktivní)</string>
     <string name="notif_action_exit">Ukončit</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Zobrazují se výchozí klávesy.</string>
     <string name="pref_cat_remote">Vzdálený přístup</string>
     <string name="pref_ssh_title">Spustit server SSH</string>
-    <string name="pref_ssh_summary">Spustí OpenSSH na portu 8022 v nové relaci, abyste mohli Cortex používat z počítače (poprvé ho nainstaluje; cortex-sshd stop ho ukončí)</string>
+    <string name="pref_ssh_summary">Spustí OpenSSH na portu 8022 v nové relaci, abyste mohli Ubuntu LTS používat z počítače (poprvé ho nainstaluje; cortex-sshd stop ho ukončí)</string>
     <string name="servers_channel_name">Místní webové servery</string>
-    <string name="servers_channel_description">Webové servery spuštěné programy v Cortexu, k otevření v prohlížeči</string>
+    <string name="servers_channel_description">Webové servery spuštěné programy v Ubuntu LTSu, k otevření v prohlížeči</string>
     <string name="server_notification_title">%1$s poskytuje webové stránky na portu %2$d</string>
     <string name="server_notification_title_unknown">Na portu %1$d běží webový server</string>
     <string name="server_notification_text">Klepnutím otevřete %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Zastavit</string>
     <string name="pref_cat_updates">Aktualizace</string>
     <string name="pref_update_prompt_title">Upozornit při spuštění</string>
-    <string name="pref_update_prompt_summary">Když vyjde nová verze, nabídne se při každém otevření Cortexu</string>
+    <string name="pref_update_prompt_summary">Když vyjde nová verze, nabídne se při každém otevření Ubuntu LTSu</string>
     <string name="pref_update_check_summary">Nainstalovaná verze: %1$s</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Ρυθμίσεις Cortex</string>
+    <string name="settings_title">Ρυθμίσεις Ubuntu LTS</string>
     <string name="yes">Ναι</string>
     <string name="no">Όχι</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Προηγούμενο αποτέλεσμα</string>
     <string name="search_next">Επόμενο αποτέλεσμα</string>
     <string name="search_close">Κλείσιμο αναζήτησης</string>
-    <string name="bootstrap_progress">Ρύθμιση του περιβάλλοντος Cortex Glibc…\nΕξαγωγή του βασικού συστήματος…</string>
+    <string name="bootstrap_progress">Ρύθμιση του περιβάλλοντος Ubuntu LTS Glibc…\nΕξαγωγή του βασικού συστήματος…</string>
     <string name="bootstrap_failed">Αποτυχία εκκίνησης του περιβάλλοντος. Κάντε επανεκκίνηση της εφαρμογής.</string>
     <string name="storage_permission_title">Άδεια διαχείρισης όλων των αρχείων</string>
-    <string name="storage_permission_message">Το Cortex Terminal απαιτεί την άδεια «Πρόσβαση σε όλα τα αρχεία» για τη διαχείριση του αποθηκευτικού χώρου της συσκευής (/sdcard) και την εκτέλεση εργαλείων ανάπτυξης γραμμής εντολών με πλήρη δικαιώματα.</string>
+    <string name="storage_permission_message">Το Ubuntu LTS Terminal απαιτεί την άδεια «Πρόσβαση σε όλα τα αρχεία» για τη διαχείριση του αποθηκευτικού χώρου της συσκευής (/sdcard) και την εκτέλεση εργαλείων ανάπτυξης γραμμής εντολών με πλήρη δικαιώματα.</string>
     <string name="storage_permission_grant">Παροχή άδειας</string>
     <string name="storage_permission_open_failed">Δεν είναι δυνατό το άνοιγμα των ρυθμίσεων αδειών</string>
     <string name="check_for_updates">Έλεγχος για ενημερώσεις</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Ο διακομιστής απάντησε με κωδικό %1$d</string>
     <string name="update_no_asset">Δεν βρέθηκε συμβατό αρχείο APK στην έκδοση</string>
     <string name="update_connect_failed">Αποτυχία σύνδεσης με το GitHub</string>
-    <string name="update_allow_unknown_sources">Επιτρέψτε στο Cortex να εγκαθιστά άγνωστες εφαρμογές</string>
+    <string name="update_allow_unknown_sources">Επιτρέψτε στο Ubuntu LTS να εγκαθιστά άγνωστες εφαρμογές</string>
     <string name="update_available_title">Διαθέσιμη ενημέρωση</string>
-    <string name="update_available_message">Υπάρχει διαθέσιμη νέα έκδοση του Cortex.\n\nΤρέχουσα έκδοση: %1$s\nΤελευταία έκδοση: %2$s\n\n</string>
+    <string name="update_available_message">Υπάρχει διαθέσιμη νέα έκδοση του Ubuntu LTS.\n\nΤρέχουσα έκδοση: %1$s\nΤελευταία έκδοση: %2$s\n\n</string>
     <string name="update_whats_new">Τι νέο υπάρχει:\n</string>
     <string name="update_button_update">Ενημέρωση</string>
-    <string name="update_up_to_date_message">Χρησιμοποιείτε την τελευταία έκδοση του Cortex.\n\nΤρέχουσα έκδοση: %1$s\nΤελευταία έκδοση: %2$s</string>
+    <string name="update_up_to_date_message">Χρησιμοποιείτε την τελευταία έκδοση του Ubuntu LTS.\n\nΤρέχουσα έκδοση: %1$s\nΤελευταία έκδοση: %2$s</string>
     <string name="update_settings_open_failed">Αποτυχία ανοίγματος των ρυθμίσεων: %1$s</string>
     <string name="update_temp_file_failed">Αποτυχία δημιουργίας προσωρινού αρχείου ενημέρωσης</string>
     <string name="update_preparing">Προετοιμασία ενημέρωσης…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Η επαλήθευση της ενημέρωσης απέτυχε</string>
     <string name="update_verification_failed_message">Η ενημέρωση που λήφθηκε δεν ήταν δυνατό να επαληθευτεί ή η ψηφιακή της υπογραφή δεν ταιριάζει με αυτήν την εφαρμογή.</string>
     <string name="update_install_permission_title">Απαιτείται άδεια εγκατάστασης</string>
-    <string name="update_install_permission_message">Το Cortex χρειάζεται άδεια για την εγκατάσταση των ενημερώσεων APK που έχουν ληφθεί. Ενεργοποιήστε την επιλογή «Να επιτρέπεται από αυτήν την πηγή» για το Cortex στις ρυθμίσεις συστήματος.</string>
+    <string name="update_install_permission_message">Το Ubuntu LTS χρειάζεται άδεια για την εγκατάσταση των ενημερώσεων APK που έχουν ληφθεί. Ενεργοποιήστε την επιλογή «Να επιτρέπεται από αυτήν την πηγή» για το Ubuntu LTS στις ρυθμίσεις συστήματος.</string>
     <string name="update_installer_failed">Αποτυχία εκκίνησης του προγράμματος εγκατάστασης: %1$s</string>
-    <string name="notif_channel_description">Ενεργές συνεδρίες τερματικού Cortex</string>
+    <string name="notif_channel_description">Ενεργές συνεδρίες τερματικού Ubuntu LTS</string>
     <string name="notif_sessions">Συνεδρίες: %1$d</string>
     <string name="notif_sessions_wake_lock">Συνεδρίες: %1$d (wake lock ενεργό)</string>
     <string name="notif_action_exit">Έξοδος</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Εμφανίζονται τα προεπιλεγμένα πλήκτρα.</string>
     <string name="pref_cat_remote">Απομακρυσμένη πρόσβαση</string>
     <string name="pref_ssh_title">Εκκίνηση διακομιστή SSH</string>
-    <string name="pref_ssh_summary">Ξεκινά το OpenSSH στη θύρα 8022 σε νέα συνεδρία, για χρήση του Cortex από υπολογιστή (την πρώτη φορά το εγκαθιστά· το cortex-sshd stop το σταματά)</string>
+    <string name="pref_ssh_summary">Ξεκινά το OpenSSH στη θύρα 8022 σε νέα συνεδρία, για χρήση του Ubuntu LTS από υπολογιστή (την πρώτη φορά το εγκαθιστά· το cortex-sshd stop το σταματά)</string>
     <string name="servers_channel_name">Τοπικοί διακομιστές ιστού</string>
-    <string name="servers_channel_description">Διακομιστές ιστού που ξεκινούν προγράμματα στο Cortex, για άνοιγμα στο πρόγραμμα περιήγησης</string>
+    <string name="servers_channel_description">Διακομιστές ιστού που ξεκινούν προγράμματα στο Ubuntu LTS, για άνοιγμα στο πρόγραμμα περιήγησης</string>
     <string name="server_notification_title">Το %1$s σερβίρει ιστοσελίδες στη θύρα %2$d</string>
     <string name="server_notification_title_unknown">Διακομιστής ιστού λειτουργεί στη θύρα %1$d</string>
     <string name="server_notification_text">Πατήστε για άνοιγμα του %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Διακοπή</string>
     <string name="pref_cat_updates">Ενημερώσεις</string>
     <string name="pref_update_prompt_title">Ειδοποίηση κατά την εκκίνηση</string>
-    <string name="pref_update_prompt_summary">Όταν κυκλοφορεί νέα έκδοση, προτείνεται κάθε φορά που ανοίγει το Cortex</string>
+    <string name="pref_update_prompt_summary">Όταν κυκλοφορεί νέα έκδοση, προτείνεται κάθε φορά που ανοίγει το Ubuntu LTS</string>
     <string name="pref_update_check_summary">Εγκατεστημένη έκδοση: %1$s</string>
 </resources>

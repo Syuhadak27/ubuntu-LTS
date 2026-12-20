@@ -44,7 +44,7 @@ object BugReport {
         val send = Intent(Intent.ACTION_SEND)
             .setType("text/plain")
             .putExtra(Intent.EXTRA_STREAM, uri)
-            .putExtra(Intent.EXTRA_SUBJECT, "Cortex bug report")
+            .putExtra(Intent.EXTRA_SUBJECT, "Ubuntu LTS bug report")
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         // The chooser passes the permission on only for the URI in the ClipData
         send.clipData = ClipData.newRawUri(file.name, uri)
@@ -54,7 +54,7 @@ object BugReport {
     internal fun text(context: Context): String {
         val root = Environment.getCortexRoot(context)
         val sections = linkedMapOf<String, List<Pair<String, String?>>>()
-        sections["Cortex"] = listOf(
+        sections["Ubuntu LTS"] = listOf(
             "version" to try {
                 val info = context.packageManager.getPackageInfo(context.packageName, 0)
                 @Suppress("DEPRECATION")

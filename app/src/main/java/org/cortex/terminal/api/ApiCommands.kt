@@ -203,13 +203,13 @@ object ApiCommands {
     private fun notification(context: Context, req: ApiRequest): ApiResult {
         val args = ApiArgs.parse(req.args, withValue = setOf("-t", "--title", "-c", "--content", "-i", "--id"))
         if (args.operands.isNotEmpty()) throw IllegalArgumentException("unexpected '${args.operands.first()}' (the text goes after -c)")
-        val title = args.value("-t", "--title") ?: "Cortex"
+        val title = args.value("-t", "--title") ?: "Ubuntu LTS"
         val content = args.value("-c", "--content") ?: req.stdin?.trimEnd('\n') ?: ""
         val id = args.value("-i", "--id") ?: nextNotification.getAndIncrement().toString()
 
         val nm = notificationManager(context)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N && !nm.areNotificationsEnabled()) {
-            return fail("notifications are turned off for Cortex in Android's settings")
+            return fail("notifications are turned off for Ubuntu LTS in Android's settings")
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val lc = LocaleHelper.wrap(context)
@@ -259,14 +259,14 @@ object ApiCommands {
             if (clip == null || clip.itemCount == 0) null else clip.getItemAt(0).coerceToText(context)?.toString()
         }
         if (text == null && !CortexApp.isInForeground) {
-            return fail("Android only lets the app on screen read the clipboard: switch to Cortex and try again")
+            return fail("Android only lets the app on screen read the clipboard: switch to Ubuntu LTS and try again")
         }
         return ok(text ?: "")
     }
 
     private fun clipboardSet(context: Context, req: ApiRequest): ApiResult {
         val text = text(req, ApiArgs.parse(req.args, freeText = true))
-        onMain(CLIPBOARD_WAIT_SECONDS) { clipboard(context).setPrimaryClip(ClipData.newPlainText("Cortex", text)) }
+        onMain(CLIPBOARD_WAIT_SECONDS) { clipboard(context).setPrimaryClip(ClipData.newPlainText("Ubuntu LTS", text)) }
         return ok()
     }
 
@@ -302,7 +302,7 @@ object ApiCommands {
         val uri = try {
             FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
         } catch (e: IllegalArgumentException) {
-            throw IllegalArgumentException("only files in Cortex and in shared storage can be opened by other apps")
+            throw IllegalArgumentException("only files in Ubuntu LTS and in shared storage can be opened by other apps")
         }
         val ext = file.extension.lowercase()
         val mime = MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext)
@@ -312,7 +312,7 @@ object ApiCommands {
 
     private fun startActivity(context: Context, intent: Intent, what: String): ApiResult {
         if (!CortexApp.isInForeground) {
-            return fail("Android only lets the app on screen open other apps: switch to Cortex and try again")
+            return fail("Android only lets the app on screen open other apps: switch to Ubuntu LTS and try again")
         }
         return try {
             context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))

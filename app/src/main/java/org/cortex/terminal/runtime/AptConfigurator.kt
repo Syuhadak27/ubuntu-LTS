@@ -397,10 +397,10 @@ object AptConfigurator {
         "Priority: optional\n" +
         "Section: admin\n" +
         "Installed-Size: 1\n" +
-        "Maintainer: Cortex Terminal\n" +
+        "Maintainer: Ubuntu LTS\n" +
         "Architecture: all\n" +
         "Version: 0.0.0~ubuntu25+cortex1\n" +
-        "Description: stand-in registered by Cortex: GNU coreutils stay installed\n" +
+        "Description: stand-in registered by Ubuntu LTS: GNU coreutils stay installed\n" +
         " build-essential depends on this package, which would replace GNU coreutils with the Rust\n" +
         " uutils. Those need ARMv8.1 instructions that older phones do not have.\n"
 

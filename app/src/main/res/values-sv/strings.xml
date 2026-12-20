@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex-inställningar</string>
+    <string name="settings_title">Ubuntu LTS-inställningar</string>
     <string name="yes">Ja</string>
     <string name="no">Nej</string>
     <string name="ok">OK</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Föregående träff</string>
     <string name="search_next">Nästa träff</string>
     <string name="search_close">Stäng sökning</string>
-    <string name="bootstrap_progress">Ställer in Cortex Glibc-miljön…\nPackar upp bassystemet…</string>
+    <string name="bootstrap_progress">Ställer in Ubuntu LTS Glibc-miljön…\nPackar upp bassystemet…</string>
     <string name="bootstrap_failed">Det gick inte att initiera miljön. Starta om appen.</string>
     <string name="storage_permission_title">Behörighet att hantera alla filer</string>
-    <string name="storage_permission_message">Cortex Terminal behöver behörigheten ”Åtkomst till alla filer” för att hantera enhetens lagring (/sdcard) och köra utvecklingsverktyg för kommandoraden med fulla rättigheter.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal behöver behörigheten ”Åtkomst till alla filer” för att hantera enhetens lagring (/sdcard) och köra utvecklingsverktyg för kommandoraden med fulla rättigheter.</string>
     <string name="storage_permission_grant">Ge behörighet</string>
     <string name="storage_permission_open_failed">Det går inte att öppna behörighetsinställningarna</string>
     <string name="check_for_updates">Sök efter uppdateringar</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Servern svarade med kod %1$d</string>
     <string name="update_no_asset">Ingen kompatibel APK-fil hittades i utgåvan</string>
     <string name="update_connect_failed">Det gick inte att ansluta till GitHub</string>
-    <string name="update_allow_unknown_sources">Tillåt att Cortex installerar okända appar</string>
+    <string name="update_allow_unknown_sources">Tillåt att Ubuntu LTS installerar okända appar</string>
     <string name="update_available_title">Uppdatering tillgänglig</string>
-    <string name="update_available_message">En ny version av Cortex är tillgänglig.\n\nNuvarande version: %1$s\nSenaste version: %2$s\n\n</string>
+    <string name="update_available_message">En ny version av Ubuntu LTS är tillgänglig.\n\nNuvarande version: %1$s\nSenaste version: %2$s\n\n</string>
     <string name="update_whats_new">Nyheter:\n</string>
     <string name="update_button_update">Uppdatera</string>
-    <string name="update_up_to_date_message">Du använder den senaste versionen av Cortex.\n\nNuvarande version: %1$s\nSenaste version: %2$s</string>
+    <string name="update_up_to_date_message">Du använder den senaste versionen av Ubuntu LTS.\n\nNuvarande version: %1$s\nSenaste version: %2$s</string>
     <string name="update_settings_open_failed">Det gick inte att öppna inställningarna: %1$s</string>
     <string name="update_temp_file_failed">Det gick inte att skapa den tillfälliga uppdateringsfilen</string>
     <string name="update_preparing">Förbereder uppdatering…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Verifieringen av uppdateringen misslyckades</string>
     <string name="update_verification_failed_message">Den nedladdade uppdateringen kunde inte verifieras eller så matchar dess digitala signatur inte den här appen.</string>
     <string name="update_install_permission_title">Installationsbehörighet krävs</string>
-    <string name="update_install_permission_message">Cortex behöver behörighet att installera nedladdade APK-uppdateringar. Aktivera ”Tillåt från den här källan” för Cortex i systeminställningarna.</string>
+    <string name="update_install_permission_message">Ubuntu LTS behöver behörighet att installera nedladdade APK-uppdateringar. Aktivera ”Tillåt från den här källan” för Ubuntu LTS i systeminställningarna.</string>
     <string name="update_installer_failed">Det gick inte att starta installationsprogrammet: %1$s</string>
-    <string name="notif_channel_description">Aktiva terminalsessioner i Cortex</string>
+    <string name="notif_channel_description">Aktiva terminalsessioner i Ubuntu LTS</string>
     <string name="notif_sessions">Sessioner: %1$d</string>
     <string name="notif_sessions_wake_lock">Sessioner: %1$d (wake lock hålls)</string>
     <string name="notif_action_exit">Avsluta</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Standardtangenterna visas.</string>
     <string name="pref_cat_remote">Fjärråtkomst</string>
     <string name="pref_ssh_title">Starta SSH-servern</string>
-    <string name="pref_ssh_summary">Startar OpenSSH på port 8022 i en ny session, för att använda Cortex från en dator (installerar den första gången; cortex-sshd stop stoppar den)</string>
+    <string name="pref_ssh_summary">Startar OpenSSH på port 8022 i en ny session, för att använda Ubuntu LTS från en dator (installerar den första gången; cortex-sshd stop stoppar den)</string>
     <string name="servers_channel_name">Lokala webbservrar</string>
-    <string name="servers_channel_description">Webbservrar som program i Cortex startar, för att öppna dem i webbläsaren</string>
+    <string name="servers_channel_description">Webbservrar som program i Ubuntu LTS startar, för att öppna dem i webbläsaren</string>
     <string name="server_notification_title">%1$s levererar webbsidor på port %2$d</string>
     <string name="server_notification_title_unknown">En webbserver körs på port %1$d</string>
     <string name="server_notification_text">Tryck för att öppna %1$s</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Stoppa</string>
     <string name="pref_cat_updates">Uppdateringar</string>
     <string name="pref_update_prompt_title">Meddela vid start</string>
-    <string name="pref_update_prompt_summary">När en ny version kommer erbjuds den varje gång Cortex öppnas</string>
+    <string name="pref_update_prompt_summary">När en ny version kommer erbjuds den varje gång Ubuntu LTS öppnas</string>
     <string name="pref_update_check_summary">Installerad version: %1$s</string>
 </resources>

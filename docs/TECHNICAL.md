@@ -10,20 +10,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ssfuisu/cortex/releases/latest"><img src="https://img.shields.io/github/v/release/ssfuisu/cortex?style=for-the-badge&color=89b4fa&labelColor=1e1e2e" alt="Latest release" /></a>
-  <a href="https://github.com/ssfuisu/cortex/releases"><img src="https://img.shields.io/github/downloads/ssfuisu/cortex/total?style=for-the-badge&color=a6e3a1&labelColor=1e1e2e" alt="Downloads" /></a>
-  <a href="https://github.com/ssfuisu/cortex/actions/workflows/compat-nightly.yml"><img src="https://img.shields.io/github/actions/workflow/status/ssfuisu/cortex/compat-nightly.yml?style=for-the-badge&label=package%20tests&labelColor=1e1e2e" alt="Nightly package tests" /></a>
+  <a href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest"><img src="https://img.shields.io/github/v/release/Syuhadak27/ubuntu-LTS?style=for-the-badge&color=89b4fa&labelColor=1e1e2e" alt="Latest release" /></a>
+  <a href="https://github.com/Syuhadak27/ubuntu-LTS/releases"><img src="https://img.shields.io/github/downloads/Syuhadak27/ubuntu-LTS/total?style=for-the-badge&color=a6e3a1&labelColor=1e1e2e" alt="Downloads" /></a>
+  <a href="https://github.com/Syuhadak27/ubuntu-LTS/actions/workflows/compat-nightly.yml"><img src="https://img.shields.io/github/actions/workflow/status/Syuhadak27/ubuntu-LTS/compat-nightly.yml?style=for-the-badge&label=package%20tests&labelColor=1e1e2e" alt="Nightly package tests" /></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-f9e2af?style=for-the-badge&labelColor=1e1e2e" alt="Apache 2.0" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ssfuisu/cortex/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/Syuhadak27/ubuntu-LTS/releases/latest"><b>Download</b></a> ·
   <a href="#how-it-actually-works">How it works</a> ·
   <a href="#what-is-real-and-what-is-emulated">Real vs emulated</a> ·
   <a href="https://ssfuisu.github.io/cortex/compat.html">Package tests</a> ·
   <a href="../SECURITY.md">Security</a> ·
   <a href="../CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/ssfuisu/cortex/issues">Issues</a> ·
+  <a href="https://github.com/Syuhadak27/ubuntu-LTS/issues">Issues</a> ·
   <a href="https://t.me/ratzgn">Telegram</a>
 </p>
 
@@ -98,8 +98,8 @@ The library is about 13,000 lines of C in [`app/src/main/cpp/hook`](../app/src/m
 
 ## Install
 
-1. Download from [Releases](https://github.com/ssfuisu/cortex/releases/latest): `Cortex-arm64-v8a-signed.apk` for nearly every phone, `Cortex-armeabi-v7a-signed.apk` for 32-bit ARM.
-2. Optional: check where it comes from. From 1.27.7 on every APK is built on GitHub from the tagged source, `gh attestation verify Cortex-arm64-v8a-signed.apk --repo ssfuisu/cortex` proves it, and `SHA256SUMS.txt` is next to it. The signing key is in [`signing/README.md`](../signing/README.md).
+1. Download from [Releases](https://github.com/Syuhadak27/ubuntu-LTS/releases/latest): `Ubuntu-LTS-arm64-v8a-signed.apk` for nearly every phone, `Ubuntu-LTS-armeabi-v7a-signed.apk` for 32-bit ARM.
+2. Optional: check where it comes from. From 1.27.7 on every APK is built on GitHub from the tagged source, `gh attestation verify Ubuntu-LTS-arm64-v8a-signed.apk --repo Syuhadak27/ubuntu-LTS` proves it, and `SHA256SUMS.txt` is next to it. The signing key is in [`signing/README.md`](../signing/README.md).
 3. Install and open it. Ubuntu is unpacked on the first start, then you get a shell as `cortex@localhost`.
 
 Android 7.0 or newer (`targetSdk 35`).
@@ -173,7 +173,7 @@ Run [`tests/bench/run-micro.sh`](../tests/bench/run-micro.sh) inside Cortex to m
 **Comparing with proot-distro yourself.** [`tests/bench/compare.sh`](../tests/bench/compare.sh) runs the same tests anywhere (starting programs, creating, listing and reading files, `tar`, `find`, pure CPU, Python start-up, a compile, `apt-cache`) and prints a table. Run it in Cortex and in proot-distro on the same phone:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ssfuisu/cortex/main/tests/bench/compare.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Syuhadak27/ubuntu-LTS/main/tests/bench/compare.sh | bash
 ```
 
 It also says what it detected it runs in, so the two tables can't get mixed up.
@@ -197,7 +197,7 @@ No. Containers need Linux namespaces, mounts and cgroups, which Android never gi
 Yes, as an add-on: *Desktop* in the menu installs XFCE and Firefox and shows it inside the app. It's drawn by the CPU, no GPU, so it suits editors and browsing more than games.
 
 **Does it work on 32-bit phones?**
-Yes, `Cortex-armeabi-v7a-signed.apk` is Ubuntu's armhf. Every change builds it and installs and sets it up on an emulator, but the emulator can't run 32-bit Ubuntu programs, so the in-terminal tests only run for 64-bit. Reports from 32-bit phones help.
+Yes, `Ubuntu-LTS-armeabi-v7a-signed.apk` is Ubuntu's armhf. Every change builds it and installs and sets it up on an emulator, but the emulator can't run 32-bit Ubuntu programs, so the in-terminal tests only run for 64-bit. Reports from 32-bit phones help.
 
 **Why does Go need special code?**
 Go programs don't use the C library, they make their system calls themselves, so a preloaded library never sees them. Before a Go 1.19+ program starts for the first time, Cortex adds a small piece of code to it that does the same path mapping.
@@ -218,7 +218,7 @@ That is Ubuntu 26.04's own rule (PEP 668). Use `python3 -m venv`, `pipx` or `sud
 At `/sdcard`, after you allow storage access.
 
 **How do I report a problem?**
-*Settings > Send a bug report* writes a text file with the versions and logs. Attach it to an [issue](https://github.com/ssfuisu/cortex/issues) or send it on [Telegram](https://t.me/ratzgn).
+*Settings > Send a bug report* writes a text file with the versions and logs. Attach it to an [issue](https://github.com/Syuhadak27/ubuntu-LTS/issues) or send it on [Telegram](https://t.me/ratzgn).
 ---
 
 <p align="center">

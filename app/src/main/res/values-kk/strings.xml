@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex параметрлері</string>
+    <string name="settings_title">Ubuntu LTS параметрлері</string>
     <string name="yes">Иә</string>
     <string name="no">Жоқ</string>
     <string name="ok">Жарайды</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">Алдыңғы сәйкестік</string>
     <string name="search_next">Келесі сәйкестік</string>
     <string name="search_close">Іздеуді жабу</string>
-    <string name="bootstrap_progress">Cortex Glibc ортасы бапталуда…\nНегізгі жүйе шығарылуда…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc ортасы бапталуда…\nНегізгі жүйе шығарылуда…</string>
     <string name="bootstrap_failed">Ортаны іске қосу мүмкін болмады. Қолданбаны қайта іске қосыңыз.</string>
     <string name="storage_permission_title">Барлық файлдарды басқару рұқсаты</string>
-    <string name="storage_permission_message">Cortex Terminal құрылғы жадын (/sdcard) басқару және пәрмен жолы әзірлеу құралдарын толық құқықтармен іске қосу үшін «Барлық файлдарға қолжетімділік» рұқсатын қажет етеді.</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal құрылғы жадын (/sdcard) басқару және пәрмен жолы әзірлеу құралдарын толық құқықтармен іске қосу үшін «Барлық файлдарға қолжетімділік» рұқсатын қажет етеді.</string>
     <string name="storage_permission_grant">Рұқсат беру</string>
     <string name="storage_permission_open_failed">Рұқсат параметрлерін ашу мүмкін болмады</string>
     <string name="check_for_updates">Жаңартуларды тексеру</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">Сервер %1$d кодымен жауап берді</string>
     <string name="update_no_asset">Шығарылымда үйлесімді APK файлы табылмады</string>
     <string name="update_connect_failed">GitHub-қа қосыла алмады</string>
-    <string name="update_allow_unknown_sources">Cortex-ке белгісіз қолданбаларды орнатуға рұқсат беріңіз</string>
+    <string name="update_allow_unknown_sources">Ubuntu LTS-ке белгісіз қолданбаларды орнатуға рұқсат беріңіз</string>
     <string name="update_available_title">Жаңарту қолжетімді</string>
-    <string name="update_available_message">Cortex-тің жаңа нұсқасы қолжетімді.\n\nАғымдағы нұсқа: %1$s\nСоңғы нұсқа: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS-тің жаңа нұсқасы қолжетімді.\n\nАғымдағы нұсқа: %1$s\nСоңғы нұсқа: %2$s\n\n</string>
     <string name="update_whats_new">Не жаңа:\n</string>
     <string name="update_button_update">Жаңарту</string>
-    <string name="update_up_to_date_message">Сіз Cortex-тің соңғы нұсқасын пайдаланып жатырсыз.\n\nАғымдағы нұсқа: %1$s\nСоңғы нұсқа: %2$s</string>
+    <string name="update_up_to_date_message">Сіз Ubuntu LTS-тің соңғы нұсқасын пайдаланып жатырсыз.\n\nАғымдағы нұсқа: %1$s\nСоңғы нұсқа: %2$s</string>
     <string name="update_settings_open_failed">Параметрлерді ашу мүмкін болмады: %1$s</string>
     <string name="update_temp_file_failed">Уақытша жаңарту файлын жасау мүмкін болмады</string>
     <string name="update_preparing">Жаңарту дайындалуда…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">Жаңартуды тексеру сәтсіз аяқталды</string>
     <string name="update_verification_failed_message">Жүктелген жаңартуды тексеру мүмкін болмады немесе оның цифрлық қолтаңбасы бұл қолданбаға сәйкес келмейді.</string>
     <string name="update_install_permission_title">Орнату рұқсаты қажет</string>
-    <string name="update_install_permission_message">Cortex-ке жүктелген APK жаңартуларын орнату үшін рұқсат қажет. Жүйе параметрлерінде Cortex үшін «Осы көзден рұқсат ету» опциясын қосыңыз.</string>
+    <string name="update_install_permission_message">Ubuntu LTS-ке жүктелген APK жаңартуларын орнату үшін рұқсат қажет. Жүйе параметрлерінде Ubuntu LTS үшін «Осы көзден рұқсат ету» опциясын қосыңыз.</string>
     <string name="update_installer_failed">Орнатқышты іске қосу мүмкін болмады: %1$s</string>
-    <string name="notif_channel_description">Cortex-тің белсенді терминал сеанстары</string>
+    <string name="notif_channel_description">Ubuntu LTS-тің белсенді терминал сеанстары</string>
     <string name="notif_sessions">Сеанстар: %1$d</string>
     <string name="notif_sessions_wake_lock">Сеанстар: %1$d (wake lock ұсталып тұр)</string>
     <string name="notif_action_exit">Шығу</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. Әдепкі пернелер көрсетілді.</string>
     <string name="pref_cat_remote">Қашықтан кіру</string>
     <string name="pref_ssh_title">SSH серверін іске қосу</string>
-    <string name="pref_ssh_summary">Cortex-ті компьютерден пайдалану үшін жаңа сеанста 8022 портында OpenSSH іске қосады (бірінші рет орнатады; cortex-sshd stop тоқтатады)</string>
+    <string name="pref_ssh_summary">Ubuntu LTS-ті компьютерден пайдалану үшін жаңа сеанста 8022 портында OpenSSH іске қосады (бірінші рет орнатады; cortex-sshd stop тоқтатады)</string>
     <string name="servers_channel_name">Жергілікті веб-серверлер</string>
-    <string name="servers_channel_description">Cortex бағдарламалары іске қосқан веб-серверлер, браузерде ашу үшін</string>
+    <string name="servers_channel_description">Ubuntu LTS бағдарламалары іске қосқан веб-серверлер, браузерде ашу үшін</string>
     <string name="server_notification_title">%1$s %2$d портында веб-беттер ұсынады</string>
     <string name="server_notification_title_unknown">%1$d портында веб-сервер жұмыс істеп тұр</string>
     <string name="server_notification_text">%1$s ашу үшін түртіңіз</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">Тоқтату</string>
     <string name="pref_cat_updates">Жаңартулар</string>
     <string name="pref_update_prompt_title">Іске қосқанда хабарлау</string>
-    <string name="pref_update_prompt_summary">Жаңа нұсқа шыққанда, Cortex ашылған сайын ұсынылады</string>
+    <string name="pref_update_prompt_summary">Жаңа нұсқа шыққанда, Ubuntu LTS ашылған сайын ұсынылады</string>
     <string name="pref_update_check_summary">Орнатылған нұсқа: %1$s</string>
 </resources>

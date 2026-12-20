@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Cortex सेटिंग</string>
+    <string name="settings_title">Ubuntu LTS सेटिंग</string>
     <string name="yes">हाँ</string>
     <string name="no">नहीं</string>
     <string name="ok">ठीक है</string>
@@ -28,10 +28,10 @@
     <string name="search_previous">पिछला मिलान</string>
     <string name="search_next">अगला मिलान</string>
     <string name="search_close">खोज बंद करें</string>
-    <string name="bootstrap_progress">Cortex Glibc एनवायरनमेंट सेट अप हो रहा है…\nबेस सिस्टम निकाला जा रहा है…</string>
+    <string name="bootstrap_progress">Ubuntu LTS Glibc एनवायरनमेंट सेट अप हो रहा है…\nबेस सिस्टम निकाला जा रहा है…</string>
     <string name="bootstrap_failed">एनवायरनमेंट शुरू नहीं हो सका। कृपया ऐप फिर से शुरू करें।</string>
     <string name="storage_permission_title">सभी फ़ाइलें प्रबंधित करने की अनुमति</string>
-    <string name="storage_permission_message">Cortex Terminal को डिवाइस स्टोरेज (/sdcard) प्रबंधित करने और CLI डेवलपमेंट टूल पूरे अधिकारों के साथ चलाने के लिए “सभी फ़ाइलों का एक्सेस” अनुमति चाहिए।</string>
+    <string name="storage_permission_message">Ubuntu LTS Terminal को डिवाइस स्टोरेज (/sdcard) प्रबंधित करने और CLI डेवलपमेंट टूल पूरे अधिकारों के साथ चलाने के लिए “सभी फ़ाइलों का एक्सेस” अनुमति चाहिए।</string>
     <string name="storage_permission_grant">अनुमति दें</string>
     <string name="storage_permission_open_failed">अनुमति सेटिंग नहीं खुल सकी</string>
     <string name="check_for_updates">अपडेट जाँचें</string>
@@ -40,12 +40,12 @@
     <string name="update_server_code">सर्वर ने कोड %1$d के साथ जवाब दिया</string>
     <string name="update_no_asset">रिलीज़ में कोई संगत APK फ़ाइल नहीं मिली</string>
     <string name="update_connect_failed">GitHub से कनेक्ट नहीं हो सका</string>
-    <string name="update_allow_unknown_sources">कृपया Cortex को अज्ञात ऐप इंस्टॉल करने की अनुमति दें</string>
+    <string name="update_allow_unknown_sources">कृपया Ubuntu LTS को अज्ञात ऐप इंस्टॉल करने की अनुमति दें</string>
     <string name="update_available_title">अपडेट उपलब्ध है</string>
-    <string name="update_available_message">Cortex का नया संस्करण उपलब्ध है।\n\nमौजूदा संस्करण: %1$s\nनवीनतम संस्करण: %2$s\n\n</string>
+    <string name="update_available_message">Ubuntu LTS का नया संस्करण उपलब्ध है।\n\nमौजूदा संस्करण: %1$s\nनवीनतम संस्करण: %2$s\n\n</string>
     <string name="update_whats_new">नया क्या है:\n</string>
     <string name="update_button_update">अपडेट करें</string>
-    <string name="update_up_to_date_message">आप Cortex का नवीनतम संस्करण इस्तेमाल कर रहे हैं।\n\nमौजूदा संस्करण: %1$s\nनवीनतम संस्करण: %2$s</string>
+    <string name="update_up_to_date_message">आप Ubuntu LTS का नवीनतम संस्करण इस्तेमाल कर रहे हैं।\n\nमौजूदा संस्करण: %1$s\nनवीनतम संस्करण: %2$s</string>
     <string name="update_settings_open_failed">सेटिंग नहीं खुल सकी: %1$s</string>
     <string name="update_temp_file_failed">अस्थायी अपडेट फ़ाइल नहीं बन सकी</string>
     <string name="update_preparing">अपडेट तैयार हो रहा है…</string>
@@ -59,9 +59,9 @@
     <string name="update_verification_failed_title">अपडेट सत्यापन विफल</string>
     <string name="update_verification_failed_message">डाउनलोड किया गया अपडेट सत्यापित नहीं हो सका या उसका डिजिटल हस्ताक्षर इस ऐप से मेल नहीं खाता।</string>
     <string name="update_install_permission_title">इंस्टॉल अनुमति आवश्यक है</string>
-    <string name="update_install_permission_message">डाउनलोड किए गए APK अपडेट इंस्टॉल करने के लिए Cortex को अनुमति चाहिए। कृपया सिस्टम सेटिंग में Cortex के लिए “इस स्रोत से अनुमति दें” चालू करें।</string>
+    <string name="update_install_permission_message">डाउनलोड किए गए APK अपडेट इंस्टॉल करने के लिए Ubuntu LTS को अनुमति चाहिए। कृपया सिस्टम सेटिंग में Ubuntu LTS के लिए “इस स्रोत से अनुमति दें” चालू करें।</string>
     <string name="update_installer_failed">इंस्टॉलर शुरू नहीं हो सका: %1$s</string>
-    <string name="notif_channel_description">Cortex के सक्रिय टर्मिनल सेशन</string>
+    <string name="notif_channel_description">Ubuntu LTS के सक्रिय टर्मिनल सेशन</string>
     <string name="notif_sessions">सेशन: %1$d</string>
     <string name="notif_sessions_wake_lock">सेशन: %1$d (वेक लॉक थमा हुआ है)</string>
     <string name="notif_action_exit">बाहर निकलें</string>
@@ -95,9 +95,9 @@
     <string name="extra_keys_error">~/.cortex/keys: %1$s. डिफ़ॉल्ट कुंजियाँ दिखाई जा रही हैं।</string>
     <string name="pref_cat_remote">रिमोट ऐक्सेस</string>
     <string name="pref_ssh_title">SSH सर्वर शुरू करें</string>
-    <string name="pref_ssh_summary">कंप्यूटर से Cortex इस्तेमाल करने के लिए नए सेशन में पोर्ट 8022 पर OpenSSH शुरू करता है (पहली बार इंस्टॉल करता है; cortex-sshd stop इसे रोकता है)</string>
+    <string name="pref_ssh_summary">कंप्यूटर से Ubuntu LTS इस्तेमाल करने के लिए नए सेशन में पोर्ट 8022 पर OpenSSH शुरू करता है (पहली बार इंस्टॉल करता है; cortex-sshd stop इसे रोकता है)</string>
     <string name="servers_channel_name">लोकल वेब सर्वर</string>
-    <string name="servers_channel_description">Cortex के प्रोग्राम द्वारा शुरू किए गए वेब सर्वर, ब्राउज़र में खोलने के लिए</string>
+    <string name="servers_channel_description">Ubuntu LTS के प्रोग्राम द्वारा शुरू किए गए वेब सर्वर, ब्राउज़र में खोलने के लिए</string>
     <string name="server_notification_title">%1$s पोर्ट %2$d पर वेब पेज दे रहा है</string>
     <string name="server_notification_title_unknown">पोर्ट %1$d पर एक वेब सर्वर चल रहा है</string>
     <string name="server_notification_text">%1$s खोलने के लिए टैप करें</string>
@@ -133,6 +133,6 @@
     <string name="desktop_stop">रोकें</string>
     <string name="pref_cat_updates">अपडेट</string>
     <string name="pref_update_prompt_title">शुरू होने पर सूचित करें</string>
-    <string name="pref_update_prompt_summary">नया संस्करण आने पर Cortex खुलने पर हर बार उसकी पेशकश की जाएगी</string>
+    <string name="pref_update_prompt_summary">नया संस्करण आने पर Ubuntu LTS खुलने पर हर बार उसकी पेशकश की जाएगी</string>
     <string name="pref_update_check_summary">इंस्टॉल किया गया संस्करण: %1$s</string>
 </resources>
