@@ -34,6 +34,7 @@ jobs:
     # id-token and attestations: the build provenance of a release's APKs (see "Attest the APKs")
     permissions:
       contents: write
+      actions: write
       id-token: write
       attestations: write
 
@@ -253,7 +254,9 @@ jobs:
                 export SHELL=/bin/bash
                 curl -fsSL https://opencode.ai/v2/install | bash -s -- --no-modify-path
                 # /root is 0700, so the terminal user cannot follow a symlink into it.
+                # Move it (one copy: the binary is ~265 MB) instead of leaving it in /root.
                 install -m 0755 /root/.opencode/bin/opencode /usr/local/bin/opencode
+                rm -rf /root/.opencode
               else
                 printf "#!/bin/sh\necho \"OpenCode requires a 64-bit ARM device.\" >&2\nexit 1\n" > /usr/local/bin/opencode
                 chmod 0755 /usr/local/bin/opencode
@@ -284,6 +287,12 @@ jobs:
             # 58 MB of the archive (lz4, which the APK's deflate cannot shrink). /usr/local/bin/apt runs
             # "apt-get update" before the first command that needs them (apt-autoupdate.sh).
             docker exec "$cid" sh -c 'find /var/lib/apt/lists -mindepth 1 -maxdepth 1 ! -name partial -exec rm -rf {} +'
+            # Documentation, logs and caches are not used by the terminal but are a large
+            # part of the archive.
+            docker exec "$cid" sh -c '
+              rm -rf /usr/share/doc/* /usr/share/man/* /usr/share/info/* /var/log/* /root/.cache /root/.npm 2>/dev/null || true
+              find /usr/lib/python3* -name __pycache__ -type d -prune -exec rm -rf {} + 2>/dev/null || true
+            '
           }
 
           echo "Preparing 64-bit Ubuntu 26.04 LTS minimal bootstrap..."
@@ -577,7 +586,7 @@ jobs:
           fi
           GRADLE_VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -n 1)
           if [ -z "$GRADLE_VER" ]; then
-            GRADLE_VER="1.0.3"
+            GRADLE_VER="1.0.4"
           fi
           VERSION="v${GRADLE_VER#v}"
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then

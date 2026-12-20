@@ -1,0 +1,1 @@
+Smaller APK (one OpenCode copy, no docs or caches in the image) and artifact cleanup after the release.
