@@ -1,0 +1,1305 @@
+== Ubuntu LTS
+version: 1.0.2 (3)
+package: com.ubuntu.lts
+system set up for: (unknown)
+current version: 12904
+
+== Android
+release: 16 (API 36)
+device: Xiaomi 24094RAD4G
+ABIs: arm64-v8a, armeabi-v7a, armeabi
+page size: 4 KB
+free space: 94467 MB
+
+== Ubuntu
+release: (unknown)
+packages: (unknown)
+mirror: https://ports.ubuntu.com/ubuntu-ports/
+hook library: missing
+missing: usr/bin/bash, usr/bin/apt, usr/bin/dpkg, var/lib/dpkg/status, libc.so.6, libtinfo.so.6
+
+== Desktop
+installed: no
+running: false
+
+== Log (newest 4000 lines)
+--------- beginning of main
+12-20 16:26:17.386 W/profman (30325): type=1400 audit(0.0:858671): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=562 scontext=u:r:profman:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:17.390 W/profman (30325): type=1400 audit(0.0:858672): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=562 scontext=u:r:profman:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:17.394 W/libc    (30325): Access denied finding property "persist.vendor.track.malloc.enable"
+12-20 16:26:17.395 W/libc    (30325): Access denied finding property "persist.vendor.fd.monitor.enable"
+12-20 16:26:26.912 I/com.ubuntu.lts(30641): Using generational CollectorTypeCMC GC.
+12-20 16:26:26.918 D/nativeloader(30641): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+--------- beginning of system
+12-20 16:26:26.923 I/ActivityThread(30641): Current dynamic renderEngine type=0
+12-20 16:26:26.957 D/MiuiDownscaleImpl(30641): set override inverted scale : 1.0
+12-20 16:26:26.969 I/RENDER_TURBO(30641): onActivityThreadCreate not in white list, pkg=com.ubuntu.lts, type=citrine
+12-20 16:26:26.971 D/AppScoutStateMachine(30641): 30641-ScoutStateMachinecreated
+12-20 16:26:26.991 D/ActivityThread(30641): setEmbeddedParam packageName=com.ubuntu.lts processName=com.ubuntu.lts isEmbedded=false isIsolated=false
+12-20 16:26:26.994 D/ApplicationLoaders(30641): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-20 16:26:26.994 D/ApplicationLoaders(30641): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-20 16:26:27.004 I/com.ubuntu.lts(30641): Duplicate interns in the .data.img.rel.ro section of /data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/oat/arm64/base.odex mapped to immutable spaces.
+12-20 16:26:27.006 D/nativeloader(30641): Configuring clns-10 for other apk /data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/lib/arm64:/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.ubuntu.lts
+12-20 16:26:27.011 D/CompatChangeReporter(30641): Compat change id reported: 202956589; UID 10360; state: ENABLED
+12-20 16:26:27.016 I/com.ubuntu.lts(30641): AssetManager2(0xb400006e43219fb8) locale list changing from [] to [in-ID]
+12-20 16:26:27.019 E/MiuiPreloadClassImpl(30641): invoke error.
+12-20 16:26:27.019 D/MiuiMonitorThread(30641): Shared singleton Thread for stability monitor start
+12-20 16:26:27.022 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.022 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:27.022 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:27.023 V/GraphicsEnvironment(30641): Currently set values for:
+12-20 16:26:27.023 V/GraphicsEnvironment(30641):   angle_gl_driver_selection_pkgs=[]
+12-20 16:26:27.023 V/GraphicsEnvironment(30641):   angle_gl_driver_selection_values=[]
+12-20 16:26:27.023 V/GraphicsEnvironment(30641): com.ubuntu.lts is not listed in per-application setting
+12-20 16:26:27.023 V/GraphicsEnvironment(30641): ANGLE allowlist from config: com.dreamgames.royalmatch com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-20 16:26:27.023 V/GraphicsEnvironment(30641): com.ubuntu.lts is not listed in ANGLE allowlist or settings, returning default
+12-20 16:26:27.043 V/GraphicsEnvironment(30641): Neither updatable production driver nor prerelease driver is supported.
+12-20 16:26:27.050 I/ActivityThread(30641): TrafficStats init done
+12-20 16:26:27.068 D/ResMonitorStub(30641): The current process type is: third_party_app, process name is: com.ubuntu.lts
+12-20 16:26:27.074 D/CompatChangeReporter(30641): Compat change id reported: 279646685; UID 10360; state: ENABLED
+12-20 16:26:27.092 E/ashmem  (30641): Pinning is deprecated since Android Q. Please use trim or other methods.
+12-20 16:26:27.095 I/ForceDarkHelperStubImpl(30641): initialize for com.ubuntu.lts , ForceDarkOrigin
+12-20 16:26:27.097 D/nativeloader(30641): Load libforcedarkimpl.so using system ns (caller=/system_ext/framework/miui-framework.jar): ok
+12-20 16:26:27.098 D/HWUI    (30641): JNI_OnLoad success
+12-20 16:26:27.098 I/MiuiForceDarkConfig(30641): setConfig density:2.662500, mainRule:0, secondaryRule:0, tertiaryRule:0
+12-20 16:26:27.104 I/ActivityThread(30641): Miui Feature Init done
+12-20 16:26:27.139 W/libc    (30641): Access denied finding property "ro.vendor.perf.scroll_opt"
+12-20 16:26:27.149 D/nativeloader(30641): Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+12-20 16:26:27.150 I/PowerHalWrapper(30641): PowerHalWrapper.getInstance 
+12-20 16:26:27.150 I/PowerHalWrapper(30641): PowerHalWrapper.getInstance 
+12-20 16:26:27.151 I/M-ProMotion(30641): M-ProMotion is disabled
+12-20 16:26:27.153 D/FramePredict(30641): FramePredict init: false
+12-20 16:26:27.155 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.155 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:27.155 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:27.155 D/com.ubuntu.lts(30641): blurUtils, initBackgroundBlurMinInterval processName(com.ubuntu.lts), inWhiteLists(0)
+12-20 16:26:27.156 I/ActivityThread(30641): HardwareRenderer preload  done
+12-20 16:26:27.161 I/DisplayManager(30641): Choreographer implicitly registered for the refresh rate.
+12-20 16:26:27.162 W/RenderThread(30641): type=1400 audit(0.0:858694): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=546 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:27.162 I/com.ubuntu.lts(30641): AssetManager2(0xb400006e432109b8) locale list changing from [] to [in-ID]
+12-20 16:26:27.164 W/libc    (30641): Access denied finding property "vendor.migl.debug"
+12-20 16:26:27.165 I/libMiGL (30641): EnableDR: 0
+12-20 16:26:27.165 D/libMiGL (30641): mDFIInterval: -1
+12-20 16:26:27.168 W/libc    (30641): Access denied finding property "ro.debuggable"
+12-20 16:26:27.170 D/AppCompatDelegate(30641): Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 16:26:27.171 I/com.ubuntu.lts(30641): AssetManager2(0xb400006e4320b558) locale list changing from [] to [in-ID]
+12-20 16:26:27.171 W/HidlServiceManagement(30641): hwservicemanager is not supported on the device.
+12-20 16:26:27.172 I/HidlServiceManagement(30641): Trying to get transport of android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default without hwservicemanager
+12-20 16:26:27.189 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.189 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:27.189 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:27.189 D/SKIA    (30641): [Skia] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.189 D/SKIA    (30641): [Skia] EnhanceVkPipelineCache is false
+12-20 16:26:27.189 D/HWUI    (30641): MiShaderPrecompile handle com.ubuntu.lts, isSksl: 0, isAppInPreCacheList: 0, isGpuVersionChanged: 0, isSkslChanged: 0
+12-20 16:26:27.201 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.206 W/libc    (30641): Access denied finding property "ro.vendor.mi_sf.new_dynamic_refresh_rate"
+12-20 16:26:27.206 D/SplineOverScroller(30641): dynamic params is false
+12-20 16:26:27.202 W/com.ubuntu.lts(30641): type=1400 audit(0.0:858695): avc:  denied  { read } for  name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=565 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:27.211 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.217 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.229 D/CompatChangeReporter(30641): Compat change id reported: 63938206; UID 10360; state: ENABLED
+12-20 16:26:27.238 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.334 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:27.334 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.334 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:27.334 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.334 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:27.334 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.336 D/CompatChangeReporter(30641): Compat change id reported: 352594277; UID 10360; state: ENABLED
+12-20 16:26:27.342 D/CompatChangeReporter(30641): Compat change id reported: 303326708; UID 10360; state: ENABLED
+12-20 16:26:27.348 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 31, height = 23, encodedFormat = 4
+12-20 16:26:27.349 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.350 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 31, height = 23, encodedFormat = 4
+12-20 16:26:27.350 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.351 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 64, height = 64, encodedFormat = 4
+12-20 16:26:27.355 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:27.382 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.390 D/DesktopModeFlags(30641): Toggle override initialized to: OVERRIDE_UNSET
+12-20 16:26:27.391 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:27.400 I/NativeTurboSchedManager(30641): Load libmiui_runtime
+12-20 16:26:27.401 E/TurboSchedMonitor(30641): failed to find setSchedAffinity method com.ubuntu.lts
+12-20 16:26:27.403 D/WmSystemUiDebug(30641): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:org.cortex.terminal.MainActivity.t:101 org.cortex.terminal.MainActivity.onCreate:26 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem:136 android.app.servertransaction.TransactionExecutor.executeTransactionItems:106 
+12-20 16:26:27.416 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:27.421 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.425 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:27.434 I/SurfaceFactory(30641): [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@34634c4
+12-20 16:26:27.440 D/CompatChangeReporter(30641): Compat change id reported: 349153669; UID 10360; state: ENABLED
+12-20 16:26:27.442 D/FramePredict(30641): init success
+12-20 16:26:27.445 D/com.ubuntu.lts(30641): MiuiProcessManagerServiceStub setSchedFifo
+12-20 16:26:27.445 I/MiuiProcessManagerImpl(30641): setSchedFifo pid:30641, mode:3
+12-20 16:26:27.445 E/FramePredict(30641): registerContentObserver fail
+12-20 16:26:27.446 W/libc    (30641): Access denied finding property "ro.vendor.display.iris_x7.support"
+12-20 16:26:27.446 I/pwIrisCR(30641): isCnVersion = 0, isSupportIris = 0
+12-20 16:26:27.438 W/RenderThread(30641): type=1400 audit(0.0:858697): avc:  denied  { read } for  name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=565 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:27.447 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:27.449 D/FirstFrameSpeedUp(30641): bls: [com.xcj.hm.kangfuyixue]
+12-20 16:26:27.449 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity use first frame acceleration
+12-20 16:26:27.458 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.458 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.459 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:27.461 W/WindowOnBackDispatcher(30641): OnBackInvokedCallback is not enabled for the application.
+12-20 16:26:27.461 W/WindowOnBackDispatcher(30641): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-20 16:26:27.462 D/Activity(30641): Activity = ActivityInfo{7f407c1 org.cortex.terminal.MainActivity}, Resume onConfigurationChanged = {0.9 510mcc11mnc [id_ID] ldltr sw406dp w406dp h844dp 426dpi nrml long widecg port uimode=12 finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 110 - 1080, 2357) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-20 16:26:27.464 D/CompatChangeReporter(30641): Compat change id reported: 312399441; UID 10360; state: ENABLED
+12-20 16:26:27.465 D/WmSystemUiDebug(30641): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:org.cortex.terminal.MainActivity.t:101 org.cortex.terminal.MainActivity.onResume:4 android.app.Instrumentation.callActivityOnResume:1733 android.app.Activity.performResume:9616 android.app.ActivityThread.performResumeActivity:6122 android.app.ActivityThread.handleResumeActivity:6170 android.app.servertransaction.ResumeActivityItem.execute:73 android.app.servertransaction.ActivityTransactionItem.execute:63 android.app.servertransaction.TransactionExecutor.executeLifecycleItem:172 android.app.servertransaction.TransactionExecutor.executeTransactionItems:104 
+12-20 16:26:27.467 D/nativeloader(30641): Load /data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/lib/arm64/libcortex-pty.so using class loader ns clns-10 (caller=/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk): ok
+12-20 16:26:27.475 I/PowerHalWrapper(30641): PowerHalWrapper.getInstance 
+12-20 16:26:27.476 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:27.476 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity use first frame acceleration
+12-20 16:26:27.482 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.482 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.482 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:27.484 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:27.484 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:27.484 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.484 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.484 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.484 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.485 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.501 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.502 E/com.ubuntu.lts(30641): [perfctl] 30641 30641 FPSGO ver:7
+12-20 16:26:27.502 E/com.ubuntu.lts(30641): [perfctl] 1 1 1 0
+12-20 16:26:27.502 D/BufferQueueConsumer(30641): [](id:77b100000000,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:27.504 D/BLASTBufferQueue(30641): [VRI[MainActivity]#0](f:0,a:0) constructor()
+12-20 16:26:27.504 D/BLASTBufferQueue(30641): [VRI[MainActivity]#0](f:0,a:0) update width=1090 height=492 format=-2 mTransformHint=0
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:27.505 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:27.507 D/VRI[MainActivity](30641): vri.Setup new sync=wmsSync-VRI[MainActivity]#0
+12-20 16:26:27.513 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:27.513 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:27.513 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:27.513 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:27.515 I/GrallocExtra(30641): gralloc_extra_query:is_SW3D 0
+12-20 16:26:27.540 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:27.605 I/GrallocExtra(30641): gralloc_extra_query:is_SW3D 0
+12-20 16:26:27.605 W/libc    (30641): Access denied finding property "ro.vendor.display.iris_x7.support"
+12-20 16:26:27.598 W/RenderThread(30641): type=1400 audit(0.0:858698): avc:  denied  { read } for  name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=565 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:27.605 D/BLASTBufferQueue(30641): [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=1090x492 mFrameNumber=1 applyTransaction=true mTimestamp=319322958865878(auto) mPendingTransactions.size=0 graphicBufferId=131602092916736 transform=0
+12-20 16:26:27.608 D/VRI[MainActivity](30641): vri.reportDrawFinished 0 0 Rect(27, 1020 - 1053, 1448)
+12-20 16:26:27.609 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:27.609 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:27.610 D/AutofillManager(30641): view not autofillable - not passing ime action check
+12-20 16:26:27.610 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.611 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.611 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.611 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.611 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.611 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.662 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.662 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.662 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.662 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:27.665 D/BufferQueueConsumer(30641): [](id:77b100000001,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:27.665 D/BLASTBufferQueue(30641): [VRI[MainActivity]#1](f:0,a:0) constructor()
+12-20 16:26:27.665 D/BLASTBufferQueue(30641): [VRI[MainActivity]#1](f:0,a:0) update width=1080 height=2400 format=-1 mTransformHint=0
+12-20 16:26:27.673 D/VRI[MainActivity](30641): vri.Setup new sync=wmsSync-VRI[MainActivity]#2
+12-20 16:26:27.694 D/BLASTBufferQueue(30641): [VRI[MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=319323047382571(auto) mPendingTransactions.size=0 graphicBufferId=131602092916741 transform=0
+12-20 16:26:27.697 D/VRI[MainActivity](30641): vri.reportDrawFinished 0 0 Rect(0, 0 - 1080, 2400)
+12-20 16:26:27.697 I/Choreographer(30641): first vsync insert message into MessageQueue Head
+12-20 16:26:27.698 I/BootstrapManager(30641): Extracted the base system in 232 ms (status -1)
+12-20 16:26:27.698 W/BootstrapManager(30641): Native extraction failed, reading the archive the other way
+12-20 16:26:27.711 D/CompatChangeReporter(30641): Compat change id reported: 270674727; UID 10360; state: ENABLED
+12-20 16:26:27.727 I/CortexApi(30641): Listening on 127.0.0.1:40695
+12-20 16:26:27.733 W/EpFrameworkFactory(30641): activated: false jar exist: false
+12-20 16:26:27.736 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.736 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:27.736 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:27.737 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:27.737 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:27.737 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:27.771 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:27.856 I/BootstrapManager(30641): Extracted the base system in 157 ms (status -1)
+12-20 16:26:27.856 W/BootstrapManager(30641): Native extraction failed, using the system tar
+12-20 16:26:28.429 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:28.467 E/BootstrapManager(30641): The base system is incomplete after extraction, missing: usr/bin/bash, usr/bin/apt, usr/bin/dpkg, var/lib/dpkg/status, libc.so.6, libtinfo.so.6
+12-20 16:26:28.496 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@25c0d58
+12-20 16:26:28.497 D/DecorViewImmersiveImpl(30641): onDetachedFromWindow
+12-20 16:26:28.500 W/com.ubuntu.lts(30641): Binder 0xb400006ed3236680 destroyed after setInheritRt before being parceled.
+12-20 16:26:28.501 D/BLASTBufferQueue(30641): [VRI[MainActivity]#0](f:0,a:3) destructor()
+12-20 16:26:28.501 D/BufferQueueConsumer(30641): [VRI[MainActivity]#0(BLAST Consumer)0](id:77b100000000,api:0,p:-1,c:30641) disconnect: caller 30641
+12-20 16:26:28.515 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:28.516 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:28.545 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.546 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.546 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.546 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.547 I/HandWritingStubImpl(30641): refreshLastKeyboardType: 1
+12-20 16:26:28.548 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:28.552 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:28.552 I/ImeTracker(30641): com.ubuntu.lts:881cedd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:28.563 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:28.595 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.595 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.595 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.595 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:28.722 W/Cortex-LocalSer(30641): type=1400 audit(0.0:858701): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532019 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:28.722 W/Cortex-LocalSer(30641): type=1400 audit(0.0:858702): avc:  denied  { read } for  name="tcp6" dev="proc" ino=4026532082 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:31.235 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319326584, downTime=319326584, phoneEventTime=1797758791230 } moveCount:0
+12-20 16:26:31.238 W/MirrorManager(30641): this model don't Support
+12-20 16:26:31.238 D/VRI[MainActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:31.351 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319326703, downTime=319326584, phoneEventTime=1797758791349 } moveCount:0
+12-20 16:26:31.353 I/ImeTracker(30641): com.ubuntu.lts:739ccb87: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true
+12-20 16:26:31.353 I/HandWritingStubImpl(30641): refreshLastKeyboardType: 1
+12-20 16:26:31.354 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:31.354 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:31.359 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:31.360 D/InsetsController(30641): Setting requestedVisibleTypes to -1 (was -9)
+12-20 16:26:31.363 D/MiuiMultiWindowUtils(30641): freeform resolution args raw data:{  "wide_default":{    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.168,"left_margin":0.484},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.1222,"left_margin":0.59745},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6992,"original_scale":0.604,"top_margin":0.2596,"left_margin":0.2624},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6992,"original_scale":0.604,"top_margin":0.213,"left_margin":0.3758}    },    "mini_freeform_args":{        "vertical_portrait":{"original_ratio":0.147},        "horizontal_portrait":{"original_ratio":0.147},        "vertical_landscape":{"original_ratio":0.165},        "horizontal_landscape":{"original_ratio":0.165}    }  },  "narrow_default": {    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.74,"top_margin":0.0753,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.5756,"top_margin":-1,"left_margin":0.0753},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.587,"top_margin":0.0753,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.587,"top_margin":-1,"left_margin":0.0753}    },    "mini_freeform_args":{        "vertical_portrait":{"original_ratio":0.26},        "horizontal_portrait":{"original_ratio":0.26},        "vertical_landscape":{"original_ratio":0.293},        "horizontal_landscape":{"original_ratio":0.293}    }  },  "regular_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":1,"original_scale":0.7,"top_margin":0.109,"left_margin":-1},      "horizontal_portrait":{"aspect_ratio":0.6667, "original_ratio":1,"original_scale":0.6102,"top_margin":-1,"left_margin":0.026},      "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5899,"top_margin":0.109,"left_margin":-1},      "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5899,"top_margin":-1,"left_margin":0.026}    },    "mini_freeform_args":{      "vertical_portrait":{"original_ratio":0.25},      "horizontal_portrait":{"original_ratio":0.25},      "vertical_landscape":{"original_ratio":0.25},      "horizontal_landscape":{"original_ratio":0.25}    }  },  "pad_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.375,"original_scale":0.835,"top_margin":0.049,"left_margin":0.2775},      "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.375,"original_scale":0.835,"top_margin":-1,"left_margin":0.6525},      "vertical_landscape":{"aspect_ratio":-1, "original_ratio":1,"original_scale":0.468,"top_margin":0.049,"left_margin":-1},      "horizontal_landscape":{"aspect_ratio":-1, "original_ratio":1,"original_scale":0.468,"top_margin":-1,"left_margin":0.4976}    },    "mini_freeform_args":{      "vertical_portrait":{"original_ratio":0.144},      "horizontal_portrait":{"original_ratio":0.144},      "vertical_landscape":{"original_ratio":0.2},      "horizontal_landscape":{"original_ratio":0.2}    }  }}
+12-20 16:26:31.363 D/MiuiMultiWindowUtils(30641): initFreeFormResolutionArgs failed, device is citrine
+12-20 16:26:31.364 I/ImeTracker(30641): com.ubuntu.lts:72ea54f2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true
+12-20 16:26:31.365 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:31.365 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:31.365 I/ImeTracker(30641): com.ubuntu.lts:72ea54f2: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:31.367 I/ImeTracker(30641): com.ubuntu.lts:e4dd5b06: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-20 16:26:31.367 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:31.367 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:31.367 I/ImeTracker(30641): com.ubuntu.lts:e4dd5b06: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:31.368 I/ImeTracker(30641): com.ubuntu.lts:7efb5a44: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-20 16:26:31.368 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:31.368 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:31.368 I/ImeTracker(30641): com.ubuntu.lts:7efb5a44: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:31.419 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.419 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.419 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.419 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.448 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.448 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.448 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.448 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.onControlsChanged:1147 android.view.ViewRootImpl.onActiveControlsChanged:3360 android.view.ViewRootImpl.handleInsetsControlChanged:3314 android.view.ViewRootImpl$W.insetsControlChanged:13894 
+12-20 16:26:31.449 D/InsetsController(30641): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@b8aa4f9
+12-20 16:26:31.449 D/ViewRootImplStubImpl(30641): requestedTypes: 8
+12-20 16:26:31.450 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:31.463 D/ViewRootImplStubImpl(30641): onAnimationStart
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.463 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = true, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.463 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:31.468 W/InteractionJankMonitor(30641): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.ubuntu.lts
+12-20 16:26:31.481 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.0
+12-20 16:26:31.498 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.04720368
+12-20 16:26:31.514 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.1590295
+12-20 16:26:31.530 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.2902449
+12-20 16:26:31.546 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.41805807
+12-20 16:26:31.563 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.532228
+12-20 16:26:31.570 D/libEGL  (30641): Post task 1
+12-20 16:26:31.575 D/libEGL  (30641): Worker thread start 469748941760
+12-20 16:26:31.575 D/libEGL  (30641): Run task 1
+12-20 16:26:31.580 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.6292969
+12-20 16:26:31.597 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.709277
+12-20 16:26:31.613 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.77378714
+12-20 16:26:31.630 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8250381
+12-20 16:26:31.647 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.86530596
+12-20 16:26:31.663 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8966825
+12-20 16:26:31.680 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.92097557
+12-20 16:26:31.697 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9396937
+12-20 16:26:31.713 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9540609
+12-20 16:26:31.730 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.96505773
+12-20 16:26:31.746 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.97345257
+12-20 16:26:31.763 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.97984904
+12-20 16:26:31.780 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9847156
+12-20 16:26:31.797 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9884138
+12-20 16:26:31.813 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9912215
+12-20 16:26:31.830 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9933514
+12-20 16:26:31.846 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99496615
+12-20 16:26:31.862 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9961897
+12-20 16:26:31.879 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9971165
+12-20 16:26:31.896 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99781823
+12-20 16:26:31.913 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99834937
+12-20 16:26:31.929 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99875134
+12-20 16:26:31.946 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 1.0
+12-20 16:26:31.947 D/ViewRootImplStubImpl(30641): onAnimationEnd,canceled: false
+12-20 16:26:31.948 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:31.949 D/InsetsAnimationCtrlImpl(30641): notifyFinished shown: true, currentAlpha: 1,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=795}
+12-20 16:26:31.949 D/InsetsAnimationCtrlImpl(30641): Animation finished abruptly.
+12-20 16:26:31.949 D/InsetsController(30641): onAnimationFinish showOnFinish: true
+12-20 16:26:31.949 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = true, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:31.949 D/InsetsController(30641): cancelAnimation of types:8 animType:0 host:com.ubuntu.lts/org.cortex.terminal.MainActivity invokeCallback=false
+12-20 16:26:31.950 D/InsetsController(30641): notifyFinished. shown: true runner=android.view.InsetsAnimationThreadControlRunner@e898a9f
+12-20 16:26:31.950 I/ImeTracker(30641): com.ubuntu.lts:739ccb87: onShown
+12-20 16:26:32.185 D/ImeBackAnimationController(30641): onBackStarted -> not playing predictive back animation due to softinput mode adjustResize AND no animation callback registered
+12-20 16:26:32.304 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319327652000000, downTime=319327652000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758792298
+12-20 16:26:32.305 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319327658000000, downTime=319327658000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758792305
+12-20 16:26:32.305 I/ImeTracker(30641): com.ubuntu.lts:e8991904: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-20 16:26:32.307 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@f8bf2f2
+12-20 16:26:32.307 I/MIUIInput(30641): back key event finish by ImeInputStage, handled: true
+12-20 16:26:32.308 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:32.308 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity hide: ime android.view.InsetsController@4516254 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.hide:1439 android.view.inputmethod.InputMethodManager$H.handleMessage:1501 android.os.Handler.dispatchMessage:114 android.os.Looper.loopOnce:274 
+12-20 16:26:32.308 D/InsetsController(30641): Setting requestedVisibleTypes to -9 (was -1)
+12-20 16:26:32.309 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:32.309 I/ImeTracker(30641): helium314.keyboard:d60aea3e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:32.309 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:32.309 D/InsetsController(30641): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@b0631bb
+12-20 16:26:32.309 I/ImeTracker(30641): helium314.keyboard:d60aea3e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:32.309 D/ViewRootImplStubImpl(30641): requestedTypes: 8
+12-20 16:26:32.309 I/MIUIInput(30641): back key event finish by ImeInputStage, handled: true
+12-20 16:26:32.309 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:32.311 D/ViewRootImplStubImpl(30641): onAnimationStart
+12-20 16:26:32.311 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = false, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.311 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.312 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.0
+12-20 16:26:32.331 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.053280093
+12-20 16:26:32.334 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.334 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.334 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.334 I/ImeTracker(30641): system_server:13b3d8ec: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-20 16:26:32.344 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.17688736
+12-20 16:26:32.361 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.3173204
+12-20 16:26:32.378 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.44996503
+12-20 16:26:32.394 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.56515366
+12-20 16:26:32.412 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.6606225
+12-20 16:26:32.429 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.73750615
+12-20 16:26:32.444 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.7982699
+12-20 16:26:32.461 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8456831
+12-20 16:26:32.477 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.88235015
+12-20 16:26:32.494 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9105264
+12-20 16:26:32.511 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.93207866
+12-20 16:26:32.527 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9485088
+12-20 16:26:32.544 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9610041
+12-20 16:26:32.561 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.97048914
+12-20 16:26:32.577 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.97767955
+12-20 16:26:32.594 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.98312503
+12-20 16:26:32.611 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9872459
+12-20 16:26:32.627 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99036276
+12-20 16:26:32.644 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9927192
+12-20 16:26:32.660 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99450016
+12-20 16:26:32.677 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99584585
+12-20 16:26:32.694 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99686253
+12-20 16:26:32.710 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99763054
+12-20 16:26:32.727 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9982106
+12-20 16:26:32.743 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9986487
+12-20 16:26:32.760 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 1.0
+12-20 16:26:32.761 D/ViewRootImplStubImpl(30641): onAnimationEnd,canceled: false
+12-20 16:26:32.761 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:32.762 D/InsetsAnimationCtrlImpl(30641): notifyFinished shown: false, currentAlpha: 0,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=0}
+12-20 16:26:32.762 D/InsetsAnimationCtrlImpl(30641): Animation finished abruptly.
+12-20 16:26:32.762 D/InsetsController(30641): onAnimationFinish showOnFinish: false
+12-20 16:26:32.762 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = false, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:32.762 D/InsetsController(30641): cancelAnimation of types:8 animType:1 host:com.ubuntu.lts/org.cortex.terminal.MainActivity invokeCallback=false
+12-20 16:26:32.762 D/InsetsController(30641): notifyFinished. shown: false runner=android.view.InsetsAnimationThreadControlRunner@739a516
+12-20 16:26:32.948 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319328302000000, downTime=319328302000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758792948
+12-20 16:26:32.949 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319328302000000, downTime=319328302000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758792949
+12-20 16:26:32.954 I/MIUIInput(30641): back key event finish by ViewPostImeInputStage, handled: true
+12-20 16:26:32.959 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:32.964 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:32.967 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:32.973 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:32.973 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity use first frame acceleration
+12-20 16:26:32.981 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.981 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.981 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:32.981 W/MIUIInput(30641): Back key is intercepted by the app
+12-20 16:26:32.981 I/MIUIInput(30641): back key event finish by ViewPostImeInputStage, handled: true
+12-20 16:26:32.981 I/Choreographer(30641): first vsync insert message into MessageQueue Head
+12-20 16:26:32.982 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:32.982 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.982 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.989 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.990 D/BufferQueueConsumer(30641): [](id:77b100000002,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:32.990 D/BLASTBufferQueue(30641): [VRI[MainActivity]#2](f:0,a:0) constructor()
+12-20 16:26:32.990 D/BLASTBufferQueue(30641): [VRI[MainActivity]#2](f:0,a:0) update width=1090 height=558 format=-3 mTransformHint=0
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:32.991 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:32.992 D/VRI[MainActivity](30641): vri.Setup new sync=wmsSync-VRI[MainActivity]#4
+12-20 16:26:33.025 E/com.ubuntu.lts(30641): FrameInsert open fail: No such file or directory
+12-20 16:26:33.025 D/BLASTBufferQueue(30641): [VRI[MainActivity]#2](f:0,a:1) acquireNextBufferLocked size=1090x558 mFrameNumber=1 applyTransaction=true mTimestamp=319328378825263(auto) mPendingTransactions.size=0 graphicBufferId=131602092916747 transform=0
+12-20 16:26:33.026 D/VRI[MainActivity](30641): vri.reportDrawFinished 0 0 Rect(27, 987 - 1053, 1481)
+12-20 16:26:33.027 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:33.027 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:33.027 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:33.028 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.028 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.028 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.028 I/ImeTracker(30641): system_server:1ab40b8d: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:33.029 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.030 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:33.030 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:33.140 D/ProfileInstaller(30641): Installing profile for com.ubuntu.lts
+12-20 16:26:33.331 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.331 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.331 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:33.331 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.182 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319329533, downTime=319329533, phoneEventTime=1797758794180 } moveCount:0
+12-20 16:26:34.182 D/VRI[MainActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:34.266 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319329618, downTime=319329533, phoneEventTime=1797758794265 } moveCount:0
+12-20 16:26:34.372 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@a4cc19e
+12-20 16:26:34.372 D/DecorViewImmersiveImpl(30641): onDetachedFromWindow
+12-20 16:26:34.381 D/HWUI    (30641): endAllActiveAnimators on 0xb400006f63287220 (RippleDrawable) with handle 0xb400006f23290020
+12-20 16:26:34.382 W/com.ubuntu.lts(30641): Binder 0xb400006ed3245b60 destroyed after setInheritRt before being parceled.
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:34.394 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:34.401 I/PowerHalMgrImpl(30641): perfLockAcq is supported. 
+12-20 16:26:34.411 D/BLASTBufferQueue(30641): [VRI[MainActivity]#2](f:0,a:3) destructor()
+12-20 16:26:34.411 D/BufferQueueConsumer(30641): [VRI[MainActivity]#2(BLAST Consumer)2](id:77b100000002,api:0,p:-1,c:30641) disconnect: caller 0
+12-20 16:26:34.449 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.449 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.449 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.449 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.530 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.530 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.530 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.530 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.693 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.693 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.693 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:34.693 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.030 D/VRI[MainActivity](30641): visibilityChanged oldVisibility=true newVisibility=false
+12-20 16:26:35.048 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.048 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.048 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.048 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.049 W/com.ubuntu.lts(30641): Binder 0xb400006ed323cd40 destroyed after setInheritRt before being parceled.
+12-20 16:26:35.049 D/BLASTBufferQueue(30641): [VRI[MainActivity]#1](f:0,a:3) destructor()
+12-20 16:26:35.049 D/BufferQueueConsumer(30641): [VRI[MainActivity]#1(BLAST Consumer)1](id:77b100000001,api:0,p:-1,c:30641) disconnect: caller 30641
+12-20 16:26:35.060 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@c77ef2c
+12-20 16:26:35.061 D/AutofillManager(30641): view not autofillable - not passing ime action check
+12-20 16:26:35.062 D/DecorViewImmersiveImpl(30641): onDetachedFromWindow
+12-20 16:26:35.063 D/ViewRootImpl(30641): Skipping stats log for color mode
+12-20 16:26:35.067 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.067 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.067 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.067 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:35.083 I/CortexApi(30641): Listening on 127.0.0.1:45491
+12-20 16:26:37.009 D/libEGL  (30641): Post task 2
+12-20 16:26:37.009 D/libEGL  (30641): Run task 2
+12-20 16:26:37.117 D/ActivityThread(30641): invoke error.
+12-20 16:26:37.807 I/ActivityThread(30641): HardwareRenderer preload  done
+12-20 16:26:37.853 I/com.ubuntu.lts(30641): AssetManager2(0xb400006e43221038) locale list changing from [] to [in-ID]
+12-20 16:26:37.875 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:37.876 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:37.878 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:37.882 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:37.943 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:37.943 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.944 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:37.944 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.945 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-20 16:26:37.945 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.953 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 31, height = 23, encodedFormat = 4
+12-20 16:26:37.953 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.954 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 31, height = 23, encodedFormat = 4
+12-20 16:26:37.954 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.955 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 64, height = 64, encodedFormat = 4
+12-20 16:26:37.959 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:37.963 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:37.969 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:37.979 D/WmSystemUiDebug(30641): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:org.cortex.terminal.MainActivity.t:101 org.cortex.terminal.MainActivity.onCreate:26 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem:136 android.app.servertransaction.TransactionExecutor.executeTransactionItems:106 
+12-20 16:26:37.995 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:38.001 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:38.006 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:38.013 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:38.013 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity use first frame acceleration
+12-20 16:26:38.023 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.023 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.024 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:38.025 W/WindowOnBackDispatcher(30641): OnBackInvokedCallback is not enabled for the application.
+12-20 16:26:38.025 W/WindowOnBackDispatcher(30641): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-20 16:26:38.025 D/Activity(30641): Activity = ActivityInfo{6d98ca4 org.cortex.terminal.MainActivity}, Resume onConfigurationChanged = {0.9 510mcc11mnc [id_ID] ldltr sw406dp w406dp h844dp 426dpi nrml long widecg port uimode=12 finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 110 - 1080, 2357) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-20 16:26:38.026 D/WmSystemUiDebug(30641): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:org.cortex.terminal.MainActivity.t:101 org.cortex.terminal.MainActivity.onResume:4 android.app.Instrumentation.callActivityOnResume:1733 android.app.Activity.performResume:9616 android.app.ActivityThread.performResumeActivity:6122 android.app.ActivityThread.handleResumeActivity:6170 android.app.servertransaction.ResumeActivityItem.execute:73 android.app.servertransaction.ActivityTransactionItem.execute:63 android.app.servertransaction.TransactionExecutor.executeLifecycleItem:172 android.app.servertransaction.TransactionExecutor.executeTransactionItems:104 
+12-20 16:26:38.046 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:38.047 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity use first frame acceleration
+12-20 16:26:38.053 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.053 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.053 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:38.054 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:38.054 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.055 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.066 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.066 D/BufferQueueConsumer(30641): [](id:77b100000003,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:38.068 D/BLASTBufferQueue(30641): [VRI[MainActivity]#3](f:0,a:0) constructor()
+12-20 16:26:38.068 D/BLASTBufferQueue(30641): [VRI[MainActivity]#3](f:0,a:0) update width=1090 height=492 format=-2 mTransformHint=0
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:38.069 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:38.073 D/VRI[MainActivity](30641): vri.Setup new sync=wmsSync-VRI[MainActivity]#6
+12-20 16:26:38.073 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:38.073 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:38.073 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:38.074 W/AnimatedVectorDrawable(30641): Duration for the animation is too long :2000, the animation will subsample the keyframe or path data.
+12-20 16:26:38.078 D/BLASTBufferQueue(30641): [VRI[MainActivity]#3](f:0,a:1) acquireNextBufferLocked size=1090x492 mFrameNumber=1 applyTransaction=true mTimestamp=319333431624956(auto) mPendingTransactions.size=0 graphicBufferId=131602092916751 transform=0
+12-20 16:26:38.078 D/VRI[MainActivity](30641): vri.reportDrawFinished 0 0 Rect(27, 1020 - 1053, 1448)
+12-20 16:26:38.079 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:38.079 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:38.080 D/AutofillManager(30641): view not autofillable - not passing ime action check
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.080 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.092 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.092 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.092 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.092 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:38.092 D/BufferQueueConsumer(30641): [](id:77b100000004,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:38.092 D/BLASTBufferQueue(30641): [VRI[MainActivity]#4](f:0,a:0) constructor()
+12-20 16:26:38.092 D/BLASTBufferQueue(30641): [VRI[MainActivity]#4](f:0,a:0) update width=1080 height=2400 format=-1 mTransformHint=0
+12-20 16:26:38.095 D/VRI[MainActivity](30641): vri.Setup new sync=wmsSync-VRI[MainActivity]#8
+12-20 16:26:38.099 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:38.108 D/BLASTBufferQueue(30641): [VRI[MainActivity]#4](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=319333461255110(auto) mPendingTransactions.size=0 graphicBufferId=131602092916756 transform=0
+12-20 16:26:38.108 D/VRI[MainActivity](30641): vri.reportDrawFinished 0 0 Rect(0, 0 - 1080, 2400)
+12-20 16:26:38.109 I/Choreographer(30641): first vsync insert message into MessageQueue Head
+12-20 16:26:38.143 I/CortexApi(30641): Listening on 127.0.0.1:34121
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:38.156 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:38.256 I/BootstrapManager(30641): Extracted the base system in 231 ms (status -1)
+12-20 16:26:38.256 W/BootstrapManager(30641): Native extraction failed, reading the archive the other way
+12-20 16:26:38.295 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:38.367 I/BootstrapManager(30641): Extracted the base system in 111 ms (status -1)
+12-20 16:26:38.367 W/BootstrapManager(30641): Native extraction failed, using the system tar
+12-20 16:26:38.946 E/CortexPty(30641): Tar-Slip security guard: rejecting escaping symlink name='etc/ssl/certs/NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem' -> '/usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_Főtanúsítvány.crt'
+12-20 16:26:38.975 E/BootstrapManager(30641): The base system is incomplete after extraction, missing: usr/bin/bash, usr/bin/apt, usr/bin/dpkg, var/lib/dpkg/status, libc.so.6, libtinfo.so.6
+12-20 16:26:39.002 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@746609a
+12-20 16:26:39.003 D/DecorViewImmersiveImpl(30641): onDetachedFromWindow
+12-20 16:26:39.005 W/com.ubuntu.lts(30641): Binder 0xb400006ed32474e0 destroyed after setInheritRt before being parceled.
+12-20 16:26:39.006 D/BLASTBufferQueue(30641): [VRI[MainActivity]#3](f:0,a:3) destructor()
+12-20 16:26:39.006 D/BufferQueueConsumer(30641): [VRI[MainActivity]#3(BLAST Consumer)3](id:77b100000003,api:0,p:-1,c:30641) disconnect: caller 30641
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =85 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =43 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =31 hasIntersection =false
+12-20 16:26:39.021 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =111 hasIntersection =false
+12-20 16:26:39.051 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.051 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.051 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.051 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.054 I/HandWritingStubImpl(30641): refreshLastKeyboardType: 1
+12-20 16:26:39.054 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:39.055 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:39.055 I/ImeTracker(30641): com.ubuntu.lts:84371143: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:39.085 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.085 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.085 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.085 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:39.138 W/Cortex-LocalSer(30641): type=1400 audit(0.0:858715): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532019 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:39.138 W/Cortex-LocalSer(30641): type=1400 audit(0.0:858716): avc:  denied  { read } for  name="tcp6" dev="proc" ino=4026532082 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:40.099 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319335449, downTime=319335449, phoneEventTime=1797758800095 } moveCount:0
+12-20 16:26:40.100 D/VRI[MainActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:40.204 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319335557, downTime=319335449, phoneEventTime=1797758800203 } moveCount:0
+12-20 16:26:40.207 I/ImeTracker(30641): com.ubuntu.lts:130e160: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true
+12-20 16:26:40.207 I/HandWritingStubImpl(30641): refreshLastKeyboardType: 1
+12-20 16:26:40.207 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:40.208 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:40.211 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:40.211 D/InsetsController(30641): Setting requestedVisibleTypes to -1 (was -9)
+12-20 16:26:40.212 I/ImeTracker(30641): com.ubuntu.lts:ad1db076: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true
+12-20 16:26:40.212 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:40.212 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:40.212 I/ImeTracker(30641): com.ubuntu.lts:ad1db076: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:40.214 I/ImeTracker(30641): com.ubuntu.lts:a1646b04: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-20 16:26:40.214 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:40.214 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:40.214 I/ImeTracker(30641): com.ubuntu.lts:a1646b04: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:40.215 I/ImeTracker(30641): com.ubuntu.lts:4864f6f2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-20 16:26:40.215 D/InsetsController(30641): show(ime(), fromIme=false)
+12-20 16:26:40.215 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-20 16:26:40.215 I/ImeTracker(30641): com.ubuntu.lts:4864f6f2: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-20 16:26:40.297 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.298 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.298 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.298 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.346 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.346 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.346 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.347 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity  show: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.onControlsChanged:1147 android.view.ViewRootImpl.onActiveControlsChanged:3360 android.view.ViewRootImpl.handleInsetsControlChanged:3314 android.view.ViewRootImpl$W.insetsControlChanged:13894 
+12-20 16:26:40.348 D/InsetsController(30641): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@e8957b2
+12-20 16:26:40.348 D/ViewRootImplStubImpl(30641): requestedTypes: 8
+12-20 16:26:40.349 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:40.358 D/ViewRootImplStubImpl(30641): onAnimationStart
+12-20 16:26:40.358 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.358 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = true, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:40.359 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.359 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.359 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.359 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.359 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:40.362 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.0
+12-20 16:26:40.376 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.047206737
+12-20 16:26:40.392 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.15903851
+12-20 16:26:40.408 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.290259
+12-20 16:26:40.425 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.41807508
+12-20 16:26:40.442 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.5322461
+12-20 16:26:40.459 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.6293148
+12-20 16:26:40.475 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.7092939
+12-20 16:26:40.493 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.7738026
+12-20 16:26:40.508 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8250519
+12-20 16:26:40.525 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8653182
+12-20 16:26:40.542 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8966933
+12-20 16:26:40.558 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.92098606
+12-20 16:26:40.575 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9397032
+12-20 16:26:40.593 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9540695
+12-20 16:26:40.609 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9650628
+12-20 16:26:40.625 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.97345555
+12-20 16:26:40.642 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9798508
+12-20 16:26:40.659 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9847171
+12-20 16:26:40.676 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.988415
+12-20 16:26:40.691 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9912224
+12-20 16:26:40.708 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99335206
+12-20 16:26:40.725 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99496657
+12-20 16:26:40.741 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99618995
+12-20 16:26:40.758 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99711657
+12-20 16:26:40.776 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9978182
+12-20 16:26:40.791 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9983493
+12-20 16:26:40.808 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9987513
+12-20 16:26:40.825 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 1.0
+12-20 16:26:40.827 D/ViewRootImplStubImpl(30641): onAnimationEnd,canceled: false
+12-20 16:26:40.828 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:40.829 D/InsetsAnimationCtrlImpl(30641): notifyFinished shown: true, currentAlpha: 1,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=795}
+12-20 16:26:40.830 D/InsetsAnimationCtrlImpl(30641): Animation finished abruptly.
+12-20 16:26:40.830 D/InsetsController(30641): onAnimationFinish showOnFinish: true
+12-20 16:26:40.830 D/InsetsController(30641): cancelAnimation of types:8 animType:0 host:com.ubuntu.lts/org.cortex.terminal.MainActivity invokeCallback=false
+12-20 16:26:40.830 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = true, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:40.831 D/InsetsController(30641): notifyFinished. shown: true runner=android.view.InsetsAnimationThreadControlRunner@b962280
+12-20 16:26:40.831 I/ImeTracker(30641): com.ubuntu.lts:130e160: onShown
+12-20 16:26:45.767 D/ImeBackAnimationController(30641): onBackStarted -> not playing predictive back animation due to softinput mode adjustResize AND no animation callback registered
+12-20 16:26:45.839 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319341192000000, downTime=319341192000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758805839
+12-20 16:26:45.839 I/MIUIInput(30641): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.ubuntu.lts/org.cortex.terminal.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=319341193000000, downTime=319341193000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=1797758805839
+12-20 16:26:45.840 I/ImeTracker(30641): com.ubuntu.lts:fc92b2ac: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-20 16:26:45.841 W/WindowOnBackDispatcher(30641): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@b521767
+12-20 16:26:45.841 I/MIUIInput(30641): back key event finish by ImeInputStage, handled: true
+12-20 16:26:45.841 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:45.841 D/InsetsController(30641): com.ubuntu.lts/org.cortex.terminal.MainActivity hide: ime android.view.InsetsController@ac56f26 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.hide:1439 android.view.inputmethod.InputMethodManager$H.handleMessage:1501 android.os.Handler.dispatchMessage:114 android.os.Looper.loopOnce:274 
+12-20 16:26:45.842 D/InsetsController(30641): Setting requestedVisibleTypes to -9 (was -1)
+12-20 16:26:45.842 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:45.842 D/InsetsController(30641): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@57ae6ac
+12-20 16:26:45.842 I/ImeTracker(30641): helium314.keyboard:286aba78: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:45.842 D/ViewRootImplStubImpl(30641): requestedTypes: 8
+12-20 16:26:45.842 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:45.842 I/ImeTracker(30641): helium314.keyboard:286aba78: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:45.842 I/MIUIInput(30641): back key event finish by ImeInputStage, handled: true
+12-20 16:26:45.843 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.845 D/ViewRootImplStubImpl(30641): onAnimationStart
+12-20 16:26:45.845 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.846 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = false, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:45.862 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.0
+12-20 16:26:45.867 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.867 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.867 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:45.868 I/ImeTracker(30641): system_server:220ac420: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-20 16:26:45.878 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.053287737
+12-20 16:26:45.895 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.17691007
+12-20 16:26:45.911 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.31735462
+12-20 16:26:45.928 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.45000604
+12-20 16:26:45.945 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.5651967
+12-20 16:26:45.962 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.6606647
+12-20 16:26:45.978 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.73754734
+12-20 16:26:45.995 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.7983087
+12-20 16:26:46.012 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.84571856
+12-20 16:26:46.028 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.8823814
+12-20 16:26:46.045 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9105531
+12-20 16:26:46.062 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.932101
+12-20 16:26:46.078 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9485275
+12-20 16:26:46.095 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9610189
+12-20 16:26:46.112 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9705007
+12-20 16:26:46.128 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.977688
+12-20 16:26:46.146 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.98313254
+12-20 16:26:46.162 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9872523
+12-20 16:26:46.178 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9903679
+12-20 16:26:46.195 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99272317
+12-20 16:26:46.212 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99450314
+12-20 16:26:46.228 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9958481
+12-20 16:26:46.245 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9968642
+12-20 16:26:46.262 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9976317
+12-20 16:26:46.279 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.99821144
+12-20 16:26:46.296 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 0.9986493
+12-20 16:26:46.314 D/ViewRootImplStubImpl(30641): onAnimationUpdate, value: 1.0
+12-20 16:26:46.316 D/ViewRootImplStubImpl(30641): onAnimationEnd,canceled: false
+12-20 16:26:46.317 D/ViewRootImplStubImpl(30641): supportImeDynamicVIP: false
+12-20 16:26:46.319 D/InsetsAnimationCtrlImpl(30641): notifyFinished shown: false, currentAlpha: 0,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=0}
+12-20 16:26:46.319 D/InsetsAnimationCtrlImpl(30641): Animation finished abruptly.
+12-20 16:26:46.319 D/InsetsController(30641): cancelAnimation of types:8 animType:1 host:com.ubuntu.lts/org.cortex.terminal.MainActivity invokeCallback=false
+12-20 16:26:46.319 D/InsetsController(30641): onAnimationFinish showOnFinish: false
+12-20 16:26:46.320 D/ViewRootImplStubImpl(30641): notifyImeAnimEvent: isForShow = false, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-20 16:26:46.320 D/InsetsController(30641): notifyFinished. shown: false runner=android.view.InsetsAnimationThreadControlRunner@a4b8f7b
+12-20 16:26:46.779 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319342125, downTime=319342125, phoneEventTime=1797758806771 } moveCount:0
+12-20 16:26:46.779 D/VRI[MainActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:46.782 E/com.ubuntu.lts(30641): Resource 0107008f is a complex map type.
+12-20 16:26:46.782 I/asset   (30641): MiResources: Not found for resource 0107008f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): AssetManager2(this=0xb400006e432109b8)
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): ApkAssets: /system/framework/framework-res.apk,/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk,/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk,/product/overlay/CaptivePortalLoginFrameworkOverlay.apk,/product/overlay/CircleToSearchOverlay.apk,/product/overlay/GmsConfigOverlayASI_Infrastructure.apk,/product/overlay/GmsConfigOverlayCommon.apk,/product/overlay/GmsConfigOverlayComms.apk,/product/overlay/GmsConfigOverlayGSA.apk,/product/overlay/GmsConfigOverlayGeotz.apk,/product/overlay/GmsConfigOverlayPersonalSafety.apk,/product/overlay/GmsConfigOverlayPhotos.apk,/product/overlay/GmsConfigOverlaySearchSelector.apk,/product/overlay/GoogleExtServicesConfigOverlay.apk,/product/overlay/GoogleHealthFitnessFrameworkOverlay.apk,/product/overlay/GooglePermissionControllerFrameworkOverlay.apk,/product/overlay/MiuiServiceOverlay/MiuiServiceOverlay.apk,/product/overlay/ModuleMetadataGoogleOverlay.apk,/product/overlay/MiuiHomeLauncherResOverlay.apk,/product/overlay/AospFrameworkResOverlay.apk,/product/overlay/DevicesAndroidOverlay.apk,/product/overlay/MiuiGlobalWallpaperOverlay.apk,/product/overlay/AospFrameworkTelephonyResOverlay.apk,/system_ext/framework/framework-ext-res/framework-ext-res.apk,/product/overlay/MiuiFrameworkResOverlay.apk,/product/overlay/MiuiFrameworkTelephonyResOverlay.apk,/system_ext/app/mediatek-res/mediatek-res.apk,/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk,/product/overlay/GestureLineOverlay.apk,/data/resource-cache/com.android.systemui-neutral-FaOP.frro,/data/resource-cache/com.android.systemui-accent-1fbK.frro,/data/resource-cache/com.android.systemui-dynamic-OgqU.frro,
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): Package ID map: 01 -> 0, 02 -> 4, 03 -> 5, 04 -> 6, 05 -> 7, 06 -> 8, 07 -> 9, 08 -> 2, 09 -> 10, 0a -> 11, 0b -> 12, 0c -> 13, 0d -> 14, 0e -> 15, 0f -> 16, 10 -> 17, 11 -> 1, 12 -> 18, 13 -> 19, 14 -> 20, 15 -> 21, 16 -> 22, 17 -> 23, 18 -> 24, 19 -> 25, 1a -> 26, 1b -> 27, 1c -> 28, 7f -> 3, 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (01): android(01), android(01), android(01), android(01), android(01), android(01), android(01), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android -> 0
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (11): android.miui(11), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x11] -> 0x11
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   android.miui -> 23
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (08): com.mediatek(08), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.mediatek -> 26
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (7f): com.ubuntu.lts(7f), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.ubuntu.lts -> 27
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (02): com.mediatek.frameworkresoverlay(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.mediatek.frameworkresoverlay -> 1
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (03): com.mediatek.FrameworkResOverlayExt(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.mediatek.FrameworkResOverlayExt -> 2
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (04): com.google.android.overlay.modules.captiveportallogin.forframework(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.modules.captiveportallogin.forframework -> 3
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (05): com.android.overlay.circletosearch(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.android.overlay.circletosearch -> 4
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (06): com.google.android.overlay.gmsconfig.asi(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.asi -> 5
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (07): com.google.android.overlay.gmsconfig.common(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.common -> 6
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (09): com.google.android.overlay.gmsconfig.comms(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.comms -> 7
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0a): com.google.android.overlay.gmsconfig.gsa(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.gsa -> 8
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0b): com.google.android.overlay.gmsconfig.geotz(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.geotz -> 9
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0c): com.google.android.overlay.gmsconfig.personalsafety(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.personalsafety -> 10
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0d): com.google.android.overlay.gmsconfig.photos(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.photos -> 11
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0e): com.google.android.overlay.gmsconfig.searchselector(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):   com.google.android.overlay.gmsconfig.searchselector -> 12
+12-20 16:26:46.782 I/com.ubuntu.lts(30641): PG (0f): com.google.android.overlay.modules.ext.services(7f dynamic), 
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.782 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.google.android.overlay.modules.ext.services -> 13
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (10): com.google.android.overlay.modules.healthfitness.forframework(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.google.android.overlay.modules.healthfitness.forframework -> 14
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (12): com.google.android.overlay.modules.permissioncontroller.forframework(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.google.android.overlay.modules.permissioncontroller.forframework -> 15
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (13): com.miui.core.internal.services(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.miui.core.internal.services -> 16
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (14): com.google.android.overlay.modules.modulemetadata.forframework(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.google.android.overlay.modules.modulemetadata.forframework -> 17
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (15): android.miui.home.launcher.res(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   android.miui.home.launcher.res -> 18
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (16): android.aosp.overlay(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   android.aosp.overlay -> 19
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (17): com.miui.systemui.overlay.devices.android(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.miui.systemui.overlay.devices.android -> 20
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (18): com.miui.wallpaper.overlay(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.miui.wallpaper.overlay -> 21
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (19): android.aosp.overlay.telephony(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   android.aosp.overlay.telephony -> 22
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (1a): android.miui.overlay(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   android.miui.overlay -> 24
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (1b): android.miui.overlay.telephony(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   android.miui.overlay.telephony -> 25
+12-20 16:26:46.783 I/com.ubuntu.lts(30641): PG (1c): com.android.systemui.gesture.line.overlay(7f dynamic), 
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x01] -> 0x01
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x08] -> 0x08
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x09] -> 0x09
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):     e[0x7f] -> 0x7f
+12-20 16:26:46.783 I/com.ubuntu.lts(30641):   com.android.systemui.gesture.line.overlay -> 28
+12-20 16:26:46.783 I/MiResource(30641): invalid cookie from nativeGetResourceValue, cookie = -1, origValue = TypedValue{t=0x0/d=0x0}, value =TypedValue{t=0x0/d=0x0}
+12-20 16:26:46.783 W/MiResource(30641): get NFE for resource ID #0x107008f(17236111) , isImpl cached = true
+12-20 16:26:46.783 W/MiResource(30641): android.content.res.MiuiResourcesImpl@c05c198
+12-20 16:26:46.783 W/MiResource(30641): Dump class=class android.content.res.MiuiResourcesImpl
+12-20 16:26:46.783 W/MiResource(30641): Dump assets
+12-20 16:26:46.783 W/MiResource(30641): Dump   class=class android.content.res.AssetManager
+12-20 16:26:46.783 W/MiResource(30641): Dump   apkAssets=
+12-20 16:26:46.783 W/MiResource(30641): Dump   0
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/system/framework/framework-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/system/framework/framework-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   1
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   2
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   3
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/CaptivePortalLoginFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/CaptivePortalLoginFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   4
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/CircleToSearchOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/CircleToSearchOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   5
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayASI_Infrastructure.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayASI_Infrastructure.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   6
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayCommon.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayCommon.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   7
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayComms.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayComms.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   8
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayGSA.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayGSA.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   9
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayGeotz.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayGeotz.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   10
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayPersonalSafety.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayPersonalSafety.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   11
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlayPhotos.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlayPhotos.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   12
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GmsConfigOverlaySearchSelector.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GmsConfigOverlaySearchSelector.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   13
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GoogleExtServicesConfigOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GoogleExtServicesConfigOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   14
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GoogleHealthFitnessFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GoogleHealthFitnessFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   15
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   16
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/MiuiServiceOverlay/MiuiServiceOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/MiuiServiceOverlay/MiuiServiceOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   17
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/ModuleMetadataGoogleOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/ModuleMetadataGoogleOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   18
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/MiuiHomeLauncherResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/MiuiHomeLauncherResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   19
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/AospFrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/AospFrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   20
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/DevicesAndroidOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/DevicesAndroidOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   21
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/MiuiGlobalWallpaperOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/MiuiGlobalWallpaperOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   22
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/AospFrameworkTelephonyResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/AospFrameworkTelephonyResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   23
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/system_ext/framework/framework-ext-res/framework-ext-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/system_ext/framework/framework-ext-res/framework-ext-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   24
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/MiuiFrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/MiuiFrameworkResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   25
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/MiuiFrameworkTelephonyResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/MiuiFrameworkTelephonyResOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   26
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/system_ext/app/mediatek-res/mediatek-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/system_ext/app/mediatek-res/mediatek-res.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   27
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/data/app/~~jMvqYpeUsliuB3kVcDDArA==/com.ubuntu.lts-weYZLX1IAy8eoM8qxe5FDQ==/base.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   28
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/product/overlay/GestureLineOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/product/overlay/GestureLineOverlay.apk
+12-20 16:26:46.783 W/MiResource(30641): Dump   29
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/data/resource-cache/com.android.systemui-neutral-FaOP.frro
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/data/resource-cache/com.android.systemui-neutral-FaOP.frro
+12-20 16:26:46.783 W/MiResource(30641): Dump   30
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/data/resource-cache/com.android.systemui-accent-1fbK.frro
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/data/resource-cache/com.android.systemui-accent-1fbK.frro
+12-20 16:26:46.783 W/MiResource(30641): Dump   31
+12-20 16:26:46.783 W/MiResource(30641): Dump     class=class android.content.res.ApkAssets
+12-20 16:26:46.783 W/MiResource(30641): Dump     debugName=/data/resource-cache/com.android.systemui-dynamic-OgqU.frro
+12-20 16:26:46.783 W/MiResource(30641): Dump     assetPath=/data/resource-cache/com.android.systemui-dynamic-OgqU.frro
+12-20 16:26:46.864 E/com.ubuntu.lts(30641): legacy_receive_flag: 1
+12-20 16:26:46.864 D/com.ubuntu.lts(30641): /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-20 16:26:46.876 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319342228, downTime=319342125, phoneEventTime=1797758806875 } moveCount:0
+12-20 16:26:46.894 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:46.894 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:46.894 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:46.894 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:46.926 W/RenderThread(30641): type=1400 audit(0.0:858719): avc:  denied  { getattr } for  path="/sys/module/metis/parameters/minor_window_app" dev="sysfs" ino=103332 scontext=u:r:untrusted_app:s0:c104,c257,c512,c768 tcontext=u:object_r:sysfs_migt:s0 tclass=file permissive=0 app=com.ubuntu.lts
+12-20 16:26:47.276 W/WindowOnBackDispatcher(30641): OnBackInvokedCallback is not enabled for the application.
+12-20 16:26:47.276 W/WindowOnBackDispatcher(30641): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-20 16:26:48.262 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319343613, downTime=319343613, phoneEventTime=1797758808259 } moveCount:0
+12-20 16:26:48.262 D/VRI[MainActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:48.407 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319343760, downTime=319343613, phoneEventTime=1797758808406 } moveCount:0
+12-20 16:26:48.463 I/ActivityThread(30641): HardwareRenderer preload  done
+12-20 16:26:48.470 D/DecorView(30641): updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-20 16:26:48.472 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:48.490 D/WmSystemUiDebug(30641): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:org.cortex.terminal.SettingsActivity.onCreate:398 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem:136 android.app.servertransaction.TransactionExecutor.executeTransactionItems:106 android.app.servertransaction.TransactionExecutor.execute:83 
+12-20 16:26:48.505 D/ScrollerOptimizationManager(30641): registerConfigChangedListener
+12-20 16:26:48.508 D/Activity(30641): Activity = ActivityInfo{65d617a org.cortex.terminal.SettingsActivity}, Resume onConfigurationChanged = {0.9 510mcc11mnc [id_ID] ldltr sw406dp w406dp h844dp 426dpi nrml long widecg port uimode=12 finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 110 - 1080, 2357) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-20 16:26:48.511 D/HWUI    (30641): TAG_DDRE, CanvasContext::setDdreActivities: 
+12-20 16:26:48.512 I/ViewRootImpl(30641): com.ubuntu.lts/org.cortex.terminal.SettingsActivity use first frame acceleration
+12-20 16:26:48.517 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.517 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.517 D/InputEventReceiver(30641): Input log is disabled in InputEventReceiver.
+12-20 16:26:48.517 I/Choreographer(30641): first vsync insert message into MessageQueue Head
+12-20 16:26:48.518 D/DecorViewImmersiveImpl(30641): onAttachedToWindow. pkg: com.ubuntu.lts
+12-20 16:26:48.518 I/ComputilityLevel(30641): getComputilityLevel(): 2
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.519 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.534 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.534 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.534 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.534 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.534 D/BufferQueueConsumer(30641): [](id:77b100000005,api:0,p:-1,c:30641) connect: controlledByApp=false
+12-20 16:26:48.534 D/BLASTBufferQueue(30641): [VRI[SettingsActivity]#5](f:0,a:0) constructor()
+12-20 16:26:48.534 D/BLASTBufferQueue(30641): [VRI[SettingsActivity]#5](f:0,a:0) update width=1080 height=2400 format=-1 mTransformHint=0
+12-20 16:26:48.558 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 81, height = 81, encodedFormat = 4
+12-20 16:26:48.558 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:48.559 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 81, height = 81, encodedFormat = 4
+12-20 16:26:48.559 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:48.560 D/HWUI    (30641): ImageDecoder_nDecodeBitmap: width = 71, height = 48, encodedFormat = 4
+12-20 16:26:48.560 W/HWUI    (30641): Image decoding logging dropped!
+12-20 16:26:48.593 D/VRI[SettingsActivity](30641): vri.Setup new sync=wmsSync-VRI[SettingsActivity]#10
+12-20 16:26:48.622 D/BLASTBufferQueue(30641): [VRI[SettingsActivity]#5](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=319343976046495(auto) mPendingTransactions.size=0 graphicBufferId=131602092916765 transform=0
+12-20 16:26:48.623 D/VRI[SettingsActivity](30641): vri.reportDrawFinished 0 0 Rect(0, 0 - 1080, 2400)
+12-20 16:26:48.625 D/HWUI    (30641): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-20 16:26:48.625 D/HWUI    (30641): [HWUI] EnhanceVkPipelineCache is disabled
+12-20 16:26:48.625 D/HWUI    (30641): [HWUI] Flag ddre enabled
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.667 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.668 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.674 I/HandWritingStubImpl(30641): refreshLastKeyboardType: 1
+12-20 16:26:48.674 I/HandWritingStubImpl(30641): getCurrentKeyboardType: 1
+12-20 16:26:48.678 D/InsetsController(30641): hide(ime(), fromIme=false)
+12-20 16:26:48.678 I/ImeTracker(30641): com.ubuntu.lts:43e7c476: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 16:26:48.727 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.727 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.727 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.727 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.728 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.728 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.728 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.728 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.929 D/VRI[MainActivity](30641): visibilityChanged oldVisibility=true newVisibility=false
+12-20 16:26:48.954 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.954 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.954 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.954 W/InsetsSource(30641): Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-20 16:26:48.954 W/com.ubuntu.lts(30641): Binder 0xb400006ed32461c0 destroyed after setInheritRt before being parceled.
+12-20 16:26:48.959 D/BLASTBufferQueue(30641): [VRI[MainActivity]#4](f:0,a:3) destructor()
+12-20 16:26:48.959 D/BufferQueueConsumer(30641): [VRI[MainActivity]#4(BLAST Consumer)4](id:77b100000004,api:0,p:-1,c:30641) disconnect: caller 30641
+12-20 16:26:50.077 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319345427, downTime=319345427, phoneEventTime=1797758810073 } moveCount:0
+12-20 16:26:50.078 D/VRI[SettingsActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:50.174 I/PowerHalMgrImpl(30641): hdl:549339, pid:30641 
+12-20 16:26:50.178 I/PowerHalMgrImpl(30641): hdl:549340, pid:30641 
+12-20 16:26:50.295 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319345647, downTime=319345427, phoneEventTime=1797758810293 } moveCount:11
+12-20 16:26:50.295 D/SplineOverScroller(30641): mFlingDuration: 1493,mFlingDistance: 553.4883422851562,mVelocity: 1240
+12-20 16:26:50.296 I/ScrollIdentify(30641): on fling
+12-20 16:26:50.299 I/PowerHalMgrImpl(30641): hdl:549345, pid:30641 
+12-20 16:26:50.575 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319345927, downTime=319345927, phoneEventTime=1797758810574 } moveCount:0
+12-20 16:26:50.575 D/VRI[SettingsActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:50.656 I/PowerHalMgrImpl(30641): hdl:549350, pid:30641 
+12-20 16:26:50.659 I/PowerHalMgrImpl(30641): hdl:549351, pid:30641 
+12-20 16:26:50.771 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319346124, downTime=319345927, phoneEventTime=1797758810770 } moveCount:10
+12-20 16:26:50.772 D/SplineOverScroller(30641): mFlingDuration: 1362,mFlingDistance: 412.093017578125,mVelocity: 936
+12-20 16:26:50.772 I/ScrollIdentify(30641): on fling
+12-20 16:26:50.775 I/PowerHalMgrImpl(30641): hdl:549355, pid:30641 
+12-20 16:26:51.231 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319346583, downTime=319346583, phoneEventTime=1797758811230 } moveCount:0
+12-20 16:26:51.231 D/VRI[SettingsActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:51.365 I/MiInputConsumer(30641): optimized resample latency: 973227 ns
+12-20 16:26:51.607 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319346959, downTime=319346583, phoneEventTime=1797758811605 } moveCount:21
+12-20 16:26:51.607 I/ScrollIdentify(30641): on fling
+12-20 16:26:52.616 D/libEGL  (30641): Post task 3
+12-20 16:26:52.616 D/libEGL  (30641): Run task 3
+12-20 16:26:53.782 I/PowerHalMgrImpl(30641): hdl:549364, pid:30641 
+12-20 16:26:54.437 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=319349789, downTime=319349789, phoneEventTime=1797758814435 } moveCount:0
+12-20 16:26:54.437 D/VRI[SettingsActivity](30641): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-20 16:26:54.588 I/MIUIInput(30641): [MotionEvent] ViewRootImpl windowName 'com.ubuntu.lts/org.cortex.terminal.SettingsActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=319349941, downTime=319349789, phoneEventTime=1797758814587 } moveCount:3

@@ -209,6 +209,11 @@ def patch_tar_ld(tar_path):
                     target = m.linkname.lstrip("/")
                     rel = os.path.relpath(target, parent)
                     m.linkname = rel
+                    # tarfile keeps the original target in the PAX header, and a PAX
+                    # linkpath wins over the header's linkname when the archive is read
+                    # (the app's extractor and tarfile both do that).
+                    if m.pax_headers and "linkpath" in m.pax_headers:
+                        m.pax_headers["linkpath"] = rel
                 f = tin.extractfile(m) if m.isreg() else None
                 if f and m.name == "var/lib/dpkg/status":
                     status_data = f.read().decode("utf-8", errors="replace")
@@ -254,6 +259,13 @@ def patch_tar_ld(tar_path):
                 else:
                     tout.addfile(m)
     os.replace(tar_path + ".tmp", tar_path)
+    # The app's extractor rejects absolute symlink targets (tar-slip guard), so make
+    # sure none is left, including ones carried in PAX headers.
+    with tarfile.open(tar_path, "r") as check:
+        for m in check.getmembers():
+            if m.issym() and m.linkname.startswith("/"):
+                print(f"ERROR: absolute symlink left in {tar_path}: {m.name} -> {m.linkname}")
+                sys.exit(1)
     print(f"Finished patching {tar_path}: {count} occurrences patched.")
     if count <= 0:
         print(f"ERROR: Zero seccomp syscall occurrences patched in {tar_path}!")

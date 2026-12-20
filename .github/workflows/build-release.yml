@@ -125,6 +125,12 @@ jobs:
           fi
           echo "All hook libraries verified: compatible with Ubuntu 26.04 LTS (glibc <= 2.43)."
 
+      # GitHub's cache has no TTL option. A date in the key gives a fresh window every
+      # UTC day: builds within 24 hours reuse the prepared Ubuntu rootfs.
+      - name: Cache window (24 hours)
+        id: cache-day
+        run: echo "day=$(date -u +%Y%m%d)" >> "$GITHUB_OUTPUT"
+
       - name: Cache Prepared Ubuntu Bootstrap Archives
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         id: cache-bootstrap
@@ -132,7 +138,7 @@ jobs:
           path: |
             app/src/main/assets/bootstrap-arm64.tar.zst
             app/src/main/assets/cacert.pem
-          key: bootstrap-rootfs-v6-${{ hashFiles('scripts/setup-extra-rootfs.sh', 'scripts/patch-bootstrap-ld.py', 'app/src/main/assets/scripts/**', 'app/src/main/cpp/cortex-hook.c', 'app/src/main/cpp/hook/**', 'app/src/main/assets/*.gpg', '.github/workflows/build-release.yml') }}
+          key: bootstrap-rootfs-v7-${{ steps.cache-day.outputs.day }}-${{ hashFiles('scripts/setup-extra-rootfs.sh', 'scripts/patch-bootstrap-ld.py', 'app/src/main/assets/scripts/**', 'app/src/main/cpp/cortex-hook.c', 'app/src/main/cpp/hook/**', 'app/src/main/assets/*.gpg', '.github/workflows/build-release.yml') }}
 
       - name: Set up QEMU for multi-arch containers
         if: steps.cache-bootstrap.outputs.cache-hit != 'true'
@@ -246,7 +252,8 @@ jobs:
                 export HOME=/root
                 export SHELL=/bin/bash
                 curl -fsSL https://opencode.ai/v2/install | bash -s -- --no-modify-path
-                ln -sf /root/.opencode/bin/opencode /usr/local/bin/opencode
+                # /root is 0700, so the terminal user cannot follow a symlink into it.
+                install -m 0755 /root/.opencode/bin/opencode /usr/local/bin/opencode
               else
                 printf "#!/bin/sh\necho \"OpenCode requires a 64-bit ARM device.\" >&2\nexit 1\n" > /usr/local/bin/opencode
                 chmod 0755 /usr/local/bin/opencode
@@ -294,9 +301,9 @@ jobs:
           python3 scripts/patch-bootstrap-ld.py
 
           # zstd: smaller than the APK's own compression and several times faster to unpack.
-          # Level 3 is quick; the APK size does not matter here, the build time does.
-          echo "Compressing the bootstrap archive with zstd -3..."
-          zstd -3 -T0 -q --rm -f app/src/main/assets/bootstrap-arm64.tar -o app/src/main/assets/bootstrap-arm64.tar.zst
+          # Level 19 keeps the window at 8 MB, which is what the app's decoder needs as memory.
+          echo "Compressing the bootstrap archive with zstd -19..."
+          zstd -19 -T0 -q --rm -f app/src/main/assets/bootstrap-arm64.tar -o app/src/main/assets/bootstrap-arm64.tar.zst
           zstd -q -t app/src/main/assets/bootstrap-arm64.tar.zst
           fi
 
@@ -559,6 +566,7 @@ jobs:
             release-apks/Ubuntu-LTS-arm64-v8a-signed.apk
 
       - name: Create GitHub Release
+        id: release
         if: github.event_name != 'pull_request' && github.event.inputs.dry_run != 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -633,6 +641,22 @@ jobs:
             --title "Ubuntu LTS Release $VERSION" \
             --notes-file release-notes.md \
             $PRERELEASE_FLAG
+
+      # The release now holds the APK; the Actions artifact is only build storage.
+      - name: Delete the Release Artifact
+        if: success() && steps.release.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          artifact_id=$(gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=cortex-release-apks&per_page=100" \
+            --jq ".artifacts[] | select(.workflow_run.id == ${GITHUB_RUN_ID}) | .id" | head -n 1)
+          if [ -n "$artifact_id" ]; then
+            gh api --method DELETE "repos/${GITHUB_REPOSITORY}/actions/artifacts/${artifact_id}"
+            echo "Deleted artifact $artifact_id"
+          else
+            echo "No cortex-release-apks artifact from this run to delete."
+          fi
 
   # Installs the APKs on Android emulators and runs Ubuntu in them as a user would (see
   # emulator-test.yml): for pull requests, dry runs, and on request for the APKs of an earlier run.
