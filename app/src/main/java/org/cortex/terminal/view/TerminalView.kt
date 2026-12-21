@@ -235,6 +235,10 @@ class TerminalView @JvmOverloads constructor(
     private var lastSelectionTouchX = 0f
     private var lastSelectionTouchY = 0f
 
+    // How far the touch started from the centre of the grabbed handle's cell (see draggedHandleCell)
+    private var selectionGrabOffsetX = 0f
+    private var selectionGrabOffsetY = 0f
+
     private val selectionAutoScrollRunnable = object : Runnable {
         override fun run() {
             if (activeHandle == ActiveHandle.NONE || !isSelecting || selectionAutoScrollDirection == 0) {
@@ -257,13 +261,8 @@ class TerminalView @JvmOverloads constructor(
 
             if (newOffset != oldOffset) {
                 scrollOffset = newOffset
-                if (activeHandle == ActiveHandle.START) {
-                    selectStartRow = screenYToBufferRow(lastSelectionTouchY)
-                    selectStartCol = screenXToCol(lastSelectionTouchX)
-                } else if (activeHandle == ActiveHandle.END) {
-                    selectEndRow = screenYToBufferRow(lastSelectionTouchY)
-                    selectEndCol = screenXToCol(lastSelectionTouchX)
-                }
+                val cell = draggedHandleCell(lastSelectionTouchX, lastSelectionTouchY)
+                moveActiveHandleTo(cell[0], cell[1])
                 invalidate()
                 postDelayed(this, 40L)
             } else {
@@ -1109,12 +1108,27 @@ class TerminalView @JvmOverloads constructor(
                 val distStart = hypot(event.x - startHandleX, event.y - startHandleY)
                 val distEnd = hypot(event.x - endHandleX, event.y - endHandleY)
 
-                activeHandle = if (distStart < touchTolerance) {
-                    ActiveHandle.START
-                } else if (distEnd < touchTolerance) {
-                    ActiveHandle.END
-                } else {
-                    ActiveHandle.NONE
+                // The handles are drawn at the ordered ends: put the stored ends in that order
+                // first, so the handle grabbed is the field it then moves
+                if (selectStartRow > selectEndRow ||
+                    (selectStartRow == selectEndRow && selectStartCol > selectEndCol)
+                ) {
+                    val r = selectStartRow
+                    val c = selectStartCol
+                    selectStartRow = selectEndRow
+                    selectStartCol = selectEndCol
+                    selectEndRow = r
+                    selectEndCol = c
+                }
+
+                // The nearer handle within reach, not START whenever it is in reach: for a short
+                // selection the tolerance circles overlap, and START would steal END's touches
+                val startInRange = distStart < touchTolerance
+                val endInRange = distEnd < touchTolerance
+                activeHandle = when {
+                    startInRange && (!endInRange || distStart <= distEnd) -> ActiveHandle.START
+                    endInRange -> ActiveHandle.END
+                    else -> ActiveHandle.NONE
                 }
 
                 selectionAutoScrollDirection = 0
@@ -1128,19 +1142,21 @@ class TerminalView @JvmOverloads constructor(
                     requestFocus()
                     showKeyboard()
                 } else {
+                    // Where the touch sits against the centre of the grabbed handle's cell: the
+                    // pins sit beside and below their cells, so the raw touch is never the cell
+                    val anchorCol = if (activeHandle == ActiveHandle.START) minC else maxC
+                    val anchorScreenRow = if (activeHandle == ActiveHandle.START) startScreenR else endScreenR
+                    selectionGrabOffsetX = event.x - (anchorCol + 0.5f) * charWidth
+                    selectionGrabOffsetY = event.y - (anchorScreenRow + 0.5f) * charHeight
                     hideActionPopup()
                 }
             }
             MotionEvent.ACTION_MOVE -> {
                 lastSelectionTouchX = event.x
                 lastSelectionTouchY = event.y
-                if (activeHandle == ActiveHandle.START) {
-                    selectStartRow = screenYToBufferRow(event.y)
-                    selectStartCol = screenXToCol(event.x)
-                    invalidate()
-                } else if (activeHandle == ActiveHandle.END) {
-                    selectEndRow = screenYToBufferRow(event.y)
-                    selectEndCol = screenXToCol(event.x)
+                if (activeHandle != ActiveHandle.NONE) {
+                    val cell = draggedHandleCell(event.x, event.y)
+                    moveActiveHandleTo(cell[0], cell[1])
                     invalidate()
                 }
 
@@ -1184,6 +1200,37 @@ class TerminalView @JvmOverloads constructor(
 
     private fun screenXToCol(x: Float): Int {
         return (x / charWidth).toInt().coerceIn(0, cols - 1)
+    }
+
+    /**
+     * The cell ([bufferRow], [col]) a dragged handle is over for a touch at ([touchX], [touchY]):
+     * the touch less the offset it started from the centre of the cell it grabbed. Without the
+     * offset the first move of a handle lands it a row below its text and a cell or two out,
+     * by however far from the pin's centre the touch happened to land.
+     */
+    private fun draggedHandleCell(touchX: Float, touchY: Float): IntArray {
+        return intArrayOf(
+            screenYToBufferRow(touchY - selectionGrabOffsetY),
+            screenXToCol(touchX - selectionGrabOffsetX)
+        )
+    }
+
+    /** Moves the active handle to ([row], [col]), clamped at the other end, so the handles never
+     * cross and swap sides under the finger (the pins are drawn at the ordered ends). */
+    private fun moveActiveHandleTo(row: Int, col: Int) {
+        when (activeHandle) {
+            ActiveHandle.START -> {
+                val pastEnd = row > selectEndRow || (row == selectEndRow && col > selectEndCol)
+                selectStartRow = if (pastEnd) selectEndRow else row
+                selectStartCol = if (pastEnd) selectEndCol else col
+            }
+            ActiveHandle.END -> {
+                val beforeStart = row < selectStartRow || (row == selectStartRow && col < selectStartCol)
+                selectEndRow = if (beforeStart) selectStartRow else row
+                selectEndCol = if (beforeStart) selectStartCol else col
+            }
+            ActiveHandle.NONE -> Unit
+        }
     }
 
     private fun getNormalizedSelection(): IntArray {

@@ -1,0 +1,1 @@
+Fixed the selection handles jumping to the wrong row or column when dragging to select text for copying.
